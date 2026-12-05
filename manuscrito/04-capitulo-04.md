@@ -6,7 +6,7 @@
 ### Quando você recebe um dashboard pronto, qual é a primeira pergunta que você faz sobre a base?
 A reunião de resultado começa com um dashboard impecável. Três cards, duas linhas de tendência, um número em destaque: faturamento do mês, 4% acima do plano. O painel é bonito, carrega rápido e foi montado por um agente em uma tarde. Ninguém discute o visual. Discutem o número — porque o diretor comercial tem outra planilha, e ela não bate. A resposta curta para a pergunta que abre o estudo: a primeira pergunta é sempre *"qual é o grão dessa tabela?"* — uma linha representa o quê? Quem não pergunta isso, pergunta pela cor do gráfico. A origem da divergência não é erro de cálculo. É a base: o painel lê uma tabela plana, sem grão definido, em que cada linha de pedido se repete para cada item da nota fiscal. Some uma vez, some três. O faturamento aparece inflado — e ninguém percebe, porque o número continua plausível e o dashboard continua bonito.
 
-O júnior não foi preguiçoso. Ele foi moderno. O problema é que ele não tinha o que este estudo inteiro defende: **músculo próprio.** A resposta curta para a pergunta que abre o bloco: a primeira pergunta é sempre *"qual é o grão dessa tabela?"* — uma linha representa o quê? Quem não pergunta isso, pergunta pela cor do gráfico.
+O júnior não foi preguiçoso. Ele foi moderno. O problema é que ele não tinha o que este capítulo inteiro defende: **músculo próprio.**
 ---
 ## Os quatro fundamentos que continuaram
 ### Quais fundamentos a máquina pressupõe — e por que nenhum prompt escreve por você?
@@ -14,7 +14,7 @@ Nenhuma tecnologia nova aposentou estes quatro. Eles só ficaram mais valiosos, 
 
 O segundo é o **SQL analítico**. SQL não morreu. Em 2026, uma varredura de milhares de vagas sênior de dados nos Estados Unidos mostrou SQL em 64% dos anúncios e machine learning em 69% — com menções a GenAI e LLM em 31%. A habilidade mais citada continua sendo a de consultar e estruturar dados. A IA escreve SQL; quem revisa SQL precisa saber ler SQL. O terceiro é a **definição rigorosa de KPI**. "Receita" é uma palavra, não um número. Bruta ou líquida? Com ou sem imposto? Antes ou depois de devolução? Uma empresa onde "receita" significa três coisas em três salas não tem indicador — tem torcida. Definir KPI é trabalho de arquiteto de significado, e é exatamente o que um prompt não faz por você: ele não sabe qual definição o seu CFO aprova.
 
-O quarto é **qualidade de dados e auditoria**: o hábito de desconfiar antes de crer. Conferir o número contra uma amostra manual, contra outro sistema, contra a realidade física. Como vimos no Estudo 1, o estudo do MIT (2025) concluiu que cerca de 95% dos pilotos corporativos de IA não entregam retorno mensurável — e a causa principal não é o modelo. É dado, integração e fluxo. Onde a qualidade falta, a máquina falha mais caro, porque falha mais rápido.
+O quarto é **qualidade de dados e auditoria**: o hábito de desconfiar antes de crer. Conferir o número contra uma amostra manual, contra outro sistema, contra a realidade física. Como vimos no Capítulo 1, o estudo do MIT (2025) concluiu que cerca de 95% dos pilotos corporativos de IA não entregam retorno mensurável — e a causa principal não é o modelo. É dado, integração e fluxo. Onde a qualidade falta, a máquina falha mais caro, porque falha mais rápido.
 ---
 ## O erro que o agente não comete
 
@@ -40,7 +40,7 @@ Existe um diagnóstico rápido, e ele cabe numa conversa de corredor. Pegue o n�
 
 O teste do grão é ainda mais rápido. Abra a tabela de fatos por trás do número e pergunte: uma linha representa o quê — um pedido, um item de pedido, um dia de loja, um cliente? Se a resposta for "depende", o problema já está diagnosticado: modelos com grão ambíguo somam silenciosamente, e é por isso que dois painéis mostram números diferentes para a mesma palavra. Tabela plana sem grão definido não é atalho: é empréstimo com juros de reunião.
 
-E quando o diagnóstico falha? O remédio não é refazer tudo: é escrever uma página de definição ‚mente, com dono, fórmula, exceções, fonte e arredondamento — e apontar um consumidor real para ela. Uma página, uma métrica, uma assinatura. É o início da camada semântica, e o passo a passo está no Estudo 6.
+E quando o diagnóstico falha? O remédio não é refazer tudo: é escrever uma página de definição ‚mente, com dono, fórmula, exceções, fonte e arredondamento — e apontar um consumidor real para ela. Uma página, uma métrica, uma assinatura. É o início da camada semântica, e o passo a passo está no Capítulo 6.
 
 ## Como treinar o músculo sem voltar à faculdade
 ### Quais três hábitos de trinta minutos por dia reconstroem a sua barra vertical?
@@ -65,15 +65,14 @@ Anos depois, na Stanley Black & Decker, esse músculo foi testado em escala. Na 
 - Revisor de SQL: copilotos revisam sua consulta e apontam junções suspeitas, filtros ausentes e riscos de performance. Use como segundo par de olhos — a palavra final é sua.
 - Explicador de consulta alheia: cole uma query gigante e peça a explicação em português, linha por linha. Ótimo para herdar código de quem saiu da empresa.
 - Rascunho de modelo: descreva o processo de negócio e peça sugestões de star schema. Use como ponto de partida arquitetural — nunca como planta final.
-- Limite crítico: a máquina não conhece o grão do seu negócio. Ela não sabe que, na sua empresa, "venda" só existe depois que o faturamento é confirmado. Isso você ensina a ela — na camada semântica, que é o assunto do Estudo 6.
+- Limite crítico: a máquina não conhece o grão do seu negócio. Ela não sabe que, na sua empresa, "venda" só existe depois que o faturamento é confirmado. Isso você ensina a ela — na camada semântica, que é o assunto do Capítulo 6.
 ---
-## Desafio do Analista
+## Na prática
 **Cenário:** Você vai auditar a barra vertical da sua própria equipe.
 **Sua missão:**
 1. Escolha UM indicador que a sua diretoria usa em reunião. Escreva a definição dele como você a explicaria para um estagiário: fórmula, dono, exceções.
 2. Peça a uma pessoa do time para explicar o mesmo indicador sem olhar a sua resposta. Compare.
 3. Abra o modelo por trás do indicador e responda: qual é o grão da tabela de fatos?
-4. Escreva uma frase: "para fortalecer nossa barra vertical nos próximos 90 dias, vamos ______."
 **Checklist:**
 - A definição do indicador sobrevive à explicação de uma segunda pessoa?
 - Eu sei dizer onde aquele número pode estar errado?
@@ -84,7 +83,7 @@ Anos depois, na Stanley Black & Decker, esse músculo foi testado em escala. Na 
 *Pergunta para você: Qual é o teste de bolso para descobrir se o seu modelo dimensional tem grão definido?*
 *Pergunta para você: Quais são os três hábitos de trinta minutos que reconstroem a barra vertical sem curso novo?*
 ---
-Se este estudo foi sobre o que a máquina pressupõe, o próximo é sobre o que ela não entende: a barra horizontal — falar a língua da diretoria, traduzir o número em consequência. A suspeita metódica, sem a tradução, fica no porão.
+Se este capítulo foi sobre o que a máquina pressupõe, o próximo é sobre o que ela não entende: a barra horizontal — falar a língua da diretoria, traduzir o número em consequência. A suspeita metódica, sem a tradução, fica no porão.
 ---
 ## Referências
 [1] dbt Labs. *Why your AI will fail without a semantic layer*; *Announcing open source MetricFlow: governed metrics to power trustworthy AI and agents*. 2025. getdbt.com/blog.

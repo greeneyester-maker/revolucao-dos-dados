@@ -82,7 +82,7 @@ Existe ainda um portfólio a administrar, e quase ninguém administra. Suas peç
 
 E como se mede isso, afinal? Por uma métrica simples e cruel: **quantas peças suas mudaram uma decisão nos últimos noventa dias.** Não cliques, não aberturas, não elogios no corredor. Decisão. Se a sua resposta for "não sei", você está no terreno do slop — não por excesso de produção, mas por ausência de medida. E se a resposta for um número pequeno, o remédio não é publicar mais: é escolher melhor as três.
 
-Se você fizer apenas uma coisa depois deste estudo, faê esta: na próxima segunda-feira, liste as dez últimas peças que a sua equipe publicou e risque as que não mudaram nenhuma decisão. O que sobrar é o seu portfólio real — e ele é quase sempre menor, e melhor, do que você imagina.
+Se você fizer apenas uma coisa depois deste estudo, faça esta: na próxima segunda-feira, liste as dez últimas peças que a sua equipe publicou e risque as que não mudaram nenhuma decisão. O que sobrar é o seu portfólio real — e ele é quase sempre menor, e melhor, do que você imagina.
 
 ## Da Minha Trajetória
 
@@ -117,7 +117,7 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 
 ---
 
-## Desafio do Analista
+## Na prática
 
 **Cenário:** Você vai auditar a produção da sua equipe sob a ótica da atenção.
 
@@ -126,7 +126,6 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 1. Liste tudo o que a sua equipe publicou nos últimos trinta dias (relatórios, boletins, dashboards).
 2. Marque cada item com uma pergunta honesta: "alguém tomou uma decisão por causa disso?"
 3. Escolha um item para cancelar e um para promover (mover para o topo da atenção).
-4. Escreva a regra de curadoria do seu time em uma frase.
 
 **Checklist:**
 - A taxa de "decisão tomada" foi medida de verdade, não estimada por educação?

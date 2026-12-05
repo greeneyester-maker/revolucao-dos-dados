@@ -65,13 +65,12 @@ Voltei enxergando a LGPD com outros olhos. Ela não é burocracia que atrasa a a
 - **RIPD assistido:** a máquina ajuda a redigir o relatório de impacto a partir da descrição do tratamento. Ela organiza; você e o DPO respondem pelo conteúdo.
 - **Limite crítico:** a lei não distingue erro de boa-fé. Se o dado saiu, a responsabilidade é da empresa — e de quem assinou.
 ---
-## Desafio do Analista
+## Na prática
 **Cenário:** Você vai mapear a fronteira de soberania do seu próprio trabalho.
 **Sua missão:**
 1. Liste as três bases de dados que você mais usa e classifique cada uma: pública, interna, confidencial/pessoal.
 2. Para cada base, responda: ela já passou por alguma ferramenta pública de IA? Se sim, registre o ocorrido.
 3. Escreva o fluxo seguro para a sua análise mais frequente (onde o dado vive, quem aprova, como a IA é usada).
-4. Escreva uma frase sobre o que você vai propor ao seu gestor sobre o tema.
 **Checklist:**
 - A classificação de sensibilidade foi feita com critério — ou com "acho que"?
 - O fluxo seguro tem um aprovador nomeado?
@@ -85,7 +84,7 @@ Voltei enxergando a LGPD com outros olhos. Ela não é burocracia que atrasa a a
 
 *Pergunta para você: Que dados nunca devem ser colados em uma ferramenta pública de IA?*
 
-Se a soberania é a regra do jogo, o próximo estudo é sobre o jogador: o profissional que ninguém substitui barato. O Estudo 10 desenha o seu perfil — do T ao Pente.
+Se a soberania é a regra do jogo, o próximo capítulo é sobre o jogador: o profissional que ninguém substitui barato. O Capítulo 10 desenha o seu perfil — do T ao Pente.
 
 ---
 

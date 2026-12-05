@@ -18,7 +18,7 @@ Vou ser direto, porque você merece: este livro não pode tornar você insubstit
 
 ### Se a prática é o que importa, por que ela é a primeira coisa que sai da agenda?
 
-Existe uma diferença entre ler e praticar, e ela tem data de validade. O que você leu neste libro vai evaporar em semanas se não encontrar uma tarefa real onde pousar. A prática não é uma etapa depois do livro: é o próprio livro, na forma de uma segunda-feira.
+Existe uma diferença entre ler e praticar, e ela tem data de validade. O que você leu neste livro vai evaporar em semanas se não encontrar uma tarefa real onde pousar. A prática não é uma etapa depois do livro: é o próprio livro, na forma de uma segunda-feira.
 
 A regra que torna isso concreto: nada entra na sua rotina sem um consumidor. Uma definição de métrica sem painel apontando para ela é documento. Um protocolo de verificação sem reunião onde ele roda é teoria. Uma conversa com outra área sem pergunta preparada é café. O consumidor é o que transforma conhecimento em ofício — e ele é sempre uma pessoa, com nome, que espera algo de você amanhã.
 
@@ -64,13 +64,12 @@ Se eu pudesse voltar aos dezesseis anos, ao office boy da Bristol-Myers entregan
 **A virada:** ele cortou para uma meta: certificar uma métrica por semana, com dono e assinatura. Em noventa dias, tinha doze definições vivas, um protocolo rodando e uma reputação diferente na empresa. A ambição não diminuiu — ela coube na rotina.
 **A lição:** o plano que sobrevive é o que cabe inteiro na sua segunda-feira.
 ---
-## Desafio do Analista — o compromisso final
+## Na prática — o compromisso final
 **Cenário:** o contrato entre você e o seu próprio desenvolvimento.
 **Sua missão:**
 1. Escolha UMA prática deste livro para começar amanhã — uma só, a que você mais precisar.
 2. Defina horário, dia da semana e o que conta como "feito".
 3. Defina quem vai saber (uma pessoa, para criar testemunha).
-4. Daqui a noventa dias, escreva o que mudou — em uma frase.
 **Checklist:**
 - A prática cabe em trinta minutos?
 - Existe um horário marcado na agenda, não uma intenção?

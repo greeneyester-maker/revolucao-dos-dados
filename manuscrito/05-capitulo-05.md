@@ -65,13 +65,12 @@ A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa
 - **Resumo em uma frase:** dê seus achados e peça três candidatas de Grande Ideia. Escolha, não copie.
 - **Limite crítico:** a consequência em reais, a ação proposta e o nome do responsável são seus. A máquina não responde pelo que você apresenta — você responde.
 ---
-## Desafio do Analista
+## Na prática
 **Cenário:** Você tem quinze minutos com um diretor de uma área que não é a sua.
 **Sua missão:**
 1. Escolha uma análise recente sua e escreva a Grande Ideia em uma frase afirmativa — com ponto de vista, o que está em jogo e chamada à ação.
 2. Converta o achado em uma consequência mensurável (R$, pontos de margem, clientes, unidades) — declare a premissa se for estimativa.
 3. Defina a ação: quem faz o quê, até quando.
-4. Reescreva o primeiro slide da apresentação para conter essa frase — e nada mais.
 **Checklist:**
 - A Grande Ideia sobrevive a ser lida em voz alta sem gaguejar?
 - A consequência tem unidade e ordem de grandeza críveis?
@@ -88,7 +87,7 @@ A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa
 
 ---
 
-Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próximo estudo desce ao chão onde esse abismo é escavado: a fonte da verdade. O Estudo 6 explica por que a mesma pergunta dá três respostas diferentes — e como a camada semântica acaba com a briga antes de ela chegar à diretoria.
+Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próximo capítulo desce ao chão onde esse abismo é escavado: a fonte da verdade. O Capítulo 6 explica por que a mesma pergunta dá três respostas diferentes — e como a camada semântica acaba com a briga antes de ela chegar à diretoria.
 
 ## Referências
 [1] Knaflic, Cole Nussbaumer. *Storytelling with Data: A Data Visualization Guide for Business Professionals*. Wiley, 2015.

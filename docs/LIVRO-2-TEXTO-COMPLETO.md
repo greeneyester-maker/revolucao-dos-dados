@@ -27,7 +27,7 @@ Ernesto não é a única pessoa que está passando por essa fase... Na realidade
 
 A vida não para. E nós precisamos entender que estamos atravessando um momento significativo da história. Alguns de nós já presenciamos outras revoluções tecnológicas antes — mas essa veio de repente e pegou a galera de surpresa. No decorrer da leitura, vamos desmistificar muito do que está acontecendo hoje: o que é ruído, o que é fato, o que é ficção. E uma pergunta fica no ar: por que esse medo apareceu agora?
 
-Bom, deixa eu te contar o que aconteceu comigo a cerca de 365 dias atrás, porque eu também tive essa sensação de instabilidade. E, na realidade, ainda tenho.
+Bom, deixa eu te contar o que aconteceu comigo há cerca de 365 dias, porque eu também tive essa sensação de instabilidade. E, na realidade, ainda tenho.
 
 ---
 
@@ -74,25 +74,25 @@ Meu primeiro livro, *Desvendando o Mundo da Análise de Dados*, conta os cases d
 
 Onze estudos, uma pergunta: *o que fazer, na prática, quando a máquina faz o que eu fazia?* O livro caminha em quatro tempos, e cada estudo responde ao anterior.
 
-O **primeiro tempo** é o diagnóstico. O Estudo 1 mostra o que está acontecendo no mercado brasileiro, com números; o Estudo 2 reúne o que dizem os líderes que constroem a IA — e o que eles pedem, de concreto, em vez do que profetizam.
+O **primeiro tempo** é o diagnóstico. O Capítulo 1 mostra o que está acontecendo no mercado brasileiro, com números; o Capítulo 2 reúne o que dizem os líderes que constroem a IA — e o que eles pedem, de concreto, em vez do que profetizam.
 
-O **segundo tempo** é o ofício. O Estudo 3 explica o que a máquinaabsorveu do seu trabalho e o que ela não faz; os Estudos 4 e 5 são as duas barras do perfil — o fundamento técnico que ela pressupõe e a linguagem de negócio que ela não entende.
+O **segundo tempo** é o ofício. O Capítulo 3 explica o que a máquina absorveu do seu trabalho e o que ela não faz; os Estudos 4 e 5 são as duas barras do perfil — o fundamento técnico que ela pressupõe e a linguagem de negócio que ela não entende.
 
-O **terceiro tempo** é o chão de fábrica. O Estudo 6 mostra por que a mesma pergunta dá três respostas e como a camada semântica acaba com a briga; o 7 trata da confiança e da alucinação analítica; o 8 é a economia da atenção — por que publicar mais pode diminuir a sua influência; o 9 é a soberania dos dados.
+O **terceiro tempo** é o chão de fábrica. O Capítulo 6 mostra por que a mesma pergunta dá três respostas e como a camada semântica acaba com a briga; o 7 trata da confiança e da alucinação analítica; o 8 é a economia da atenção — por que publicar mais pode diminuir a sua influência; o 9 é a soberania dos dados.
 
-O **quarto tempo** é você. O Estudo 10 descreve o profissional que ninguém substitui; o 11 é o mapa de ação, com o que fazer na segunda-feira. O Estudo Final fecha com o compromisso.
+O **quarto tempo** é você. O Capítulo 10 descreve o profissional que ninguém substitui; o 11 é o mapa de ação, com o que fazer na segunda-feira. O Capítulo Final fecha com o compromisso.
 
 Nada aqui é artigo solto: cada estudo abre dizendo de onde você vem e fecha dizendo para onde vai.
 
 ## Uma nota sobre datas
 
-Este livro foi escrito em 2026 e todos os números, estudos e declarações têm fonte e data nas Referêses de cada estudo. Onde um dado é fortemente dependente de tempo — taxa de corte, porcentual de código gerado por IA, índice de adoção —, o texto diz o ano da medição. Se você estiver lendo em 2028 ou 2030, trate esses números como retrato de um momento, não como verdade permanente: o argumento do livro depende muito mais da estrutura (o que a máquina faz e o que ela não faz) do que da fotografia. O Glossário e o Estudo 11 são as partes mais duráveis.
+Este livro foi escrito em 2026 e todos os números, estudos e declarações têm fonte e data nas Referêses de cada estudo. Onde um dado é fortemente dependente de tempo — taxa de corte, porcentual de código gerado por IA, índice de adoção —, o texto diz o ano da medição. Se você estiver lendo em 2028 ou 2030, trate esses números como retrato de um momento, não como verdade permanente: o argumento do livro depende muito mais da estrutura (o que a máquina faz e o que ela não faz) do que da fotografia. O Glossário e o Capítulo 11 são as partes mais duráveis.
 
 ## Como este livro funciona
 
 Cada estudo se abre com uma cena — real quando o relato é meu, hipotética quando é montada a partir do que vejo no mercado — e com um quadro OBJETIVO, que diz em uma frase o que você vai dominar ao final daquela leitura. O corpo é dividido em seções com perguntas-chave numeradas antes de cada bloco, e os parágrafos vêm numerados na margem, para você citar e discutir com o seu time. Ao fim de cada estudo, o quadro Como responderia? reúne três perguntas de recapitulação, amarradas aos parágrafos-chave.
 
-Você também vai encontrar os quadros que já conhece do livro 1: **Da Minha Trajetória** (situações reais da minha carreira, sempre fechadas com a conexão ao estudo), **Caso Ilustrativo (Hipotético)** (um exemplo de mercado, com problema, erro, virada e lição), **IA em Ação** (como a máquina acelera aquela etapa — e onde ela para), **Desafio do Analista** (um exercício prático, com checklist) e **Referências** (as fontes que embasam cada afirmação — relatórios, estudos e declarações reais, todos verificáveis). Os termos difíceis aparecem **sublinhados em verde**: passe o mouse (ou toque) para ver a explicação sem sair da página, e consulte o **Glossário** completo no final. Nomes de empresas também têm etiqueta.
+Você também vai encontrar os quadros que já conhece do livro 1: **Da Minha Trajetória** (situações reais da minha carreira, sempre fechadas com a conexão ao estudo), **Caso Ilustrativo (Hipotético)** (um exemplo de mercado, com problema, erro, virada e lição), **IA em Ação** (como a máquina acelera aquela etapa — e onde ela para), **Na prática** (um exercício prático, com checklist) e **Referências** (as fontes que embasam cada afirmação — relatórios, estudos e declarações reais, todos verificáveis). Os termos difíceis aparecem **sublinhados em verde**: passe o mouse (ou toque) para ver a explicação sem sair da página, e consulte o **Glossário** completo no final. Nomes de empresas também têm etiqueta.
 
 A leitura não precisa ser longa para ser profunda. Prefira um capítulo por semana, faça o desafio, discuta com alguém da sua equipe. Livro que não gera conversa é apenas papel com tinta.
 
@@ -197,13 +197,13 @@ A primeira é que os dados medem o passado com defasagem. O relatório da Challe
 
 A segunda é que a média esconde a sua cadeira. O saldo positivo de 78 milhões do Fórum Econômico Mundial não chega no formato de "a sua vaga continua existindo". Ele chega como "existirão outras vagas, em outras empresas, com outras exigências". Ninguém é pago com média.
 
-A terceira é a mais incômoda — e é onde este estudo quer chegar: a vaga que sobrou exige as duas coisas. A mesma oportunidade que paga mais pede, no mesmo anúncio, a técnica que a máquina agora ajuda a escrever e o julgamento que a máquina não tem. É por isso que o paradoxo deste capítulo não é um enigma de mercado — é um espelho. A pergunta que ele faz não é "onde estão as vagas?", mas "qual das duas metades da vaga você já tem, e qual está construindo?"
+A terceira é a mais incômoda — e é onde este capítulo quer chegar: a vaga que sobrou exige as duas coisas. A mesma oportunidade que paga mais pede, no mesmo anúncio, a técnica que a máquina agora ajuda a escrever e o julgamento que a máquina não tem. É por isso que o paradoxo deste capítulo não é um enigma de mercado — é um espelho. A pergunta que ele faz não é "onde estão as vagas?", mas "qual das duas metades da vaga você já tem, e qual está construindo?"
 
 E a resposta curta, para fechar: a metade que a máquina escreve você terá de graça, cada vez mais rápido. A metade que a máquina não escreve — auditar, definir, decidir, explicar — é a que está com déficit de 530 mil pessoas no Brasil. É nessa metade que o resto deste livro vai trabalhar.
 
 ---
 
-Se você quiser usar esses números a seu favor, três regras de leitura resolvem a maior parte do nevoeiro. A primeira: prefira o dado à manchete — o relatório da Challenger e o estudo de Stanford dizem coisas muito diferentes do que os títulos dizem, e a diferença casi sempre está no parágrafo de metododia. A segunda: olhe a distribuição, não a média — pergunte "o que aconteceu com quem tem o meu perfil?", nunca "o que aconteceu no mercado?". A terceira, e mais importante: meça a sua cadeira, não o país — duas planilhas com a sua realidade valem mais que dez relatórios com a realidade dos outros.
+Se você quiser usar esses números a seu favor, três regras de leitura resolvem a maior parte do nevoeiro. A primeira: prefira o dado à manchete — o relatório da Challenger e o estudo de Stanford dizem coisas muito diferentes do que os títulos dizem, e a diferença quase sempre está no parágrafo de metododia. A segunda: olhe a distribuição, não a média — pergunte "o que aconteceu com quem tem o meu perfil?", nunca "o que aconteceu no mercado?". A terceira, e mais importante: meça a sua cadeira, não o país — duas planilhas com a sua realidade valem mais que dez relatórios com a realidade dos outros.
 
 O resto deste livro é a aplicação dessas três regras à sua carreira. Se depois dele você conseguir olhar uma manchete sobre demissões em IA e responder, em uma frase, o que ela significa para a sua mesa — e o que fazer na segunda-feira —, ele cumpriu o papel.
 
@@ -248,7 +248,7 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 
 ---
 
-## Desafio do Analista
+## Na prática
 
 **Cenário:** Você apresenta ao seu diretor, em uma página, o diagnóstico do Paradoxo 2026 na sua própria empresa.
 
@@ -257,7 +257,6 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 1. CORTES: levante (ou estime com honestidade) quantas posições do seu time saíram nos últimos 12 meses e quais tarefas elas faziam.
 2. VAGAS: levante quantas vagas de dados foram abertas no mesmo período e quais habilidades elas pedem.
 3. CLASSIFIQUE: divida as tarefas do seu time em três colunas — "a máquina já absorve", "a máquina absorve com supervisão", "só humano faz".
-4. DECISÃO: escreva uma frase recomendando o que a sua equipe deveria aprender nos próximos seis meses.
 
 **Checklist:**
 - Eu separei tarefas de cargos, em vez de tratar "meu trabalho" como um bloco só?
@@ -375,13 +374,12 @@ Depois reli com atenção. O texto não tinha a coisa que faz a história funcio
 - Mapa de discordâncias: peça ao modelo uma tabela comparando o que cada líder defende. O objetivo não é ter razão — é ver que o debate é aberto e que ninguém deve ser seguido cegamente.
 - Limite crítico: declaração de fundador é opinião de fundador — inclusive quando ele tem razão. Trate como insumo, não como verdade. Número você confere; opinião você avalia.
 ---
-## Desafio do Analista
+## Na prática
 **Cenário:** Você vai apresentar à sua equipe um "painel dos doze" — o que cada voz da mesa diz e o que isso significa para o seu trabalho.
 **Sua missão:**
 1. Escolha uma voz da mesa e leia UM texto original dela (os links estão nas referências).
 2. Escreva, em três linhas, o que ela defende — sem usar a palavra "inteligência artificial" (force-se a explicar em português claro).
 3. Escreva uma ação concreta que a ideia dela sugere para a sua rotina de trabalho.
-4. Repita com uma voz que discorde da primeira — de preferência uma das cadeiras novas.
 **Checklist:**
 - Eu li a fonte original, não um resumo de rede social?
 - Consegui explicar a ideia sem jargão?
@@ -425,7 +423,7 @@ Depois reli com atenção. O texto não tinha a coisa que faz a história funcio
 ### Se a máquina aperta o botão melhor, o que aconteceu com o trabalho que havia por trás dele?
 Durante anos, existiu — e em muitas empresas ainda existe — um personagem silencioso na sala de reuniões. Não é o analista que decide. É o analista que **busca**: "me traz o dado de vendas do mês", "atualiza o relatório até amanhã", "junta essas três planilhas". Ele é competente, rápido, conhece os atalhos do Excel de cor. E, sem culpa nenhuma, virou o tirador de pedido do título — e, na mesa de reunião, um botão com crachá. A máquina aperta esse botão melhor. Mais rápido, sem reclamar, de madrugada, em qualquer país, a qualquer hora. E agora a parte que ninguém conta: quando o botão sai de cena, descobre-se algo constrangedor — o trabalho não desapareceu. Ele **mudou de endereço**. Alguém precisa conferir se o número está certo, se a métrica significa a mesma coisa, se a recomendação faz sentido. Esse alguém, em 2026, é você. Ou deveria ser.
 
-A resposta curta para a pergunta que abre o estudo: o trabalho de produzir foi para a máquina, e o trabalho de responder pelo que foi produzido ficou na sua mesa — normalmente sem ser convidado, e sem aumento de salário à altura. É aí que este estudo entra.
+A resposta curta para a pergunta que abre o estudo: o trabalho de produzir foi para a máquina, e o trabalho de responder pelo que foi produzido ficou na sua mesa — normalmente sem ser convidado, e sem aumento de salário à altura. É aí que este capítulo entra.
 ---
 ## O que a máquina absorveu (e vai absorver)
 ### Quais tarefas já foram entregues à automação — e o que elas têm em comum?
@@ -436,12 +434,12 @@ E o padrão tem uma consequência prática. Se essas quatro tarefas são a maior
 ## O que a máquina ainda não faz
 ### Se a produção foi absorvida, quais tarefas foram valorizadas?
 E aqui a maré vira. Auditar — decidir se um número merece confiança antes de virar decisão — não foi absorvido: foi valorizado. Exige saber onde o dado pode estar errado, e suspeitar dele. Governar, que é garantir que "receita" signifique a mesma coisa em três plantas, dois canais e quatro países, também não: isso é arquitetura de significado, não de consulta. Decidir o que importa, num mundo onde qualquer um gera cinquenta gráficos por dia, é o produto mais escasso do mercado — a síntese, o que olhar primeiro e o que ignorar. E responder pelo resultado, quando o número decide uma campanha, um bônus ou uma demissão, continua sendo assunto de gente: máquina não assina.
-Tem um dado que resume essa nova divisão do trabalho melhor do que qualquer argumento. Como vimos no Estudo 2, o Google revelou que 75% de todo o seu código novo é gerado por IA — **e aprovado por engenheiros.** A máquina produz; o humano aprova. O papel mudou de mão, não desapareceu. E tem um segundo dado, vindo do outro lado da mesa: o estudo do MIT que citamos no Estudo 1 — 95% dos pilotos corporativos sem retorno mensurável — tem uma causa principal que não é o modelo. É integração, fluxo e qualidade de dados. Some os dois números e você tem o mapa da sua oportunidade: a produção está sendo automatizada; a confiança, não.
+Tem um dado que resume essa nova divisão do trabalho melhor do que qualquer argumento. Como vimos no Capítulo 2, o Google revelou que 75% de todo o seu código novo é gerado por IA — **e aprovado por engenheiros.** A máquina produz; o humano aprova. O papel mudou de mão, não desapareceu. E tem um segundo dado, vindo do outro lado da mesa: o estudo do MIT que citamos no Capítulo 1 — 95% dos pilotos corporativos sem retorno mensurável — tem uma causa principal que não é o modelo. É integração, fluxo e qualidade de dados. Some os dois números e você tem o mapa da sua oportunidade: a produção está sendo automatizada; a confiança, não.
 
 ---
 ## Como orquestrar sem terceirizar o julgamento
 ### Como mandar na máquina sem entregar a ela o seu julgamento?
-Orquestrar não é "delegar e torcer". É um fluxo com quatro portas, e você fica na última. A primeira porta é **delegar com clareza**: a máquina recebe a tarefa, não a decisão. "Cruze estas duas tabelas, compare com o critério X e me devolva as divergências" — não "analisa isso para mim". A segunda é a **entrada verificada**: tudo que a máquina usa como base passa pelo seu crivo — o calendário promocional, a definição da métrica, a regra de exclusão. Base errada escala o erro. A terceira é a **trava de segurança**: a máquina não publica, não envia, não decide sozinha; ela propõe, você aprova. O produto disso já existe no mercado — o que a ThoughtSpot chama de "retornar o mesmo número toda vez" é exatamente essa trava. A quarta é a **checagem de saída**: o protocolo de verificação de dez minutos, que veremos em detalhes no Estudo 7, roda antes de qualquer número entrar em reunião. Sem exceção para o que veio da máquina.
+Orquestrar não é "delegar e torcer". É um fluxo com quatro portas, e você fica na última. A primeira porta é **delegar com clareza**: a máquina recebe a tarefa, não a decisão. "Cruze estas duas tabelas, compare com o critério X e me devolva as divergências" — não "analisa isso para mim". A segunda é a **entrada verificada**: tudo que a máquina usa como base passa pelo seu crivo — o calendário promocional, a definição da métrica, a regra de exclusão. Base errada escala o erro. A terceira é a **trava de segurança**: a máquina não publica, não envia, não decide sozinha; ela propõe, você aprova. O produto disso já existe no mercado — o que a ThoughtSpot chama de "retornar o mesmo número toda vez" é exatamente essa trava. A quarta é a **checagem de saída**: o protocolo de verificação de dez minutos, que veremos em detalhes no Capítulo 7, roda antes de qualquer número entrar em reunião. Sem exceção para o que veio da máquina.
 
 O que separa quem orquestra de quem é orquestrado é a quarta porta. Qualquer um delega; quase ninguém confere a saída. E é justamente a saída que a diretoria vê.
 ---
@@ -455,9 +453,9 @@ Um caso real de 2026 mostra o mecanismo com clareza cruel. A Klarna, empresa de 
 ### O que acontece com a empresa que corta a camada que confere?
 Um argumento costuma aparecer numa conversa de corredor: "se a IA faz, então não precisa mais de ninguém para isso". A realidade derruba essa tese de forma quase cômica. A Gartner, em 2026, projetou que até 2029, **30% dos funcionários demitidos por substituição por IA precisarão ser recontratados** — muitos a custo maior. E a mesma Gartner, em previsão de 2024, estimou que, até 2026, 20% das organizações usariam IA para achatar a estrutura organizacional — eliminando mais da metade das posições atuais de gerência média. A conta não fecha, e você sabe por quê. Quando a camada que traduz, confere e conecta é cortada, a empresa descobre — no primeiro resultado errado, na primeira reunião em que ninguém sabe explicar o número — que aquela camada não era overhead. Era o sistema de freios.
 
-O caso de abertura deste livro — aquela cena composta do Estudo 1 — cabe aqui como luva: doze pessoas demitidas, uma vaga aberta por noventa dias. O mercado não está eliminando a função de julgar. Está **leiloando** ela. E leilão, diferente de demissão, tem a gentileza de avisar o preço antes.
+O caso de abertura deste livro — aquela cena composta do Capítulo 1 — cabe aqui como luva: doze pessoas demitidas, uma vaga aberta por noventa dias. O mercado não está eliminando a função de julgar. Está **leiloando** ela. E leilão, diferente de demissão, tem a gentileza de avisar o preço antes.
 ---
-Se este estudo descreveu o que a máquina faz, o próximo é sobre o que ela pressupõe: os fundamentos técnicos que nenhum prompt escreve por você. A resposta curta para a pergunta que você provavelmente está fazendo agora — *quais fundamentos?* — vem no Estudo 4.
+Se este capítulo descreveu o que a máquina faz, o próximo é sobre o que ela pressupõe: os fundamentos técnicos que nenhum prompt escreve por você. A resposta curta para a pergunta que você provavelmente está fazendo agora — *quais fundamentos?* — vem no Capítulo 4.
 
 ## O auto-teste do auditor
 
@@ -465,7 +463,7 @@ Se este estudo descreveu o que a máquina faz, o próximo é sobre o que ela pre
 
 Cinco perguntas, respondidas com honestidade, dizem em que degrau você está. Um: quando a máquina te devolve um número, qual é a primeira coisa que você confere? Dois: você consegue explicar, em duas frases, de onde veio o número que vai para a diretoria? Três: quem é o dono da métrica que você mais usa — e você já conversou com ele? Quatro: na última reunião em que dois números discordaram, quanto tempo levou para descobrir por quê? Cinco: se amanhã a sua equipe inteira perdesse acesso à ferramenta de IA, o que pararia de funcionar?
 
-Se a resposta à primeira for "nada, confio", você é botão. Se for "a definição e a fonte", você é auditor. A boa notícia é que auditoria não é dom: é hábito, e hábito se instala em uma semana. A má notícia é que o mercado já está medindo isso — a vaga de noventa dias do Estudo 1 pedia, nas entrelinhas, exatamente as respostas dessas cinco perguntas.
+Se a resposta à primeira for "nada, confio", você é botão. Se for "a definição e a fonte", você é auditor. A boa notícia é que auditoria não é dom: é hábito, e hábito se instala em uma semana. A má notícia é que o mercado já está medindo isso — a vaga de noventa dias do Capítulo 1 pedia, nas entrelinhas, exatamente as respostas dessas cinco perguntas.
 
 ## Da Minha Trajetória
 **O DIA EM QUE EU VI A MÁQUINA ERRAR — E APRENDER COM ISSO**
@@ -485,13 +483,12 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 - Protocolos de contexto: o MCP (Model Context Protocol) permite que agentes consultem suas métricas governadas fora da plataforma de BI — dentro do ChatGPT, do Claude, do ambiente de trabalho. A camada semântica sai do servidor e vai para a boca do agente.
 - Limite crítico: toda essa automação pressupõe uma coisa que a máquina não cria: **definições corretas e certificadas.** Sem isso, você automatizou o erro.
 ---
-## Desafio do Analista
+## Na prática
 **Cenário:** Você vai mapear a nova divisão do trabalho na sua própria equipe.
 **Sua missão:**
 1. Liste as dez tarefas mais frequentes do seu time nas últimas duas semanas.
 2. Classifique cada uma em: "a máquina já absorve", "absorve com supervisão", "só humano faz".
 3. Para a coluna "só humano faz", escreva o que seria necessário para treinar outra pessoa a fazê-la.
-4. Escreva uma frase: "daqui a seis meses, nossa equipe deve ser reconhecida por ______".
 **Checklist:**
 - A coluna "só humano faz" inclui auditoria e governança — ou só tarefas que ninguém quis automatizar?
 - Eu sei dizer onde a máquina erra no meu próprio trabalho?
@@ -521,7 +518,7 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 ### Quando você recebe um dashboard pronto, qual é a primeira pergunta que você faz sobre a base?
 A reunião de resultado começa com um dashboard impecável. Três cards, duas linhas de tendência, um número em destaque: faturamento do mês, 4% acima do plano. O painel é bonito, carrega rápido e foi montado por um agente em uma tarde. Ninguém discute o visual. Discutem o número — porque o diretor comercial tem outra planilha, e ela não bate. A resposta curta para a pergunta que abre o estudo: a primeira pergunta é sempre *"qual é o grão dessa tabela?"* — uma linha representa o quê? Quem não pergunta isso, pergunta pela cor do gráfico. A origem da divergência não é erro de cálculo. É a base: o painel lê uma tabela plana, sem grão definido, em que cada linha de pedido se repete para cada item da nota fiscal. Some uma vez, some três. O faturamento aparece inflado — e ninguém percebe, porque o número continua plausível e o dashboard continua bonito.
 
-O júnior não foi preguiçoso. Ele foi moderno. O problema é que ele não tinha o que este estudo inteiro defende: **músculo próprio.** A resposta curta para a pergunta que abre o bloco: a primeira pergunta é sempre *"qual é o grão dessa tabela?"* — uma linha representa o quê? Quem não pergunta isso, pergunta pela cor do gráfico.
+O júnior não foi preguiçoso. Ele foi moderno. O problema é que ele não tinha o que este capítulo inteiro defende: **músculo próprio.**
 ---
 ## Os quatro fundamentos que continuaram
 ### Quais fundamentos a máquina pressupõe — e por que nenhum prompt escreve por você?
@@ -529,7 +526,7 @@ Nenhuma tecnologia nova aposentou estes quatro. Eles só ficaram mais valiosos, 
 
 O segundo é o **SQL analítico**. SQL não morreu. Em 2026, uma varredura de milhares de vagas sênior de dados nos Estados Unidos mostrou SQL em 64% dos anúncios e machine learning em 69% — com menções a GenAI e LLM em 31%. A habilidade mais citada continua sendo a de consultar e estruturar dados. A IA escreve SQL; quem revisa SQL precisa saber ler SQL. O terceiro é a **definição rigorosa de KPI**. "Receita" é uma palavra, não um número. Bruta ou líquida? Com ou sem imposto? Antes ou depois de devolução? Uma empresa onde "receita" significa três coisas em três salas não tem indicador — tem torcida. Definir KPI é trabalho de arquiteto de significado, e é exatamente o que um prompt não faz por você: ele não sabe qual definição o seu CFO aprova.
 
-O quarto é **qualidade de dados e auditoria**: o hábito de desconfiar antes de crer. Conferir o número contra uma amostra manual, contra outro sistema, contra a realidade física. Como vimos no Estudo 1, o estudo do MIT (2025) concluiu que cerca de 95% dos pilotos corporativos de IA não entregam retorno mensurável — e a causa principal não é o modelo. É dado, integração e fluxo. Onde a qualidade falta, a máquina falha mais caro, porque falha mais rápido.
+O quarto é **qualidade de dados e auditoria**: o hábito de desconfiar antes de crer. Conferir o número contra uma amostra manual, contra outro sistema, contra a realidade física. Como vimos no Capítulo 1, o estudo do MIT (2025) concluiu que cerca de 95% dos pilotos corporativos de IA não entregam retorno mensurável — e a causa principal não é o modelo. É dado, integração e fluxo. Onde a qualidade falta, a máquina falha mais caro, porque falha mais rápido.
 ---
 ## O erro que o agente não comete
 
@@ -555,7 +552,7 @@ Existe um diagnóstico rápido, e ele cabe numa conversa de corredor. Pegue o n�
 
 O teste do grão é ainda mais rápido. Abra a tabela de fatos por trás do número e pergunte: uma linha representa o quê — um pedido, um item de pedido, um dia de loja, um cliente? Se a resposta for "depende", o problema já está diagnosticado: modelos com grão ambíguo somam silenciosamente, e é por isso que dois painéis mostram números diferentes para a mesma palavra. Tabela plana sem grão definido não é atalho: é empréstimo com juros de reunião.
 
-E quando o diagnóstico falha? O remédio não é refazer tudo: é escrever uma página de definição ‚mente, com dono, fórmula, exceções, fonte e arredondamento — e apontar um consumidor real para ela. Uma página, uma métrica, uma assinatura. É o início da camada semântica, e o passo a passo está no Estudo 6.
+E quando o diagnóstico falha? O remédio não é refazer tudo: é escrever uma página de definição ‚mente, com dono, fórmula, exceções, fonte e arredondamento — e apontar um consumidor real para ela. Uma página, uma métrica, uma assinatura. É o início da camada semântica, e o passo a passo está no Capítulo 6.
 
 ## Como treinar o músculo sem voltar à faculdade
 ### Quais três hábitos de trinta minutos por dia reconstroem a sua barra vertical?
@@ -580,15 +577,14 @@ Anos depois, na Stanley Black & Decker, esse músculo foi testado em escala. Na 
 - Revisor de SQL: copilotos revisam sua consulta e apontam junções suspeitas, filtros ausentes e riscos de performance. Use como segundo par de olhos — a palavra final é sua.
 - Explicador de consulta alheia: cole uma query gigante e peça a explicação em português, linha por linha. Ótimo para herdar código de quem saiu da empresa.
 - Rascunho de modelo: descreva o processo de negócio e peça sugestões de star schema. Use como ponto de partida arquitetural — nunca como planta final.
-- Limite crítico: a máquina não conhece o grão do seu negócio. Ela não sabe que, na sua empresa, "venda" só existe depois que o faturamento é confirmado. Isso você ensina a ela — na camada semântica, que é o assunto do Estudo 6.
+- Limite crítico: a máquina não conhece o grão do seu negócio. Ela não sabe que, na sua empresa, "venda" só existe depois que o faturamento é confirmado. Isso você ensina a ela — na camada semântica, que é o assunto do Capítulo 6.
 ---
-## Desafio do Analista
+## Na prática
 **Cenário:** Você vai auditar a barra vertical da sua própria equipe.
 **Sua missão:**
 1. Escolha UM indicador que a sua diretoria usa em reunião. Escreva a definição dele como você a explicaria para um estagiário: fórmula, dono, exceções.
 2. Peça a uma pessoa do time para explicar o mesmo indicador sem olhar a sua resposta. Compare.
 3. Abra o modelo por trás do indicador e responda: qual é o grão da tabela de fatos?
-4. Escreva uma frase: "para fortalecer nossa barra vertical nos próximos 90 dias, vamos ______."
 **Checklist:**
 - A definição do indicador sobrevive à explicação de uma segunda pessoa?
 - Eu sei dizer onde aquele número pode estar errado?
@@ -599,7 +595,7 @@ Anos depois, na Stanley Black & Decker, esse músculo foi testado em escala. Na 
 *Pergunta para você: Qual é o teste de bolso para descobrir se o seu modelo dimensional tem grão definido?*
 *Pergunta para você: Quais são os três hábitos de trinta minutos que reconstroem a barra vertical sem curso novo?*
 ---
-Se este estudo foi sobre o que a máquina pressupõe, o próximo é sobre o que ela não entende: a barra horizontal — falar a língua da diretoria, traduzir o número em consequência. A suspeita metódica, sem a tradução, fica no porão.
+Se este capítulo foi sobre o que a máquina pressupõe, o próximo é sobre o que ela não entende: a barra horizontal — falar a língua da diretoria, traduzir o número em consequência. A suspeita metódica, sem a tradução, fica no porão.
 ---
 ## Referências
 [1] dbt Labs. *Why your AI will fail without a semantic layer*; *Announcing open source MetricFlow: governed metrics to power trustworthy AI and agents*. 2025. getdbt.com/blog.
@@ -677,13 +673,12 @@ A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa
 - **Resumo em uma frase:** dê seus achados e peça três candidatas de Grande Ideia. Escolha, não copie.
 - **Limite crítico:** a consequência em reais, a ação proposta e o nome do responsável são seus. A máquina não responde pelo que você apresenta — você responde.
 ---
-## Desafio do Analista
+## Na prática
 **Cenário:** Você tem quinze minutos com um diretor de uma área que não é a sua.
 **Sua missão:**
 1. Escolha uma análise recente sua e escreva a Grande Ideia em uma frase afirmativa — com ponto de vista, o que está em jogo e chamada à ação.
 2. Converta o achado em uma consequência mensurável (R$, pontos de margem, clientes, unidades) — declare a premissa se for estimativa.
 3. Defina a ação: quem faz o quê, até quando.
-4. Reescreva o primeiro slide da apresentação para conter essa frase — e nada mais.
 **Checklist:**
 - A Grande Ideia sobrevive a ser lida em voz alta sem gaguejar?
 - A consequência tem unidade e ordem de grandeza críveis?
@@ -700,7 +695,7 @@ A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa
 
 ---
 
-Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próximo estudo desce ao chão onde esse abismo é escavado: a fonte da verdade. O Estudo 6 explica por que a mesma pergunta dá três respostas diferentes — e como a camada semântica acaba com a briga antes de ela chegar à diretoria.
+Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próximo capítulo desce ao chão onde esse abismo é escavado: a fonte da verdade. O Capítulo 6 explica por que a mesma pergunta dá três respostas diferentes — e como a camada semântica acaba com a briga antes de ela chegar à diretoria.
 
 ## Referências
 [1] Knaflic, Cole Nussbaumer. *Storytelling with Data: A Data Visualization Guide for Business Professionals*. Wiley, 2015.
@@ -741,7 +736,7 @@ Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próxi
 
 8. A consequência das três confusões é o mesmo sintoma, em empresas de todos os tamanhos: a camada semântica entra no plano estratégico, ganha um patrocinador executivo, atravessa três reformulações de escopo e termina como uma planilha esquecida no drive. Não é problema de tecnologia nem de orçamento — é problema de autoridade. Quem assina a definição de margem nesta empresa? Se a resposta é "o time de dados", a camada já nasce morta, porque quem usa a margem não é o time de dados. A boa notícia é que a barreira de entrada é baixa e o retorno é rápido: uma única métrica certificada, com dono e assinatura, já muda o tom da reunião em que ela é usada — e o efeito é visível na semana seguinte, não no ano seguinte. A camada semântica não começa grande: começa com uma página, uma métrica e uma assinatura. O resto é repetição — e a convicção de que, desta vez, ninguém vai deixar a planilha morrer no drive.
 
-9. A mesma decepção já foi vivida com o self-service BI: a promessa de deixar cada área montar a própria análise fracassou em boa parte das empresas por falta de letramento de dados — e, mais fundo, pela mesma falta que este estudo ataca. Sem definição certificada, cada pessoa construía o seu próprio número, e ninguém sabia dizer qual era o número da empresa. Toda empresa grande que tem um idioma corporativo começou com alguém que resolveu uma única briga de número e mostrou o resultado na reunião seguinte.
+9. A mesma decepção já foi vivida com o self-service BI: a promessa de deixar cada área montar a própria análise fracassou em boa parte das empresas por falta de letramento de dados — e, mais fundo, pela mesma falta que este capítulo ataca. Sem definição certificada, cada pessoa construía o seu próprio número, e ninguém sabia dizer qual era o número da empresa. Toda empresa grande que tem um idioma corporativo começou com alguém que resolveu uma única briga de número e mostrou o resultado na reunião seguinte.
 
 ## Por que os agentes precisam dela mais do que você?
 
@@ -774,7 +769,7 @@ Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próxi
 
 **A segunda parte: sobrevive — e se valoriza — o dashboard como janela certificada.** Um paper acadêmico de 2026 sobre o futuro dos dashboards na era generativa chega à mesma conclusão que o mercado está desenhando: o valor não está na tela, está no que ela representa. O agente não substitui o painel; ele o consome. Quando você pergunta a margem do trimestre a um agente apoiado sobre a camada semântica, ele lê exatamente o que o painel mostraria — só que sem a moldura. A ThoughtSpot não vende um substituto do dashboard: vende um analista de IA que responde sobre dados governados e "retorna o mesmo número toda vez". A moldura sai; o número fica.
 
-**A terceira parte é a que ninguém conta: o que morre é a tela sem número atrás.** Painel bonito, métrica sem dono, definição solta — isso morria antes da IA e morre mais rápido agora. O agente apenas fotografa o buraco: se a base está errada, ele entrega o erro em segundos, com confiança e em formato de resposta, para quantas pessoas quiserem ouvir. A IA não criou a crise de confiança que veremos em detalhes no Estudo 7; ela apenas aumentou a velocidade do estrago — e velocidade de estrago, em ambiente corporativo, se chama risco operacional. A tela bonita sobre a base fraca deixou de ser um problema estético há muito tempo; na era dos agentes, ela é um problema de caixa, de credibilidade e, em alguns setores, de conformidade. Quem tem o número certificado dorme mais tranquilo; quem tem só a tela bonita torce para ninguém perguntar o porquê.
+**A terceira parte é a que ninguém conta: o que morre é a tela sem número atrás.** Painel bonito, métrica sem dono, definição solta — isso morria antes da IA e morre mais rápido agora. O agente apenas fotografa o buraco: se a base está errada, ele entrega o erro em segundos, com confiança e em formato de resposta, para quantas pessoas quiserem ouvir. A IA não criou a crise de confiança que veremos em detalhes no Capítulo 7; ela apenas aumentou a velocidade do estrago — e velocidade de estrago, em ambiente corporativo, se chama risco operacional. A tela bonita sobre a base fraca deixou de ser um problema estético há muito tempo; na era dos agentes, ela é um problema de caixa, de credibilidade e, em alguns setores, de conformidade. Quem tem o número certificado dorme mais tranquilo; quem tem só a tela bonita torce para ninguém perguntar o porquê.
 
 17. Pense num armazém. Durante décadas, o cliente ia ao balcão ver o que existia, e o balconista organizava a prateleira para ele achar. Depois chegou o entregador: você pede pelo celular e recebe em casa. Quem anunciou o fim do balcão se esqueceu de uma coisa — sem o armazém organizado, o entregador entrega caixa vazia, ou pior, entrega a caixa errada, com etiqueta bonita e produto trocado. O dashboard é o armazém. O agente é o entregador. E o profissional de BI, o armazenista que decide o que existe, onde está e com que etiqueta. Note que o armazenista não ficou mais visível para o cliente final — mas ficou mais poderoso: é ele que determina o que o entregador pode oferecer. Quando o armazém é bagunçado, o entregador passa a inventar o que não tem, e o cliente recebe o que não pediu.
 
@@ -829,7 +824,7 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 
 ---
 
-## Desafio do Analista
+## Na prática
 
 **Cenário:** Você vai construir o primeiro tijolo da camada semântica da sua empresa.
 
@@ -838,7 +833,6 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 1. Escolha UMA métrica — a mais discutida na sua última reunião.
 2. Escreva a página de definição: fórmula, dono, exceções, fonte, arredondamento.
 3. Peça a assinatura do dono (ou, se o dono for você, publique oficialmente).
-4. Aponte um consumidor real — um dashboard ou um relatório — para essa definição e documente a mudança.
 
 **Checklist:**
 - A definição tem exceções escritas — ou só o caminho feliz?
@@ -880,66 +874,44 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 ---
 ## Duas telas, dois números
 ### Se dois sistemas dão dois números para a mesma pergunta, qual deles você levaria para a reunião?
-O diretor financeiro abre o painel gerado pelo novo assistente de IA. Está bonito: dois gráficos, uma conclusão em destaque, atualizado em tempo real. Ele olha o número da margem. Depois abre a planilha mestra dele, a mesma que usa há seis anos. O número é outro — 3,4 pontos de diferença. Ele faz a pergunta que toda diretoria vai fazer na era dos agentes: "qual dos dois está certo?" Ninguém na sala sabe responder na hora. E é exatamente esse o problema. Não a máquina errada — a **confiança** sem base. A resposta curta para a pergunta que abre o estudo: nenhum dos dois está provado, e provar qual deles sobrevive é o seu ofício. Ele faz a pergunta que toda diretoria vai fazer na era dos agentes: "qual dos dois está certo?" Ninguém na sala sabe responder na hora. E é exatamente esse o problema. Não a máquina errada — a **confiança** sem base.
-
+O diretor financeiro abre o painel gerado pelo novo assistente de IA. Está bonito: dois gráficos, uma conclusão em destaque, atualizado em tempo real. Ele olha o número da margem. Depois abre a planilha mestra dele, a mesma que usa há seis anos. O número é outro — 3,4 pontos de diferença. A resposta curta para a pergunta que abre o estudo: nenhum dos dois está provado, e provar qual deles sobrevive é o seu ofício. Ele faz a pergunta que toda diretoria vai fazer na era dos agentes: "qual dos dois está certo?" Ninguém na sala sabe responder na hora. E é exatamente esse o problema. Não a máquina errada — a **confiança** sem base.
 ---
 ## O custo da confiança quebrada
+### Se ninguém confia no número, quanto a empresa perga por isso?
+Confiança é um ativo com preço, e ele aparece na conta de três formas. A primeira é o tempo: cada vez que dois números discordam, alguém para de trabalhar para descobrir qual vale. Uma hora de reunião de seis pessoas custa o equivalente a um dia inteiro de trabalho de uma delas — e ela foi gasta comparando planilha, não decidindo nada. A segunda forma é a velocidade da decisão. Quando a diretoria desconfia do número, ela adia. E adiar tem preço: a campanha que não sai no mês, o estoque que não é reposicionado, o desconto que não é aprovado. O custo da desconfiança raramente aparece no relatório — aparece na oportunidade que passou.
 
-### Se ninguém confia no número, quanto a empresa peraga por isso?
-
-Confiança é um ativo com preço, e ele aparece na conta de três formas. A primeira é o tempo: cada vez que dois números discordam, alguém para de trabalhar para descobrir qual vale. Uma hora de reunião de seis pessoas custa o equivalente a um dia inteiro de trabalho de uma delas — e ela foi gasta comparando planilha, não decidindo nada.
-
-A segunda forma é a velocidade da decisão. Quando a diretoria desconfia do número, ela adia. E adiar tem preço: a campanha que não sai no mês, o estoque que não é reposicionado, o desconto que não é aprovado. O custo da desconfiança raramente aparece no relatório — aparece na oportunidade que passou.
-
-A terceira forma é a mais perigosa: a decisão tomada mesmo assim. Sem confiança no número, o diretor escolhe com o instinto e justifica depois com o dado que calhou de estar na tela. É assim que uma empresa entra num projeto de oito milhões convencida de que a análise apoiou.
-
-Some as três e você tem o argumento deste estudo: confiança não é luxo de purista. É infraestrutura de decisão — e é a parte que a IA não gera, só consome.
+A terceira forma é a mais perigosa: a decisão tomada mesmo assim. Sem confiança no número, o diretor escolhe com o instinto e justifica depois com o dado que calhou de estar na tela. É assim que uma empresa entra num projeto de oito milhões convencida de que a análise apoiou. Some as três e você tem o argumento deste estudo: confiança não é luxo de purista. É infraestrutura de decisão — e é a parte que a IA não gera, só consome.
 
 ## A crise de confiança é anterior à IA
 ### A desconfiança nos números nasceu com a IA — ou só ficou mais rápida?
 Antes que alguém culpe a tecnologia pela desconfiança, olhe os números. A edição de 2025 do relatório da Precisely com a Drexel University — pesquisa anual publicada em setembro de 2024, com mais de 550 profissionais de dados e analytics — mostrou que **67% não confiam completamente** nos dados que usam para decidir — um salto em relação aos 55% do ano anterior. E apenas **12%** dizem que seus dados estão prontos para iniciativas de IA. Ou seja: a desconfiança já existia. O que a IA fez foi **aumentar a temperatura** — porque a produção ficou rápida, e erro rápido é erro em escala. Um relatório errado feito à mão demora; um relatório errado feito por agente se multiplica por cinquenta telas antes do café da manhã.
-
 ---
 ## A alucinação analítica tem assinatura
 ### Como reconhecer uma alucinação analítica antes que ela vire decisão?
-Diferente da alucinação de texto, que costuma ser absurda e fácil de detectar, a alucinação analítica é **plausível**. Ela chega bem-vestida, com número na casa dos decimais, gráfico limpo e conclusão confiante. Quatro sinais a denunciam:
-1. **Precisão suspeita.** Número redondo demais, variação exata demais, sem explicar de onde veio.
-2. **Resposta que muda.** A mesma pergunta, em dias diferentes, devolve valores diferentes — o sintoma clássico da definição não certificada (capítulo 6).
-3. **Fonte e frescor ausentes.** Ninguém sabe dizer quando o dado foi carregado e por qual pipeline.
-4. **Plausibilidade excessiva.** O número confirma exatamente o que todos queriam ouvir. Desconfie quando a realidade cooperar demais com a expectativa.
-O mais perigoso dos quatro é o último. Erro absurdo gera discussão. Erro plausível gera decisão — e decisão errada custa caro.
+Diferente da alucinação de texto, que costuma ser absurda e fácil de detectar, a alucinação analítica é **plausível**. Ela chega bem-vestida, com número na casa dos decimais, gráfico limpo e conclusão confiante. Quatro sinais a denunciam: 1. **Precisão suspeita.** Número redondo demais, variação exata demais, sem explicar de onde veio. 2. **Resposta que muda.** A mesma pergunta, em dias diferentes, devolve valores diferentes — o sintoma clássico da definição não certificada (capítulo 6). 3. **Fonte e frescor ausentes.** Ninguém sabe dizer quando o dado foi carregado e por qual pipeline. 4. **Plausibilidade excessiva.** O número confirma exatamente o que todos queriam ouvir. Desconfie quando a realidade cooperar demais com a expectativa. O mais perigoso dos quatro é o último. Erro absurdo gera discussão. Erro plausível gera decisão — e decisão errada custa caro.
+
 ---
 ## Os quatro sinais, com exemplo
-
 ### Como os quatro sinais da alucinação analítica aparecem no dia a dia?
+O sinal da **precisão suspeita** é o mais fácil de pegar. Um relatório diz que a ruptura subiu 23,7% — com uma casa decimal, numa métrica que nunca teve casa decimal na história da empresa. Número redondo demais e preciso demais ao mesmo tempo é assinatura de quem não sabe o que está medindo. O sinal da **resposta que muda** é o mais comum. A mesma pergunta sobre a margem, feita na segunda e na quinta, devolve 22,7% e 19,4%. A máquina não está mentindo: ela está escolhendo, a cada pergunta, uma entre várias definições possíveis — sem contar qual escolheu. Esse é o sintoma clássico da definição não certificada, que veremos em detalhes no Capítulo 6.
 
-O sinal da **precisão suspeita** é o mais fácil de pegar. Um relatório diz que a ruptura subiu 23,7% — com uma casa decimal, numa métrica que nunca teve casa decimal na história da empresa. Número redondo demais e preciso demais ao mesmo tempo é assinatura de quem não sabe o que está medindo.
-
-O sinal da **resposta que muda** é o mais comum. A mesma pergunta sobre a margem, feita na segunda e na quinta, devolve 22,7% e 19,4%. A máquina não está mentindo: ela está escolhendo, a cada pergunta, uma entre várias definições possíveis — sem contar qual escolheu. Esse é o sintoma clássico da definição não certificada, que veremos em detalhes no Estudo 6.
-
-O sinal da **fonte e frescor ausentes** é o mais ignorado. Ninguém sabe dizer quando o dado foi carregado, por qual processo, nem de que sistema ele veio. Um número sem linhagem não é um número: é uma opinião com formatação.
-
-O quarto sinal é o mais perigoso: a **plausibilidade excessiva**. O número confirma exatamente o que todos queriam ouvir. Erro absurdo gera discussão; erro plausível gera decisão — e decisão errada custa caro.
+O sinal da **fonte e frescor ausentes** é o mais ignorado. Ninguém sabe dizer quando o dado foi carregado, por qual processo, nem de que sistema ele veio. Um número sem linhagem não é um número: é uma opinião com formatação. O quarto sinal é o mais perigoso: a **plausibilidade excessiva**. O número confirma exatamente o que todos queriam ouvir. Erro absurdo gera discussão; erro plausível gera decisão — e decisão errada custa caro.
 
 ## O protocolo de verificação de dez minutos
 ### Qual é o protocolo de dez minutos que separa um número confiável de um chute bem-vestido?
-Não existe método que elimine o erro. Existe método que o encontra antes da reunião. Quatro checagens, dez minutos, na seguinte ordem:
-1. **Fonte e frescor:** de onde veio o dado, quando foi carregado, por qual processo. Se ninguém sabe, o número não entra na reunião.
-2. **Definição certificada:** a métrica bate com a definição oficial do capítulo 6? Se não bate, o problema é de governo, não de cálculo.
-3. **Amostra manual:** pegue um pedaço pequeno e confira na ponta — contagem física, extrato, planilha de origem. A divergência aparece na amostra antes de aparecer no relatório.
-4. **Cruzamento:** o número se sustenta em um segundo sistema independente? Se dois sistemas diferentes convergem, a confiança sobe de patamar.
+Não existe método que elimine o erro. Existe método que o encontra antes da reunião. Quatro checagens, dez minutos, na seguinte ordem: 1. **Fonte e frescor:** de onde veio o dado, quando foi carregado, por qual processo. Se ninguém sabe, o número não entra na reunião. 2. **Definição certificada:** a métrica bate com a definição oficial do capítulo 6? Se não bate, o problema é de governo, não de cálculo. 3. **Amostra manual:** pegue um pedaço pequeno e confira na ponta — contagem física, extrato, planilha de origem. A divergência aparece na amostra antes de aparecer no relatório. 4. **Cruzamento:** o número se sustenta em um segundo sistema independente? Se dois sistemas diferentes convergem, a confiança sobe de patamar.
+
 Um analista sênior que faz isso em dez minutos vale mais que dez que produzem em dez segundos — porque o custo do erro sempre foi maior que o custo da conferência.
 ---
 ## A regra que a IA não revoga
 ### Se a máquina erra com confiança, o que continua sendo só seu?
 Cole Nussbaumer Knaflic, fundadora do storytelling with data, mantém em 2026 uma regra que resume este capítulo: nunca apresente um gráfico que você não consegue explicar. A regra não é nova. O que mudou é que hoje é muito fácil gerar um gráfico que você não sabe explicar — e apresentar. A responsabilidade não mudou de mão. Se o seu nome está no slide, o seu julgamento está por trás dele. Máquina não assina. Você assina.
-
 ---
 ## Da Minha Trajetória
 **OS TRÊS SLIDES E A PERGUNTA QUE SEMPRE VEM**
 Em 2022, na Stanley Black & Decker, apresentei ao board em três slides. Aprendi cedo que a pergunta que vem depois do número não é "esse número está bonito?". É "de onde veio esse número?".
 Por isso eu não levava um número sem a definição, a fonte e o limite escritos ao lado. Quando a pergunta vinha - e ela sempre vinha -, a resposta estava no próprio slide, e a reunião seguia para a decisão. Quando não estava, a reunião virava uma caça ao dado, e a confiança do grupo ia embora antes da conclusão.
-**Conexão com o estudo:** confiança não nasce do número certo. Nasce de quem consegue explicar o número - fonte, método e limite - em trinta segundos, sem pedir ajuda a ninguêm. E isso a máquina não faz por você.
+**Conexão com o estudo:** confiança não nasce do número certo. Nasce de quem consegue explicar o número - fonte, método e limite - em trinta segundos, sem pedir ajuda a ninguém. E isso a máquina não faz por você.
 ---
 ## Caso Ilustrativo (Hipotético)
 **O problema:** Uma rede de farmácias implementou um agente para gerar a previsão semanal de demanda por categoria. As previsões vinham impecáveis — gráficos, intervalo de confiança, recomendações de compra. O time de supply adotou.
@@ -953,13 +925,12 @@ Por isso eu não levava um número sem a definição, a fonte e o limite escrito
 - **Detector de mudança de resposta:** faça a mesma pergunta em dias diferentes e compare. Se a resposta muda, você encontrou um problema de definição, não de dado.
 - **Limite crítico:** a checagem final é humana. A máquina pode acelerar a dúvida; ela não pode carregar a responsabilidade.
 ---
-## Desafio do Analista
+## Na prática
 **Cenário:** Você vai submeter um número da sua rotina ao protocolo de verificação de dez minutos.
 **Sua missão:**
 1. Escolha um número que você apresentou ou consumiu na última semana.
 2. Rode as quatro checagens (fonte e frescor; definição certificada; amostra manual; cruzamento) e anote o resultado de cada uma.
 3. Se alguma falhar, escreva a ação corretiva com dono e prazo.
-4. Escreva uma frase para o seu time sobre o que a checagem revelou.
 **Checklist:**
 - Eu consegui dizer a fonte e a data de carga sem pedir ajuda?
 - A amostra manual foi feita de verdade — ou apenas imaginada?
@@ -967,17 +938,11 @@ Por isso eu não levava um número sem a definição, a fonte e o limite escrito
 - A frase final seria compreensível por alguém de fora da área de dados?
 ---
 ## Como responderia?
-
 *Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo?*
-
 *Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos?*
-
 *Pergunta para você: Por que "máquina não assina, você assina" muda a sua rotina de trabalho?*
-
-Se a confiança é o ativo, o próximo estudo mostra o que a destrói em escala: o BI slop e a economia da atenção executiva. Confiança sem leitor é confiança guardada em gaveta.
-
+Se a confiança é o ativo, o próximo capítulo mostra o que a destrói em escala: o BI slop e a economia da atenção executiva. Confiança sem leitor é confiança guardada em gaveta.
 ---
-
 ## Referências
 [1] Precisely + Drexel University LeBow College of Business. *Data Integrity Trends and Insights — 2025 Outlook*. 09/2024. precisely.com.
 [2] Knaflic, Cole Nussbaumer. "Data storytelling in the age of AI: what humans still do best". storytelling with data, 23/04/2026.
@@ -1070,7 +1035,7 @@ Existe ainda um portfólio a administrar, e quase ninguém administra. Suas peç
 
 E como se mede isso, afinal? Por uma métrica simples e cruel: **quantas peças suas mudaram uma decisão nos últimos noventa dias.** Não cliques, não aberturas, não elogios no corredor. Decisão. Se a sua resposta for "não sei", você está no terreno do slop — não por excesso de produção, mas por ausência de medida. E se a resposta for um número pequeno, o remédio não é publicar mais: é escolher melhor as três.
 
-Se você fizer apenas uma coisa depois deste estudo, faê esta: na próxima segunda-feira, liste as dez últimas peças que a sua equipe publicou e risque as que não mudaram nenhuma decisão. O que sobrar é o seu portfólio real — e ele é quase sempre menor, e melhor, do que você imagina.
+Se você fizer apenas uma coisa depois deste estudo, faça esta: na próxima segunda-feira, liste as dez últimas peças que a sua equipe publicou e risque as que não mudaram nenhuma decisão. O que sobrar é o seu portfólio real — e ele é quase sempre menor, e melhor, do que você imagina.
 
 ## Da Minha Trajetória
 
@@ -1105,7 +1070,7 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 
 ---
 
-## Desafio do Analista
+## Na prática
 
 **Cenário:** Você vai auditar a produção da sua equipe sob a ótica da atenção.
 
@@ -1114,7 +1079,6 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 1. Liste tudo o que a sua equipe publicou nos últimos trinta dias (relatórios, boletins, dashboards).
 2. Marque cada item com uma pergunta honesta: "alguém tomou uma decisão por causa disso?"
 3. Escolha um item para cancelar e um para promover (mover para o topo da atenção).
-4. Escreva a regra de curadoria do seu time em uma frase.
 
 **Checklist:**
 - A taxa de "decisão tomada" foi medida de verdade, não estimada por educação?
@@ -1217,13 +1181,12 @@ Voltei enxergando a LGPD com outros olhos. Ela não é burocracia que atrasa a a
 - **RIPD assistido:** a máquina ajuda a redigir o relatório de impacto a partir da descrição do tratamento. Ela organiza; você e o DPO respondem pelo conteúdo.
 - **Limite crítico:** a lei não distingue erro de boa-fé. Se o dado saiu, a responsabilidade é da empresa — e de quem assinou.
 ---
-## Desafio do Analista
+## Na prática
 **Cenário:** Você vai mapear a fronteira de soberania do seu próprio trabalho.
 **Sua missão:**
 1. Liste as três bases de dados que você mais usa e classifique cada uma: pública, interna, confidencial/pessoal.
 2. Para cada base, responda: ela já passou por alguma ferramenta pública de IA? Se sim, registre o ocorrido.
 3. Escreva o fluxo seguro para a sua análise mais frequente (onde o dado vive, quem aprova, como a IA é usada).
-4. Escreva uma frase sobre o que você vai propor ao seu gestor sobre o tema.
 **Checklist:**
 - A classificação de sensibilidade foi feita com critério — ou com "acho que"?
 - O fluxo seguro tem um aprovador nomeado?
@@ -1237,7 +1200,7 @@ Voltei enxergando a LGPD com outros olhos. Ela não é burocracia que atrasa a a
 
 *Pergunta para você: Que dados nunca devem ser colados em uma ferramenta pública de IA?*
 
-Se a soberania é a regra do jogo, o próximo estudo é sobre o jogador: o profissional que ninguém substitui barato. O Estudo 10 desenha o seu perfil — do T ao Pente.
+Se a soberania é a regra do jogo, o próximo capítulo é sobre o jogador: o profissional que ninguém substitui barato. O Capítulo 10 desenha o seu perfil — do T ao Pente.
 
 ---
 
@@ -1259,13 +1222,11 @@ Se a soberania é a regra do jogo, o próximo estudo é sobre o jogador: o profi
 Leia comigo um anúncio de vaga — montado a partir de dezenas reais que circulam em 2026, com os nomes trocados:
 *"Analista de BI Sênior. Requisitos: SQL e modelagem dimensional; domínio do ciclo comercial (sell-in, sell-out, ruptura); experiência com agentes de IA aplicados a analytics; capacidade de comunicar recomendações à diretoria."*
 Repare na soma: técnica + negócio + máquina + narrativa. Não é uma vaga. É um **pente.** E é exatamente esse o profissional que este livro inteiro preparou. O conceito é antigo e você já o conhece do livro 1: o profissional em **T** — uma barra vertical de profundidade técnica e uma barra horizontal de conhecimento de negócio e comunicação. A ideia vem de longe (a referência mais antiga é de David Guest, em 1991, popularizada por Tim Brown, da IDEO) e funcionou por trinta anos. O problema é que, em 2026, a barra horizontal deixou de ser diferencial. Todo mundo tem alguma amplitude. O diferencial passou a ser o **pente:** uma especialidade principal profunda, com dois ou três dentes longos e complementares — imagem que o debate de carreira vem usando desde 2025 (o perfil "comb-shaped", em inglês) e que aqui eu adapto ao nosso contexto de BI.
-
 Uma ressalva para não parecer contradição com o capítulo 1: escassa e suficiente não são a mesma coisa. A barra horizontal continua sendo a mais escassa do mercado — o que mudou é que ela deixou de ser suficiente sozinha. Todo mundo tem um pouco; quase ninguém tem o bastante.
 ---
 ## Por que a horizontal já não basta
 ### Se a barra horizontal virou commodity, o que ainda separa você da fila?
 A razão é econômica, não vaidade. O Barômetro de Empregos de IA 2025, da PwC, analisou quase um bilhão de anúncios e concluiu que as competências mudam **66% mais rápido** nas ocupações mais expostas à IA — e que quem tem habilidades de IA ganha um **prêmio salarial de 56%**. A Gupy mostrou que as vagas com menção a IA no Brasil cresceram 110,7% em um ano, e que a IA **transforma funções antes de criar cargos novos.** Some tudo e você tem um mercado que paga mais por quem recombinar competências — e que não espera você virar "outra pessoa". Espera que você some camadas ao que já é. O LinkedIn, na sua lista de habilidades em ascensão de 2025, colocou o letramento em IA no topo, ao lado de criatividade e adaptabilidade. A DataCamp, na pesquisa *State of Data & AI Literacy 2025*, mostrou que o letramento em IA é a competência que mais cresce na demanda do C-level.
-
 E tem uma evidência bonita de como a coisa funciona na prática. O Índice Econômico da Anthropic — que analisa o uso real de IA no trabalho — mostrou que 57% dos usos são aumentativos (a pessoa iterando com a máquina), que apenas 4% das ocupações têm mais de três quartos de suas tarefas feitas por IA, e que a IA entra **por tarefas**, não por cargos. Você não é substituído em bloco. Você é recomposto tarefa por tarefa — e quem tem mais dentes, recompõe mais alto.
 ---
 ## Os três dentes que estão faltando na maioria dos pentes
@@ -1276,34 +1237,21 @@ E tem uma evidência bonita de como a coisa funciona na prática. O Índice Econ
 A soma dos três com a sua barra vertical (modelagem, SQL, qualidade) é um perfil que a máquina não copia — porque máquina não tem domínio vivido, não responde por decisão e não senta na reunião.
 ---
 ## O dente que a máquina não pode ter
-
 ### Se a máquina pode ter qualquer dente técnico, qual é o que sobra?
-
 Yoshua Bengio — um dos três pais da IA moderna, o cientista mais citado do mundo na área — deu em 2025 o conselho de carreira mais direto que ouvi nos últimos anos. Perguntado o que ensinar ao neto de quatro anos, respondeu: trabalhe no ser humano que você pode se tornar. E completou: se eu estiver num hospital, eu quero um ser humano segurando a minha mão enquanto estou ansioso ou com dor. O toque humano vai valer cada vez mais.
-
-Leia isso como quem lê um mapa do mercado. Bengio não disse "aprenda a programar". Disse que a parte de nós que persiste é justamente a que não se terceiriza: cuidar, explicar, sustentar uma decisão, estar presente. Para o profissional de BI, a tradução é esta: a máquina terá todos os dentes técnicos que existirem. O dente que ela não pode ter é o de responder por alguém — assinar embaixo, olhar no olho, dizer "eu Confiro".
-
-É por isso que o pente deste livro não é uma lista de cursos. É uma lista de responsabilidades que você assume — e cada dente que você adiciona é mais uma responsabilidade que a empresa pode te dar.
+Leia isso como quem lê um mapa do mercado. Bengio não disse "aprenda a programar". Disse que a parte de nós que persiste é justamente a que não se terceiriza: cuidar, explicar, sustentar uma decisão, estar presente. Para o profissional de BI, a tradução é esta: a máquina terá todos os dentes técnicos que existirem. O dente que ela não pode ter é o de responder por alguém — assinar embaixo, olhar no olho, dizer "eu confiro". É por isso que o pente deste livro não é uma lista de cursos. É uma lista de responsabilidades que você assume — e cada dente que você adiciona é mais uma responsabilidade que a empresa pode te dar.
 
 ## Como escolher seus dentes sem se dispersar
 ### Como escolher os seus dentes sem virar um catálogo de cursos?
-Três critérios, nessa ordem:
-1. **O que o seu mercado paga.** Olhe dez anúncios da sua região para a vaga que você quer em dois anos. O que aparece em todos?
-2. **Onde você já tem tração.** O que as pessoas já te pedem ajuda? Dente nasce de tração, não de curso.
-3. **O que compõe com o seu core.** O dente que substitui sua especialidade é distração; o que multiplica, é investimento.
-E um aviso de quem caminha há mais de uma década: **cuidado com a dispersão.** Uma coleção de dez certificados e nenhuma profundidade não é pente — é sorte grande, e sorte grande não é estratégia. Melhor dois dentes fundos que quatro atrofiados. Hassabis, o CEO do Google DeepMind, deu o conselho mais direto do livro 2, na conversa que citamos no capítulo 2: *combine as ferramentas com outro domínio no qual você já é especialista.* A máquina é o fermento. O pão é o seu domínio.
+Três critérios, nessa ordem: 1. **O que o seu mercado paga.** Olhe dez anúncios da sua região para a vaga que você quer em dois anos. O que aparece em todos? 2. **Onde você já tem tração.** O que as pessoas já te pedem ajuda? Dente nasce de tração, não de curso. 3. **O que compõe com o seu core.** O dente que substitui sua especialidade é distração; o que multiplica, é investimento.
 
+E um aviso de quem caminha há mais de uma década: **cuidado com a dispersão.** Uma coleção de dez certificados e nenhuma profundidade não é pente — é sorte grande, e sorte grande não é estratégia. Melhor dois dentes fundos que quatro atrofiados. Hassabis, o CEO do Google DeepMind, deu o conselho mais direto do livro 2, na conversa que citamos no capítulo 2: *combine as ferramentas com outro domínio no qual você já é especialista.* A máquina é o fermento. O pão é o seu domínio.
 ---
 ## O dente se prova no pedido, não no curso
-
 ### Como saber se um dente está funcionando antes de terminar o curso?
-
-Um dente só vale quando alguém pede por ele. Não quando você termina o certificado — quando um colega diz "você pode dar uma olhada nisso?" num assunto que, três meses antes, teria ido para outra pessoa. O pedido é a prova do mercado interno; o certificado é apenas a sua.
-
-Existe um teste simples, e ele cabe numa semana. Escolha o dente que você quer construir e ofereça uma coisa concreta a alguém: uma revisão de dez minutos no SQL de um colega, uma leitura de margem de um relatório, uma conversa de vinte minutos com a área comercial. Se a pessoa aceitar e voltar, o dente está nascendo. Se ninguém aceitar, você escolheu um dente que a sua empresa não usa — e é melhor descobrir isso numa conversa do que num ano de curso.
+Um dente só vale quando alguém pede por ele. Não quando você termina o certificado — quando um colega diz "você pode dar uma olhada nisso?" num assunto que, três meses antes, teria ido para outra pessoa. O pedido é a prova do mercado interno; o certificado é apenas a sua. Existe um teste simples, e ele cabe numa semana. Escolha o dente que você quer construir e ofereça uma coisa concreta a alguém: uma revisão de dez minutos no SQL de um colega, uma leitura de margem de um relatório, uma conversa de vinte minutos com a área comercial. Se a pessoa aceitar e voltar, o dente está nascendo. Se ninguém aceitar, você escolheu um dente que a sua empresa não usa — e é melhor descobrir isso numa conversa do que num ano de curso.
 
 O dente também se prova no tempo. Um dente de verdade aparece na sua conversa de corredor seis meses depois, sem você ter pensado nele. Você usa a palavra "cobertura" sem precisar parar para lembrar o que significa. Essa naturalidade é o sinal de que a barra horizontal endureceu — e ela só vem de uso, não de estudo.
-
 ## Da Minha Trajetória
 **A PONTE**
 Durante boa parte da minha carreira, eu fui a ponte entre TI e negócio: traduzia necessidade comercial em requisito de informação.
@@ -1322,13 +1270,12 @@ Anos antes da Stanley Black & Decker, ainda na Newell Brands, quando meu primeir
 - **Simulação de entrevista:** o modelo faz o papel do diretor cético (capítulo 5) e testa se suas respostas carregam consequência e ação.
 - **Limite crítico:** escolher dente é decisão de carreira — envolve o seu contexto, a sua região e o que você gosta de fazer. A máquina apresenta opções. A escolha, e o preço de não escolher, são seus.
 ---
-## Desafio do Analista
+## Na prática
 **Cenário:** Você vai desenhar o seu próprio pente.
 **Sua missão:**
 1. Escreva a sua barra vertical em três itens (o que você faz melhor que 80% das pessoas).
 2. Liste dez anúncios de vaga-alvo (cargo que você quer em dois anos) e marque as competências que aparecem em todos.
 3. Escolha DOIS dentes: um que o mercado paga e você tem tração; outro que o mercado paga e você quer construir.
-4. Escreva o plano do dente novo: o que estudar, com quem praticar, o que entregar em 90 dias como prova.
 **Checklist:**
 - A barra vertical tem três itens concretos — ou genéricos tipo "análise de dados"?
 - Os dentes vêm de anúncios reais, não de palpite?
@@ -1336,17 +1283,11 @@ Anos antes da Stanley Black & Decker, ainda na Newell Brands, quando meu primeir
 - Eu escolhi no máximo dois dentes novos (sem dispersão)?
 ---
 ## Como responderia?
-
 *Pergunta para você: Qual é a diferença entre o perfil em T e o perfil em pente?*
-
 *Pergunta para você: Quais são os três dentes que o mercado está pagando para ter?*
-
 *Pergunta para você: Como escolher um dente sem se dispersar — e como saber que ele está funcionando?*
-
-Se o Estudo 10 desenhou o profissional, o Estudo 11 é o plano de noventa dias para chegar lá — começando na segunda-feira, com o que você já tem.
-
+Se o Capítulo 10 desenhou o profissional, o Capítulo 11 é o plano de noventa dias para chegar lá — começando na segunda-feira, com o que você já tem.
 ---
-
 ## Referências
 [1] Conceito de David Guest (The Independent, 1991), popularizado por Tim Brown (IDEO) — rastreado via Wikipedia, verbete *T-shaped skills*.
 [2] PwC. *Barômetro de Empregos de IA 2025* (prêmio salarial de 56% para habilidades de IA; competências mudando 66% mais rápido). 08/2025. pwc.com.br.
@@ -1366,53 +1307,33 @@ Se o Estudo 10 desenhou o profissional, o Estudo 11 é o plano de noventa dias p
 ## Segunda-feira, nove da manhã
 ### O que fazer nesta segunda-feira, sem esperar permissão de ninguém?
 Você fecha este livro — ou melhor, fecha a tela — e é segunda-feira, nove da manhã. A caixa de e-mails está cheia, a reunião de resultado é quarta, e o comunicado de demissões da sua empresa ainda não chegou. Ou já chegou. A pergunta que fica não é "o futuro vai ser assim?". É: **o que eu faço primeiro?** Este capítulo é a resposta. Não em teoria — em três movimentos de trinta dias cada um, dando noventa dias de trabalho visível. Se você fizer só o primeiro, já estará à frente da maior parte do mercado. Se fizer os três, você terá mudado de patamar — e de faixa salarial — antes que a próxima onda chegue.
-
 ---
 ## O que fazer antes de qualquer movimento
-
 ### Antes do dia 1, o que conferir para o plano não virar mais uma lista?
+Antes de marcar a primeira tarefa, três conferências. A primeira é o inventário honesto: o que a sua equipe entrega hoje, quem consome, e o que aconteceria se parasse. A maior parte das pessoas descobre, nessa hora, que metade do que produz não tem consumidor identificado — e essa metade é o primeiro lugar para cortar, antes de qualquer curso. A segunda conferência é a Medida da de mês: qual número você vai olhar daqui a noventa dias para saber se funcionou? Sem medida, plano vira boa intenção com data. Com medida, plano vira projeto — e projeto tem dono, prazo e revisão.
 
-Antes de marcar a primeira tarefa, três conferências. A primeira é o inventário honesto: o que a sua equipe entrega hoje, quem consome, e o que aconteceria se parasse. A maior parte das pessoas descobre, nessa hora, que metade do que produz não tem consumidor identificado — e essa metade é o primeiro lugar para cortar, antes de qualquer curso.
-
-A segunda conferência é a Medida da sem(mês): qual número você vai olhar daqui a noventa dias para saber se funcionou? Sem medida, plano vira boa intenção com data. Com medida, plano vira projeto — e projeto tem dono, prazo e revisão.
-
-A terceira é a pergunta incômoda: se você fizesse apenas um dos três movimentos, qual seria? A resposta certa é quase sempre o Movimento 1 — diagnosticar. Não porque fundação e amplitude não importem, mas porque diagnósticar é o que evita construir o fundamento errado com esforço de herói.
-
+A terceira é a pergunta incômoda: se você fizesse apenas um dos três movimentos, qual seria? A resposta certa é quase sempre o Movimento 1 — diagnosticar. Não porque fundação e amplitude não importem, mas porque diagnosticar é o que evita construir o fundamento errado com esforço de herói.
 ## Movimento 1 (dias 1 a 30): diagnosticar antes de remédio
 ### O que diagnosticar nos primeiros trinta dias — e por que diagnosticar antes de remediar?
-Sem diagnóstico, todo plano é ansiedade com cronograma. Quatro levantamentos, uma tarde cada:
-1. **Inventário de tarefas.** Liste o que você faz na semana. Classifique cada item: "a máquina já absorve", "absorve com supervisão", "só humano faz". (Capítulo 3.)
-2. **Teste de confiança.** Pegue três números que você consome ou produz e submeta ao protocolo de verificação de dez minutos. O que falhar é a sua fila de trabalho. (Capítulo 7.)
-3. **Mapa de definições.** Para as três métricas que mais geram discussão, verifique se existe definição única, com dono, escrita. Onde não existir, você encontrou o primeiro tijolo da camada semântica. (Capítulo 6.)
-4. **Raio-X de perfil.** Compare o seu currículo com dez anúncios da vaga que você quer em dois anos. Anote os dentes que faltam. (Capítulo 10.)
+Sem diagnóstico, todo plano é ansiedade com cronograma. Quatro levantamentos, uma tarde cada: 1. **Inventário de tarefas.** Liste o que você faz na semana. Classifique cada item: "a máquina já absorve", "absorve com supervisão", "só humano faz". (Capítulo 3.) 2. **Teste de confiança.** Pegue três números que você consome ou produz e submeta ao protocolo de verificação de dez minutos. O que falhar é a sua fila de trabalho. (Capítulo 7.) 3. **Mapa de definições.** Para as três métricas que mais geram discussão, verifique se existe definição única, com dono, escrita. Onde não existir, você encontrou o primeiro tijolo da camada semântica. (Capítulo 6.) 4. **Raio-X de perfil.** Compare o seu currículo com dez anúncios da vaga que você quer em dois anos. Anote os dentes que faltam. (Capítulo 10.)
+
 No fim do mês, você tem algo que a maioria dos profissionais não tem: **um retrato honesto da sua posição no novo jogo.**
 ---
 ## Movimento 2 (dias 31 a 60): construir fundação
 ### O que construir entre o trigésimo e o sexagésimo dia?
-Agora a obra. Três entregas concretas:
-1. **Uma página de definição por métrica** — fórmula, dono, exceções, fonte, arredondamento — publicada e assinada pelo dono.
-2. **Um protocolo de verificação rodando** em pelo menos um relatório que vá para a diretoria, com o resultado da checagem documentado.
-3. **Um relatório podado:** cancele ou funda algo que você publica hoje, e comunique a decisão com a razão. (Capítulo 8.)
-Nenhuma dessas entregas pede orçamento, ferramenta nova ou aprovação de comitê. Todas pedem a coisa mais rara do mercado: **critério.**
+Agora a obra. Três entregas concretas: 1. **Uma página de definição por métrica** — fórmula, dono, exceções, fonte, arredondamento — publicada e assinada pelo dono. 2. **Um protocolo de verificação rodando** em pelo menos um relatório que vá para a diretoria, com o resultado da checagem documentado. 3. **Um relatório podado:** cancele ou funda algo que você publica hoje, e comunique a decisão com a razão. (Capítulo 8.) Nenhuma dessas entregas pede orçamento, ferramenta nova ou aprovação de comitê. Todas pedem a coisa mais rara do mercado: **critério.**
+
 ---
 ## Movimento 3 (dias 61 a 90): construir amplitude e orquestração
 ### O que construir nos últimos trinta dias do ciclo?
-1. **Uma conversa por semana com outra área.** Comercial, financeiro, supply, gente. Não para pedir dado — para entender o que os mantém acordados. Foi assim que nasceu o Business Review na minha carreira: de conversa, não de sistema.
-2. **Um termo de negócio novo por semana**, anotado, usado em reunião até soar natural. Em um trimestre, você fala outra língua.
-3. **Um agente interno governado:** escolha UMA tarefa repetitiva sua e monte um fluxo com entrada verificada, saída auditada e trava de segurança. Dentro do perímetro aprovado pela sua empresa. (Capítulo 9.)
-4. **Uma Grande Ideia por análise:** a partir de agora, nenhuma entrega sua sai sem a frase que carrega ponto de vista, consequência e ação. (Capítulo 5.)
+1. **Uma conversa por semana com outra área.** Comercial, financeiro, supply, gente. Não para pedir dado — para entender o que os mantém acordados. Foi assim que nasceu o Business Review na minha carreira: de conversa, não de sistema. 2. **Um termo de negócio novo por semana**, anotado, usado em reunião até soar natural. Em um trimestre, você fala outra língua. 3. **Um agente interno governado:** escolha UMA tarefa repetitiva sua e monte um fluxo com entrada verificada, saída auditada e trava de segurança. Dentro do perímetro aprovado pela sua empresa. (Capítulo 9.) 4. **Uma Grande Ideia por análise:** a partir de agora, nenhuma entrega sua sai sem a frase que carrega ponto de vista, consequência e ação. (Capítulo 5.)
+
 ---
 ## O plano não sobrevive ao primeiro mês sem proteção
-
 ### Se o plano não sobrevive ao primeiro mês, o que protege ele?
+Plano de noventa dias morre por três causas, e nenhuma é falta de vontade. A primeira é a semana que explode: entra um projeto urgente, uma auditoria, uma mudança de diretoria, e a sua hora marcada some. A proteção é agendar a hora antes — trinta minutos, no mesmo horário, toda semana, como reunião de time. Hora não marcada é hora doada. A segunda causa é a solidão. Plano que ninguém sabe que existe é plano que ninguém defende. A proteção é contar a uma pessoa — um colega, o chefe, alguém do time — e pedir que pergunte dele daqui a trinta dias. Contar em voz alta transforma intenção em compromisso.
 
-Plano de noventa dias morre por três causas, e nenhuma é falta de vontade. A primeira é a semana que explode: entra um projeto urgente, uma auditoria, uma mudança de diretoria, e a sua hora marcada some. A proteção é agendar a hora antes — trinta minutos, no mesmo horário, toda semana, como reunião de time. Hora não marcada é hora doada.
-
-A segunda causa é a solidão. Plano que ninguém sabe que existe é plano que ninguém defende. A proteção é contar a uma pessoa — um colega, o chefe, alguém do time — e pedir que pergunte dele daqui a trinta dias. Contar em voz alta transforma intenção em compromisso.
-
-A terceira causa é a métrica errada. Se você medir esforço ("fiz duas horas de curso"), vai colher esforço. Se medir resultado ("uma definição certificada e um consumidor apontado"), vai colher resultado. A proteção é escolher a medida antes de começar — e escrevê-la onde você veja todo dia.
-
-Nada disso é motivação. É proteção de projeto, que é o que separa um plano de uma promessa de ano novo.
+A terceira causa é a métrica errada. Se você medir esforço ("fiz duas horas de curso"), vai colher esforço. Se medir resultado ("uma definição certificada e um consumidor apontado"), vai colher resultado. A proteção é escolher a medida antes de começar — e escrevê-la onde você veja todo dia. Nada disso é motivação. É proteção de projeto, que é o que separa um plano de uma promessa de ano novo.
 
 ## Como medir se está funcionando
 ### Como medir se o plano está funcionando — sem enganar a si mesmo?
@@ -1425,18 +1346,15 @@ E um indicador de mercado, que você acompanha por fora: vagas na sua região ex
 ---
 ## E se, apesar de tudo, você for substituído?
 ### E se, apesar de tudo, você for substituído amanhã?
-Você merece uma resposta honesta, não um sermão. Se acontecer, trinta dias, em quatro passos:
-1. **Inventário do que só você fazia.** A lista dos números que ninguém mais sabe conferir, dos processos que ninguém documentou, das exceções que só na sua cabeça existiam. Essa lista é o seu currículo real — e, ironicamente, a prova de que a sua saída vai custar caro.
-2. **Portfólio de evidências.** Três análises que viraram decisão, com número, antes e depois. Não o que você fez — o que mudou porque você fez.
-3. **Ajuste de mira.** Não disputar vaga de produtor de relatório (a máquina ganha essa). Disputar vaga de auditor, governante e tradutor — onde o mercado está com fome — a mesma escassez de 98% que vimos no capítulo 1.
-4. **Rede antes da necessidade.** Uma conversa por semana com alguém do seu mercado, mesmo quando você está empregado. As melhores portas que eu atravessei na carreira foram abertas por trabalho bem-feito — mas foi gente quem as abriu.
-E um último recado, com o peso de quem já sentiu o frio na barriga: substituição, muitas vezes, não é falha sua. É decisão de estrutura — corte de custo, aposta errada da diretoria, onda que veio para o setor inteiro. Posicionamento é o que você controla daqui para a frente, e é exatamente isso que este livro existe para ajudar a controlar.
+Você merece uma resposta honesta, não um sermão. Se acontecer, trinta dias, em quatro passos: 1. **Inventário do que só você fazia.** A lista dos números que ninguém mais sabe conferir, dos processos que ninguém documentou, das exceções que só na sua cabeça existiam. Essa lista é o seu currículo real — e, ironicamente, a prova de que a sua saída vai custar caro. 2. **Portfólio de evidências.** Três análises que viraram decisão, com número, antes e depois. Não o que você fez — o que mudou porque você fez. 3. **Ajuste de mira.** Não disputar vaga de produtor de relatório (a máquina ganha essa). Disputar vaga de auditor, governante e tradutor — onde o mercado está com fome — a mesma escassez de 98% que vimos no capítulo 1.
+
+4. **Rede antes da necessidade.** Uma conversa por semana com alguém do seu mercado, mesmo quando você está empregado. As melhores portas que eu atravessei na carreira foram abertas por trabalho bem-feito — mas foi gente quem as abriu. E um último recado, com o peso de quem já sentiu o frio na barriga: substituição, muitas vezes, não é falha sua. É decisão de estrutura — corte de custo, aposta errada da diretoria, onda que veio para o setor inteiro. Posicionamento é o que você controla daqui para a frente, e é exatamente isso que este livro existe para ajudar a controlar.
+
 ---
 ## Se você está fora do mercado há mais de um ano
 ### O que fazer se você está fora do mercado há mais de um ano?
-Se esse é o seu caso, o plano acima precisa de uma camada extra. Três movimentos, na ordem:
-1. **Narre a pausa como capítulo, não como silêncio.** "Fiquei um ano estudando, escrevendo e construindo" é um currículo; "fiquei um ano desempregado" é um buraco. A mesma verdade, com enredo. Eu passei três meses em Portugal em 2026 estudando e conhecendo a terra do meu avô — e essa pausa virou combustível para dois livros. Pausa bem contada é ativo.
-2. **Portfólio com consequência.** Duas ou três análises que viraram decisão, com número, antes e depois — ainda que de projeto próprio, estudo de caso público ou trabalho voluntário. Avaliador quer evidência, não saudade.
+Se esse é o seu caso, o plano acima precisa de uma camada extra. Três movimentos, na ordem: 1. **Narre a pausa como capítulo, não como silêncio.** "Fiquei um ano estudando, escrevendo e construindo" é um currículo; "fiquei um ano desempregado" é um buraco. A mesma verdade, com enredo. Eu passei três meses em Portugal em 2026 estudando e conhecendo a terra do meu avô — e essa pausa virou combustível para dois livros. Pausa bem contada é ativo. 2. **Portfólio com consequência.** Duas ou três análises que viraram decisão, com número, antes e depois — ainda que de projeto próprio, estudo de caso público ou trabalho voluntário. Avaliador quer evidência, não saudade.
+
 3. **Realinhamento salarial sem culpa.** O mercado reprecificou a função; reprecificar não é abaixar a cabeça, é recalibrar a entrada. Quem entra pelo valor que entrega hoje sobe mais rápido do que quem insiste no preço de 2024.
 ## Da Minha Trajetória
 **O CONVITE QUE VEIO DO TRABALHO, NÃO DO CURRÍCULO**
@@ -1455,13 +1373,12 @@ Em 2013, ninguém me convidou para nada. Eu estava montando meu primeiro BI na r
 - **Caçador de vagas:** rastreamento semanal de anúncios na sua região com as competências do seu pente — o seu termômetro de mercado.
 - **Limite crítico:** o plano é seu, os indicadores são seus, e a execução é sua. A máquina lembra. Ela não faz.
 ---
-## Desafio do Analista — o último, e o mais importante
+## Na prática — o último, e o mais importante
 **Cenário:** escreva o seu plano de noventa dias e comece hoje.
 **Sua missão:**
 1. Diagnóstico (30 dias): inventário de tarefas, teste de confiança em três números, mapa de definições, raio-X de perfil.
 2. Fundação (60 dias): uma página de definição por métrica, protocolo de verificação rodando, um relatório podado.
 3. Amplitude e orquestração (90 dias): uma conversa semanal fora do seu time, um termo de negócio por semana, um agente interno governado, uma Grande Ideia por análise.
-4. Escreva, em uma frase, o que a sua equipe deve ser reconhecida daqui a noventa dias.
 **Checklist:**
 - O plano cabe na sua semana real — com horário marcado?
 - Cada movimento tem uma entrega que outra pessoa consegue ver?
@@ -1469,17 +1386,11 @@ Em 2013, ninguém me convidou para nada. Eu estava montando meu primeiro BI na r
 - A frase final descreve resultado de negócio, não tarefa?
 ---
 ## Como responderia?
-
 *Pergunta para você: Quais são os três movimentos do plano de noventa dias?*
-
 *Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa?*
-
 *Pergunta para você: O que fazer primeiro se você for substituído amanhã?*
-
-O plano terminou. O Estudo Final fecha o livro com o compromisso — e com a resposta à pergunta que abriu o prefácio.
-
+O plano terminou. O Capítulo Final fecha o livro com o compromisso — e com a resposta à pergunta que abriu o prefácio.
 ---
-
 ## Referências
 [1] World Economic Forum. *The Future of Jobs Report 2025* (170 milhões de empregos criados e 92 milhões deslocados até 2030; 39% das competências transformadas).
 [2] Pesquisa Ford/Datafolha (cobertura Forbes Brasil, 04/2026): 98% das médias e grandes empresas brasileiras com dificuldade de encontrar profissionais de tecnologia.
@@ -1513,7 +1424,7 @@ Vou ser direto, porque você merece: este livro não pode tornar você insubstit
 
 ### Se a prática é o que importa, por que ela é a primeira coisa que sai da agenda?
 
-Existe uma diferença entre ler e praticar, e ela tem data de validade. O que você leu neste libro vai evaporar em semanas se não encontrar uma tarefa real onde pousar. A prática não é uma etapa depois do livro: é o próprio livro, na forma de uma segunda-feira.
+Existe uma diferença entre ler e praticar, e ela tem data de validade. O que você leu neste livro vai evaporar em semanas se não encontrar uma tarefa real onde pousar. A prática não é uma etapa depois do livro: é o próprio livro, na forma de uma segunda-feira.
 
 A regra que torna isso concreto: nada entra na sua rotina sem um consumidor. Uma definição de métrica sem painel apontando para ela é documento. Um protocolo de verificação sem reunião onde ele roda é teoria. Uma conversa com outra área sem pergunta preparada é café. O consumidor é o que transforma conhecimento em ofício — e ele é sempre uma pessoa, com nome, que espera algo de você amanhã.
 
@@ -1559,13 +1470,12 @@ Se eu pudesse voltar aos dezesseis anos, ao office boy da Bristol-Myers entregan
 **A virada:** ele cortou para uma meta: certificar uma métrica por semana, com dono e assinatura. Em noventa dias, tinha doze definições vivas, um protocolo rodando e uma reputação diferente na empresa. A ambição não diminuiu — ela coube na rotina.
 **A lição:** o plano que sobrevive é o que cabe inteiro na sua segunda-feira.
 ---
-## Desafio do Analista — o compromisso final
+## Na prática — o compromisso final
 **Cenário:** o contrato entre você e o seu próprio desenvolvimento.
 **Sua missão:**
 1. Escolha UMA prática deste livro para começar amanhã — uma só, a que você mais precisar.
 2. Defina horário, dia da semana e o que conta como "feito".
 3. Defina quem vai saber (uma pessoa, para criar testemunha).
-4. Daqui a noventa dias, escreva o que mudou — em uma frase.
 **Checklist:**
 - A prática cabe em trinta minutos?
 - Existe um horário marcado na agenda, não uma intenção?

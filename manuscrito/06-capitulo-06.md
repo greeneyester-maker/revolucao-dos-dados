@@ -29,7 +29,7 @@ Porque quase todo mundo confunde a camada semântica com outras três coisas —
 
 A consequência das três confusões é o mesmo sintoma, em empresas de todos os tamanhos: a camada semântica entra no plano estratégico, ganha um patrocinador executivo, atravessa três reformulações de escopo e termina como uma planilha esquecida no drive. Não é problema de tecnologia nem de orçamento — é problema de autoridade. Quem assina a definição de margem nesta empresa? Se a resposta é "o time de dados", a camada já nasce morta, porque quem usa a margem não é o time de dados. A boa notícia é que a barreira de entrada é baixa e o retorno é rápido: uma única métrica certificada, com dono e assinatura, já muda o tom da reunião em que ela é usada — e o efeito é visível na semana seguinte, não no ano seguinte. A camada semântica não começa grande: começa com uma página, uma métrica e uma assinatura. O resto é repetição — e a convicção de que, desta vez, ninguém vai deixar a planilha morrer no drive.
 
-A mesma decepção já foi vivida com o self-service BI: a promessa de deixar cada área montar a própria análise fracassou em boa parte das empresas por falta de letramento de dados — e, mais fundo, pela mesma falta que este estudo ataca. Sem definição certificada, cada pessoa construía o seu próprio número, e ninguém sabia dizer qual era o número da empresa. Toda empresa grande que tem um idioma corporativo começou com alguém que resolveu uma única briga de número e mostrou o resultado na reunião seguinte.
+A mesma decepção já foi vivida com o self-service BI: a promessa de deixar cada área montar a própria análise fracassou em boa parte das empresas por falta de letramento de dados — e, mais fundo, pela mesma falta que este capítulo ataca. Sem definição certificada, cada pessoa construía o seu próprio número, e ninguém sabia dizer qual era o número da empresa. Toda empresa grande que tem um idioma corporativo começou com alguém que resolveu uma única briga de número e mostrou o resultado na reunião seguinte.
 
 ## Por que os agentes precisam dela mais do que você?
 
@@ -62,7 +62,7 @@ Essa é a pergunta que todo profissional de BI faz no segundo mês de convivênc
 
 **A segunda parte: sobrevive — e se valoriza — o dashboard como janela certificada.** Um paper acadêmico de 2026 sobre o futuro dos dashboards na era generativa chega à mesma conclusão que o mercado está desenhando: o valor não está na tela, está no que ela representa. O agente não substitui o painel; ele o consome. Quando você pergunta a margem do trimestre a um agente apoiado sobre a camada semântica, ele lê exatamente o que o painel mostraria — só que sem a moldura. A ThoughtSpot não vende um substituto do dashboard: vende um analista de IA que responde sobre dados governados e "retorna o mesmo número toda vez". A moldura sai; o número fica.
 
-**A terceira parte é a que ninguém conta: o que morre é a tela sem número atrás.** Painel bonito, métrica sem dono, definição solta — isso morria antes da IA e morre mais rápido agora. O agente apenas fotografa o buraco: se a base está errada, ele entrega o erro em segundos, com confiança e em formato de resposta, para quantas pessoas quiserem ouvir. A IA não criou a crise de confiança que veremos em detalhes no Estudo 7; ela apenas aumentou a velocidade do estrago — e velocidade de estrago, em ambiente corporativo, se chama risco operacional. A tela bonita sobre a base fraca deixou de ser um problema estético há muito tempo; na era dos agentes, ela é um problema de caixa, de credibilidade e, em alguns setores, de conformidade. Quem tem o número certificado dorme mais tranquilo; quem tem só a tela bonita torce para ninguém perguntar o porquê.
+**A terceira parte é a que ninguém conta: o que morre é a tela sem número atrás.** Painel bonito, métrica sem dono, definição solta — isso morria antes da IA e morre mais rápido agora. O agente apenas fotografa o buraco: se a base está errada, ele entrega o erro em segundos, com confiança e em formato de resposta, para quantas pessoas quiserem ouvir. A IA não criou a crise de confiança que veremos em detalhes no Capítulo 7; ela apenas aumentou a velocidade do estrago — e velocidade de estrago, em ambiente corporativo, se chama risco operacional. A tela bonita sobre a base fraca deixou de ser um problema estético há muito tempo; na era dos agentes, ela é um problema de caixa, de credibilidade e, em alguns setores, de conformidade. Quem tem o número certificado dorme mais tranquilo; quem tem só a tela bonita torce para ninguém perguntar o porquê.
 
 Pense num armazém. Durante décadas, o cliente ia ao balcão ver o que existia, e o balconista organizava a prateleira para ele achar. Depois chegou o entregador: você pede pelo celular e recebe em casa. Quem anunciou o fim do balcão se esqueceu de uma coisa — sem o armazém organizado, o entregador entrega caixa vazia, ou pior, entrega a caixa errada, com etiqueta bonita e produto trocado. O dashboard é o armazém. O agente é o entregador. E o profissional de BI, o armazenista que decide o que existe, onde está e com que etiqueta. Note que o armazenista não ficou mais visível para o cliente final — mas ficou mais poderoso: é ele que determina o que o entregador pode oferecer. Quando o armazém é bagunçado, o entregador passa a inventar o que não tem, e o cliente recebe o que não pediu.
 
@@ -117,7 +117,7 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 
 ---
 
-## Desafio do Analista
+## Na prática
 
 **Cenário:** Você vai construir o primeiro tijolo da camada semântica da sua empresa.
 
@@ -126,7 +126,6 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 1. Escolha UMA métrica — a mais discutida na sua última reunião.
 2. Escreva a página de definição: fórmula, dono, exceções, fonte, arredondamento.
 3. Peça a assinatura do dono (ou, se o dono for você, publique oficialmente).
-4. Aponte um consumidor real — um dashboard ou um relatório — para essa definição e documente a mudança.
 
 **Checklist:**
 - A definição tem exceções escritas — ou só o caminho feliz?

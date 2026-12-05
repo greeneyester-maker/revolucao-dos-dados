@@ -74,13 +74,13 @@ A primeira é que os dados medem o passado com defasagem. O relatório da Challe
 
 A segunda é que a média esconde a sua cadeira. O saldo positivo de 78 milhões do Fórum Econômico Mundial não chega no formato de "a sua vaga continua existindo". Ele chega como "existirão outras vagas, em outras empresas, com outras exigências". Ninguém é pago com média.
 
-A terceira é a mais incômoda — e é onde este estudo quer chegar: a vaga que sobrou exige as duas coisas. A mesma oportunidade que paga mais pede, no mesmo anúncio, a técnica que a máquina agora ajuda a escrever e o julgamento que a máquina não tem. É por isso que o paradoxo deste capítulo não é um enigma de mercado — é um espelho. A pergunta que ele faz não é "onde estão as vagas?", mas "qual das duas metades da vaga você já tem, e qual está construindo?"
+A terceira é a mais incômoda — e é onde este capítulo quer chegar: a vaga que sobrou exige as duas coisas. A mesma oportunidade que paga mais pede, no mesmo anúncio, a técnica que a máquina agora ajuda a escrever e o julgamento que a máquina não tem. É por isso que o paradoxo deste capítulo não é um enigma de mercado — é um espelho. A pergunta que ele faz não é "onde estão as vagas?", mas "qual das duas metades da vaga você já tem, e qual está construindo?"
 
 E a resposta curta, para fechar: a metade que a máquina escreve você terá de graça, cada vez mais rápido. A metade que a máquina não escreve — auditar, definir, decidir, explicar — é a que está com déficit de 530 mil pessoas no Brasil. É nessa metade que o resto deste livro vai trabalhar.
 
 ---
 
-Se você quiser usar esses números a seu favor, três regras de leitura resolvem a maior parte do nevoeiro. A primeira: prefira o dado à manchete — o relatório da Challenger e o estudo de Stanford dizem coisas muito diferentes do que os títulos dizem, e a diferença casi sempre está no parágrafo de metododia. A segunda: olhe a distribuição, não a média — pergunte "o que aconteceu com quem tem o meu perfil?", nunca "o que aconteceu no mercado?". A terceira, e mais importante: meça a sua cadeira, não o país — duas planilhas com a sua realidade valem mais que dez relatórios com a realidade dos outros.
+Se você quiser usar esses números a seu favor, três regras de leitura resolvem a maior parte do nevoeiro. A primeira: prefira o dado à manchete — o relatório da Challenger e o estudo de Stanford dizem coisas muito diferentes do que os títulos dizem, e a diferença quase sempre está no parágrafo de metododia. A segunda: olhe a distribuição, não a média — pergunte "o que aconteceu com quem tem o meu perfil?", nunca "o que aconteceu no mercado?". A terceira, e mais importante: meça a sua cadeira, não o país — duas planilhas com a sua realidade valem mais que dez relatórios com a realidade dos outros.
 
 O resto deste livro é a aplicação dessas três regras à sua carreira. Se depois dele você conseguir olhar uma manchete sobre demissões em IA e responder, em uma frase, o que ela significa para a sua mesa — e o que fazer na segunda-feira —, ele cumpriu o papel.
 
@@ -125,7 +125,7 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 
 ---
 
-## Desafio do Analista
+## Na prática
 
 **Cenário:** Você apresenta ao seu diretor, em uma página, o diagnóstico do Paradoxo 2026 na sua própria empresa.
 
@@ -134,7 +134,6 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 1. CORTES: levante (ou estime com honestidade) quantas posições do seu time saíram nos últimos 12 meses e quais tarefas elas faziam.
 2. VAGAS: levante quantas vagas de dados foram abertas no mesmo período e quais habilidades elas pedem.
 3. CLASSIFIQUE: divida as tarefas do seu time em três colunas — "a máquina já absorve", "a máquina absorve com supervisão", "só humano faz".
-4. DECISÃO: escreva uma frase recomendando o que a sua equipe deveria aprender nos próximos seis meses.
 
 **Checklist:**
 - Eu separei tarefas de cargos, em vez de tratar "meu trabalho" como um bloco só?

@@ -6,7 +6,7 @@
 ### Se a máquina aperta o botão melhor, o que aconteceu com o trabalho que havia por trás dele?
 Durante anos, existiu — e em muitas empresas ainda existe — um personagem silencioso na sala de reuniões. Não é o analista que decide. É o analista que **busca**: "me traz o dado de vendas do mês", "atualiza o relatório até amanhã", "junta essas três planilhas". Ele é competente, rápido, conhece os atalhos do Excel de cor. E, sem culpa nenhuma, virou o tirador de pedido do título — e, na mesa de reunião, um botão com crachá. A máquina aperta esse botão melhor. Mais rápido, sem reclamar, de madrugada, em qualquer país, a qualquer hora. E agora a parte que ninguém conta: quando o botão sai de cena, descobre-se algo constrangedor — o trabalho não desapareceu. Ele **mudou de endereço**. Alguém precisa conferir se o número está certo, se a métrica significa a mesma coisa, se a recomendação faz sentido. Esse alguém, em 2026, é você. Ou deveria ser.
 
-A resposta curta para a pergunta que abre o estudo: o trabalho de produzir foi para a máquina, e o trabalho de responder pelo que foi produzido ficou na sua mesa — normalmente sem ser convidado, e sem aumento de salário à altura. É aí que este estudo entra.
+A resposta curta para a pergunta que abre o estudo: o trabalho de produzir foi para a máquina, e o trabalho de responder pelo que foi produzido ficou na sua mesa — normalmente sem ser convidado, e sem aumento de salário à altura. É aí que este capítulo entra.
 ---
 ## O que a máquina absorveu (e vai absorver)
 ### Quais tarefas já foram entregues à automação — e o que elas têm em comum?
@@ -17,12 +17,12 @@ E o padrão tem uma consequência prática. Se essas quatro tarefas são a maior
 ## O que a máquina ainda não faz
 ### Se a produção foi absorvida, quais tarefas foram valorizadas?
 E aqui a maré vira. Auditar — decidir se um número merece confiança antes de virar decisão — não foi absorvido: foi valorizado. Exige saber onde o dado pode estar errado, e suspeitar dele. Governar, que é garantir que "receita" signifique a mesma coisa em três plantas, dois canais e quatro países, também não: isso é arquitetura de significado, não de consulta. Decidir o que importa, num mundo onde qualquer um gera cinquenta gráficos por dia, é o produto mais escasso do mercado — a síntese, o que olhar primeiro e o que ignorar. E responder pelo resultado, quando o número decide uma campanha, um bônus ou uma demissão, continua sendo assunto de gente: máquina não assina.
-Tem um dado que resume essa nova divisão do trabalho melhor do que qualquer argumento. Como vimos no Estudo 2, o Google revelou que 75% de todo o seu código novo é gerado por IA — **e aprovado por engenheiros.** A máquina produz; o humano aprova. O papel mudou de mão, não desapareceu. E tem um segundo dado, vindo do outro lado da mesa: o estudo do MIT que citamos no Estudo 1 — 95% dos pilotos corporativos sem retorno mensurável — tem uma causa principal que não é o modelo. É integração, fluxo e qualidade de dados. Some os dois números e você tem o mapa da sua oportunidade: a produção está sendo automatizada; a confiança, não.
+Tem um dado que resume essa nova divisão do trabalho melhor do que qualquer argumento. Como vimos no Capítulo 2, o Google revelou que 75% de todo o seu código novo é gerado por IA — **e aprovado por engenheiros.** A máquina produz; o humano aprova. O papel mudou de mão, não desapareceu. E tem um segundo dado, vindo do outro lado da mesa: o estudo do MIT que citamos no Capítulo 1 — 95% dos pilotos corporativos sem retorno mensurável — tem uma causa principal que não é o modelo. É integração, fluxo e qualidade de dados. Some os dois números e você tem o mapa da sua oportunidade: a produção está sendo automatizada; a confiança, não.
 
 ---
 ## Como orquestrar sem terceirizar o julgamento
 ### Como mandar na máquina sem entregar a ela o seu julgamento?
-Orquestrar não é "delegar e torcer". É um fluxo com quatro portas, e você fica na última. A primeira porta é **delegar com clareza**: a máquina recebe a tarefa, não a decisão. "Cruze estas duas tabelas, compare com o critério X e me devolva as divergências" — não "analisa isso para mim". A segunda é a **entrada verificada**: tudo que a máquina usa como base passa pelo seu crivo — o calendário promocional, a definição da métrica, a regra de exclusão. Base errada escala o erro. A terceira é a **trava de segurança**: a máquina não publica, não envia, não decide sozinha; ela propõe, você aprova. O produto disso já existe no mercado — o que a ThoughtSpot chama de "retornar o mesmo número toda vez" é exatamente essa trava. A quarta é a **checagem de saída**: o protocolo de verificação de dez minutos, que veremos em detalhes no Estudo 7, roda antes de qualquer número entrar em reunião. Sem exceção para o que veio da máquina.
+Orquestrar não é "delegar e torcer". É um fluxo com quatro portas, e você fica na última. A primeira porta é **delegar com clareza**: a máquina recebe a tarefa, não a decisão. "Cruze estas duas tabelas, compare com o critério X e me devolva as divergências" — não "analisa isso para mim". A segunda é a **entrada verificada**: tudo que a máquina usa como base passa pelo seu crivo — o calendário promocional, a definição da métrica, a regra de exclusão. Base errada escala o erro. A terceira é a **trava de segurança**: a máquina não publica, não envia, não decide sozinha; ela propõe, você aprova. O produto disso já existe no mercado — o que a ThoughtSpot chama de "retornar o mesmo número toda vez" é exatamente essa trava. A quarta é a **checagem de saída**: o protocolo de verificação de dez minutos, que veremos em detalhes no Capítulo 7, roda antes de qualquer número entrar em reunião. Sem exceção para o que veio da máquina.
 
 O que separa quem orquestra de quem é orquestrado é a quarta porta. Qualquer um delega; quase ninguém confere a saída. E é justamente a saída que a diretoria vê.
 ---
@@ -36,9 +36,9 @@ Um caso real de 2026 mostra o mecanismo com clareza cruel. A Klarna, empresa de 
 ### O que acontece com a empresa que corta a camada que confere?
 Um argumento costuma aparecer numa conversa de corredor: "se a IA faz, então não precisa mais de ninguém para isso". A realidade derruba essa tese de forma quase cômica. A Gartner, em 2026, projetou que até 2029, **30% dos funcionários demitidos por substituição por IA precisarão ser recontratados** — muitos a custo maior. E a mesma Gartner, em previsão de 2024, estimou que, até 2026, 20% das organizações usariam IA para achatar a estrutura organizacional — eliminando mais da metade das posições atuais de gerência média. A conta não fecha, e você sabe por quê. Quando a camada que traduz, confere e conecta é cortada, a empresa descobre — no primeiro resultado errado, na primeira reunião em que ninguém sabe explicar o número — que aquela camada não era overhead. Era o sistema de freios.
 
-O caso de abertura deste livro — aquela cena composta do Estudo 1 — cabe aqui como luva: doze pessoas demitidas, uma vaga aberta por noventa dias. O mercado não está eliminando a função de julgar. Está **leiloando** ela. E leilão, diferente de demissão, tem a gentileza de avisar o preço antes.
+O caso de abertura deste livro — aquela cena composta do Capítulo 1 — cabe aqui como luva: doze pessoas demitidas, uma vaga aberta por noventa dias. O mercado não está eliminando a função de julgar. Está **leiloando** ela. E leilão, diferente de demissão, tem a gentileza de avisar o preço antes.
 ---
-Se este estudo descreveu o que a máquina faz, o próximo é sobre o que ela pressupõe: os fundamentos técnicos que nenhum prompt escreve por você. A resposta curta para a pergunta que você provavelmente está fazendo agora — *quais fundamentos?* — vem no Estudo 4.
+Se este capítulo descreveu o que a máquina faz, o próximo é sobre o que ela pressupõe: os fundamentos técnicos que nenhum prompt escreve por você. A resposta curta para a pergunta que você provavelmente está fazendo agora — *quais fundamentos?* — vem no Capítulo 4.
 
 ## O auto-teste do auditor
 
@@ -46,7 +46,7 @@ Se este estudo descreveu o que a máquina faz, o próximo é sobre o que ela pre
 
 Cinco perguntas, respondidas com honestidade, dizem em que degrau você está. Um: quando a máquina te devolve um número, qual é a primeira coisa que você confere? Dois: você consegue explicar, em duas frases, de onde veio o número que vai para a diretoria? Três: quem é o dono da métrica que você mais usa — e você já conversou com ele? Quatro: na última reunião em que dois números discordaram, quanto tempo levou para descobrir por quê? Cinco: se amanhã a sua equipe inteira perdesse acesso à ferramenta de IA, o que pararia de funcionar?
 
-Se a resposta à primeira for "nada, confio", você é botão. Se for "a definição e a fonte", você é auditor. A boa notícia é que auditoria não é dom: é hábito, e hábito se instala em uma semana. A má notícia é que o mercado já está medindo isso — a vaga de noventa dias do Estudo 1 pedia, nas entrelinhas, exatamente as respostas dessas cinco perguntas.
+Se a resposta à primeira for "nada, confio", você é botão. Se for "a definição e a fonte", você é auditor. A boa notícia é que auditoria não é dom: é hábito, e hábito se instala em uma semana. A má notícia é que o mercado já está medindo isso — a vaga de noventa dias do Capítulo 1 pedia, nas entrelinhas, exatamente as respostas dessas cinco perguntas.
 
 ## Da Minha Trajetória
 **O DIA EM QUE EU VI A MÁQUINA ERRAR — E APRENDER COM ISSO**
@@ -66,13 +66,12 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 - Protocolos de contexto: o MCP (Model Context Protocol) permite que agentes consultem suas métricas governadas fora da plataforma de BI — dentro do ChatGPT, do Claude, do ambiente de trabalho. A camada semântica sai do servidor e vai para a boca do agente.
 - Limite crítico: toda essa automação pressupõe uma coisa que a máquina não cria: **definições corretas e certificadas.** Sem isso, você automatizou o erro.
 ---
-## Desafio do Analista
+## Na prática
 **Cenário:** Você vai mapear a nova divisão do trabalho na sua própria equipe.
 **Sua missão:**
 1. Liste as dez tarefas mais frequentes do seu time nas últimas duas semanas.
 2. Classifique cada uma em: "a máquina já absorve", "absorve com supervisão", "só humano faz".
 3. Para a coluna "só humano faz", escreva o que seria necessário para treinar outra pessoa a fazê-la.
-4. Escreva uma frase: "daqui a seis meses, nossa equipe deve ser reconhecida por ______".
 **Checklist:**
 - A coluna "só humano faz" inclui auditoria e governança — ou só tarefas que ninguém quis automatizar?
 - Eu sei dizer onde a máquina erra no meu próprio trabalho?

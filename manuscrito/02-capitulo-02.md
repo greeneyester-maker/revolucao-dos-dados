@@ -74,13 +74,12 @@ Depois reli com atenção. O texto não tinha a coisa que faz a história funcio
 - Mapa de discordâncias: peça ao modelo uma tabela comparando o que cada líder defende. O objetivo não é ter razão — é ver que o debate é aberto e que ninguém deve ser seguido cegamente.
 - Limite crítico: declaração de fundador é opinião de fundador — inclusive quando ele tem razão. Trate como insumo, não como verdade. Número você confere; opinião você avalia.
 ---
-## Desafio do Analista
+## Na prática
 **Cenário:** Você vai apresentar à sua equipe um "painel dos doze" — o que cada voz da mesa diz e o que isso significa para o seu trabalho.
 **Sua missão:**
 1. Escolha uma voz da mesa e leia UM texto original dela (os links estão nas referências).
 2. Escreva, em três linhas, o que ela defende — sem usar a palavra "inteligência artificial" (force-se a explicar em português claro).
 3. Escreva uma ação concreta que a ideia dela sugere para a sua rotina de trabalho.
-4. Repita com uma voz que discorde da primeira — de preferência uma das cadeiras novas.
 **Checklist:**
 - Eu li a fonte original, não um resumo de rede social?
 - Consegui explicar a ideia sem jargão?
