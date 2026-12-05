@@ -146,15 +146,15 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 
 ## Como responderia?
 
-*Pergunta para você: O que é BI slop — e por que ele não é um problema de ferramenta, e sim de curadoria? (parágrafos 5–7)*
+*Pergunta para você: O que é BI slop — e por que ele não é um problema de ferramenta, e sim de curadoria? (parágrafos 1–4)*
 
-*Pergunta para você: Por que publicar mais pode diminuir a sua influência em vez de aumentá-la? (parágrafos 13–14)*
+*Pergunta para você: Por que publicar mais pode diminuir a sua influência em vez de aumentá-la? (parágrafos 5–6)*
 
-*Pergunta para você: Qual é o teste de uma linha que decide se uma análise merece ser publicada — e o que fazer quando o chefe pede volume? (parágrafos 17–27)*
+*Pergunta para você: Qual é o teste de uma linha que decide se uma análise merece ser publicada — e o que fazer quando o chefe pede volume? (parágrafos 14–24)*
 
 ---
 
-## Referências
+## Referênciasncias
 
 [1] Merriam-Webster. "2025 Word of the Year: Slop". 12/2025. merriam-webster.com/wordplay/word-of-the-year. (Definição de "slop" e menção explícita aos "workslop reports that waste coworkers' time".)
 

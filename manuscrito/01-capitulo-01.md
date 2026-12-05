@@ -89,7 +89,7 @@ E a resposta curta, para fechar: a metade que a máquina escreve você terá de 
 
 ---
 
-Se você quiser usar esses números a seu favor, três regras de leitura resolvem a maior parte do nevoeiro. A primeira: prefira o dado à manchete — o relatório da Challenger e o estudo de Stanford dizem coisas muito diferentes do que os títulos dizem, e a diferença quase sempre está no parágrafo de metododia. A segunda: olhe a distribuição, não a média — pergunte "o que aconteceu com quem tem o meu perfil?", nunca "o que aconteceu no mercado?". A terceira, e mais importante: meça a sua cadeira, não o país — duas planilhas com a sua realidade valem mais que dez relatórios com a realidade dos outros.
+Se você quiser usar esses números a seu favor, três regras de leitura resolvem a maior parte do nevoeiro. A primeira: prefira o dado à manchete — o relatório da Challenger e o estudo de Stanford dizem coisas muito diferentes do que os títulos dizem, e a diferença quase sempre está no parágrafo de metodologia. A segunda: olhe a distribuição, não a média — pergunte "o que aconteceu com quem tem o meu perfil?", nunca "o que aconteceu no mercado?". A terceira, e mais importante: meça a sua cadeira, não o país — duas planilhas com a sua realidade valem mais que dez relatórios com a realidade dos outros.
 
 O resto deste livro é a aplicação dessas três regras à sua carreira. Se depois dele você conseguir olhar uma manchete sobre demissões em IA e responder, em uma frase, o que ela significa para a sua mesa — e o que fazer na segunda-feira —, ele cumpriu o papel.
 
@@ -97,7 +97,7 @@ O resto deste livro é a aplicação dessas três regras à sua carreira. Se dep
 
 ### O que a diretoria está pedindo quando exige "as duas coisas"?
 
-Volte ao anúncio do nosso caso de abertura e leia cada linha como um pedido de socorro. "SQL" é pedido de músculo: alguém que escreva a consulta sem pedir ajuda a cada join. "Modelagem dimensional" é pedido de estrutura: alguém que organize o dados antes de eles virarem gráfico. "Leitura de margem" é pedido de negócio: alguém que saiba o que o número significa no caixa da empresa. "Auditoria de indicadores" é pedido de julgamento: alguém que confira antes de o número virar decisão. E "agentes de IA" é pedido de orquestração: alguém que mande na máquina sem ser mandado por ela.
+Volte ao anúncio do nosso caso de abertura e leia cada linha como um pedido de socorro. "SQL" é pedido de músculo: alguém que escreva a consulta sem pedir ajuda a cada join. "Modelagem dimensional" é pedido de estrutura: alguém que organize os dados antes de eles virarem gráfico. "Leitura de margem" é pedido de negócio: alguém que saiba o que o número significa no caixa da empresa. "Auditoria de indicadores" é pedido de julgamento: alguém que confira antes de o número virar decisão. E "agentes de IA" é pedido de orquestração: alguém que mande na máquina sem ser mandado por ela.
 
 As cinco linhas não são exageros de RH. São o retrato exato do profissional que sobrou quando a produção ficou de graça — e é por isso que a vaga fica aberta. Cada uma dessas habilidades existe no mercado; o que não existe é gente que as quatro primeiras tenha e a quinta esteja aprendendo. O mercado foi treinado durante anos para formar gente que só entrega tela. A diretoria agora pede gente que entregue o número certificado por trás da tela.
 
@@ -154,15 +154,15 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 
 ## Como responderia?
 
-*Pergunta para você: Qual é o paradoxo do mercado de dados no Brasil em 2026 — e por que ele não é uma contradição? (parágrafos 5–7)*
+*Pergunta para você: Qual é o paradoxo do mercado de dados no Brasil em 2026 — e por que ele não é uma contradição? (parágrafos 1–4)*
 
-*Pergunta para você: Por que o saldo positivo de empregos do Fórum Econômico Mundial não responde à pergunta "e o meu emprego?" (parágrafos 18–21)*
+*Pergunta para você: Por que o saldo positivo de empregos do Fórum Econômico Mundial não responde à pergunta "e o meu emprego?" (parágrafos 5–9)*
 
-*Pergunta para você: O que o estudo do MIT sobre 95% dos pilotos sem retorno diz sobre o valor do seu trabalho — e o que ele não diz? (parágrafos 29–31)*
+*Pergunta para você: O que o estudo do MIT sobre 95% dos pilotos sem retorno diz sobre o valor do seu trabalho — e o que ele não diz? (parágrafos 15–18)*
 
 ---
 
-## Referências
+## Referênciasncias
 
 [1] World Economic Forum. *The Future of Jobs Report 2025*. 2025. Disponível em: weforum.org/publications/the-future-of-jobs-report-2025.
 

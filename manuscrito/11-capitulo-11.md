@@ -17,7 +17,7 @@ Você fecha este livro — ou melhor, fecha a tela — e é segunda-feira, nove 
 ---
 ## O que fazer antes de qualquer movimento
 ### Antes do dia 1, o que conferir para o plano não virar mais uma lista?
-Antes de marcar a primeira tarefa, três conferências. A primeira é o inventário honesto: o que a sua equipe entrega hoje, quem consome, e o que aconteceria se parasse. A maior parte das pessoas descobre, nessa hora, que metade do que produz não tem consumidor identificado — e essa metade é o primeiro lugar para cortar, antes de qualquer curso. A segunda conferência é a Medida da de mês: qual número você vai olhar daqui a noventa dias para saber se funcionou? Sem medida, plano vira boa intenção com data. Com medida, plano vira projeto — e projeto tem dono, prazo e revisão.
+Antes de marcar a primeira tarefa, três conferências. A primeira é o inventário honesto: o que a sua equipe entrega hoje, quem consome, e o que aconteceria se parasse. A maior parte das pessoas descobre, nessa hora, que metade do que produz não tem consumidor identificado — e essa metade é o primeiro lugar para cortar, antes de qualquer curso. A segunda conferência é a Medida de sucesso: qual número você vai olhar daqui a noventa dias para saber se funcionou? Sem medida, plano vira boa intenção com data. Com medida, plano vira projeto — e projeto tem dono, prazo e revisão.
 
 A terceira é a pergunta incômoda: se você fizesse apenas um dos três movimentos, qual seria? A resposta certa é quase sempre o Movimento 1 — diagnosticar. Não porque fundação e amplitude não importem, mas porque diagnosticar é o que evita construir o fundamento errado com esforço de herói.
 ## Movimento 1 (dias 1 a 30): diagnosticar antes de remédio
@@ -93,12 +93,12 @@ Em 2013, ninguém me convidou para nada. Eu estava montando meu primeiro BI na r
 - A frase final descreve resultado de negócio, não tarefa?
 ---
 ## Como responderia?
-*Pergunta para você: Quais são os três movimentos do plano de noventa dias? (parágrafos 5–5)*
-*Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa? (parágrafos 11–11)*
-*Pergunta para você: O que fazer primeiro se você for substituído amanhã? (parágrafos 18–19)*
+*Pergunta para você: Quais são os três movimentos do plano de noventa dias? (parágrafos 5–6)*
+*Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa? (parágrafo 9)*
+*Pergunta para você: O que fazer primeiro se você for substituído amanhã? (parágrafos 10–11)*
 O plano terminou. O Capítulo Final fecha o livro com o compromisso — e com a resposta à pergunta que abriu o prefácio.
 ---
-## Referências
+## Referênciasncias
 [1] World Economic Forum. *The Future of Jobs Report 2025* (170 milhões de empregos criados e 92 milhões deslocados até 2030; 39% das competências transformadas).
 [2] Pesquisa Ford/Datafolha (cobertura Forbes Brasil, 04/2026): 98% das médias e grandes empresas brasileiras com dificuldade de encontrar profissionais de tecnologia.
 [3] PwC. *Barômetro de Empregos de IA 2025* (prêmio salarial de 56% para habilidades de IA).

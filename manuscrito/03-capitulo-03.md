@@ -42,7 +42,7 @@ O que separa quem orquestra de quem é orquestrado é a quarta porta. Qualquer u
 ---
 ## A aritmética dos assentos — a parte que ninguém conta
 ### Se as vagas de auditoria crescem, por que elas não substituem as de produção?
-Aqui a honestidade precisa ser completa. Se a produção encolhe, as vagas de auditoria e governança crescem — **mas são menos vagas do que as de de produção.** A máquina produz em escala; aprovar exige gente, e gente custa. O jogo, portanto, não é "continuar produzindo": é subir na escada — de produtor a revisor, de revisor a governante, de governante a tradutor. E a base da escada pede atenção. O júnior que aprendia produzindo — montando relatório, errando, conferindo — perdeu o degrau mais baixo. A automação começa exatamente por ali. Quem está começando precisa saber disso cedo: o atalho agora é entrar pela **auditoria** (conferir o que a máquina fez) e pela **tradução** (explicar o que a máquina devolveu), não pela produção.
+Aqui a honestidade precisa ser completa. Se a produção encolhe, as vagas de auditoria e governança crescem — **mas são menos vagas do que as de produção.** A máquina produz em escala; aprovar exige gente, e gente custa. O jogo, portanto, não é "continuar produzindo": é subir na escada — de produtor a revisor, de revisor a governante, de governante a tradutor. E a base da escada pede atenção. O júnior que aprendia produzindo — montando relatório, errando, conferindo — perdeu o degrau mais baixo. A automação começa exatamente por ali. Quem está começando precisa saber disso cedo: o atalho agora é entrar pela **auditoria** (conferir o que a máquina fez) e pela **tradução** (explicar o que a máquina devolveu), não pela produção.
 
 Um caso real de 2026 mostra o mecanismo com clareza cruel. A Klarna, empresa de pagamentos sueca, contou em público que estava encolhendo — de 7.400 pessoas no pico para cerca de 3.000 — e que a IA respondia 70% das conversas de atendimento. A receita havia dobrado com metade das pessoas. Só que a jornalista Karen Hao, que cobriu o caso, acrescentou a parte que a manchete não conta: parte do corte não aconteceu porque o modelo era capaz, mas porque o modelo era **bom o suficiente** — e alguém, numa sala, decidiu que isso bastava. Cortar por capacidade e cortar por decisão são coisas diferentes, e a diferença está no seu currículo. Os números do caso ajudam a dimensionar: a empresa dobrou a receita com metade das pessoas, sem demissão em massa — a saída foi por atrito natural, de 10% a 15% ao ano. Ou seja: a transformação aconteceu, mas aconteceu por **escolha de ritmo**, não por avalanche. É a diferença entre a empresa que corta porque pode e a que corta porque o modelo já faz — e a segunda costuma manter, de pé, a camada que confere.
 ---
@@ -61,6 +61,8 @@ Se este capítulo descreveu o que a máquina faz, o próximo é sobre o que ela 
 Cinco perguntas, respondidas com honestidade, dizem em que degrau você está. Um: quando a máquina te devolve um número, qual é a primeira coisa que você confere? Dois: você consegue explicar, em duas frases, de onde veio o número que vai para a diretoria? Três: quem é o dono da métrica que você mais usa — e você já conversou com ele? Quatro: na última reunião em que dois números discordaram, quanto tempo levou para descobrir por quê? Cinco: se amanhã a sua equipe inteira perdesse acesso à ferramenta de IA, o que pararia de funcionar?
 
 Se a resposta à primeira for "nada, confio", você é botão. Se for "a definição e a fonte", você é auditor. A boa notícia é que auditoria não é dom: é hábito, e hábito se instala em uma semana. A má notícia é que o mercado já está medindo isso — a vaga de noventa dias do Capítulo 1 pedia, nas entrelinhas, exatamente as respostas dessas cinco perguntas.
+
+Se este capítulo descreveu o que a máquina faz, o próximo é sobre o que ela pressupõe: os fundamentos técnicos que nenhum prompt escreve por você. A resposta curta para a pergunta que você provavelmente está fazendo agora — *quais fundamentos?* — vem no Capítulo 4.
 
 ## Da Minha Trajetória
 **O DIA EM QUE EU VI A MÁQUINA ERRAR — E APRENDER COM ISSO**
@@ -92,11 +94,11 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 - A frase de reconhecimento descreve um resultado de negócio, não uma tarefa?
 ---
 ## Como responderia?
-*Pergunta para você: Qual é a diferença entre a tarefa que a máquina absorveu e a tarefa que ela apenas pressupõe? (parágrafos 5–6)*
-*Pergunta para você: Por que as vagas de auditoria e governança não preenchem o espaço das vagas de produção — e o que isso significa para quem está começando? (parágrafos 11–12)*
-*Pergunta para você: Quais são as quatro portas do fluxo de orquestração — e qual delas você costuma deixar aberta? (parágrafos 18–19)*
+*Pergunta para você: Qual é a diferença entre a tarefa que a máquina absorveu e a tarefa que ela apenas pressupõe? (parágrafos 4–5)*
+*Pergunta para você: Por que as vagas de auditoria e governança não preenchem o espaço das vagas de produção — e o que isso significa para quem está começando? (parágrafos 9–10)*
+*Pergunta para você: Quais são as quatro portas do fluxo de orquestração — e qual delas você costuma deixar aberta? (parágrafos 7–8)*
 ---
-## Referências
+## Referênciasncias
 [1] Google / Sundar Pichai. "Google CEO says 75% of the company's code is AI-generated". Business Insider, 04/2026.
 [2] MIT (iniciativa NANDA). *The GenAI Divide: State of AI in Business 2025*. 08/2025. Cobertura: Fortune, 18/08/2025.
 [3] Gartner. "Gartner identifies 4 shifts shaping the future of work" (previsão: até 2029, 30% dos demitidos por substituição por IA serão recontratados). Press release, 09/2026.

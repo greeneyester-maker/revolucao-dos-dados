@@ -51,7 +51,7 @@ Uma dica que aprendi na prática: anote, por uma semana inteira, cada termo dess
 
 A parte mais importante da sua apresentação não acontece na apresentação. Acontece cinco dias antes, num corredor, com duas pessoas: quem vai decidir e quem vai falar primeiro. Se você chega na sala com a análise pronta e sem ter conversado com ninguém, você está apresentando um filme que o diretor ainda não viu o trailer — e trailer é o que faz as pessoas irem ao cinema.
 
-O movimento é simples e quase ninguém faz. Três dias antes, leve a Grande Ideia para a pessoa que vai decidir e pergunte: "isso faz sentido para você, ou estou perdendo algo?" Se fizer sentido, você entra na sala com um aliado. Se não fizer, você descobriu o objeção antes — e objeção descoberta antes é ajuste de rota; descoberta na sala, é constrangimento.
+O movimento é simples e quase ninguém faz. Três dias antes, leve a Grande Ideia para a pessoa que vai decidir e pergunte: "isso faz sentido para você, ou estou perdendo algo?" Se fizer sentido, você entra na sala com um aliado. Se não fizer, você descobriu a objeção antes — e objeção descoberta antes é ajuste de rota; descoberta na sala, é constrangimento.
 
 Na Stanley Black & Decker, eu aprendi isso da forma difícil: uma recomendação que ninguém tinha visto antes da reunião virou quinze minutos de silêncio e um "vamos analisar". A mesma recomendação, levada em conversa três dias antes, entrou na pauta com dois apoios e saiu aprovada. Não era o número que tinha mudado. Era o caminho até ele.
 
@@ -92,17 +92,17 @@ A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa
 ---
 ## Como responderia?
 
-*Pergunta para você: O que a diretoria está comprando quando pede o seu número — e o que ela comprava antes? (parágrafos 5–5)*
+*Pergunta para você: O que a diretoria está comprando quando pede o seu número — e o que ela comprava antes? (parágrafos 3–4)*
 
-*Pergunta para você: Quais são os três movimentos que transformam um achado em consequência? (parágrafos 11–12)*
+*Pergunta para você: Quais são os três movimentos que transformam um achado em consequência? (parágrafos 5–7)*
 
-*Pergunta para você: Onde a máquina ajuda a ponte com a diretoria — e onde ela cai? (parágrafos 16–16)*
+*Pergunta para você: Onde a máquina ajuda a ponte com a diretoria — e onde ela cai? (parágrafo 13)*
 
 ---
 
 Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próximo capítulo desce ao chão onde esse abismo é escavado: a fonte da verdade. O Capítulo 6 explica por que a mesma pergunta dá três respostas diferentes — e como a camada semântica acaba com a briga antes de ela chegar à diretoria.
 
-## Referências
+## Referênciasncias
 [1] Knaflic, Cole Nussbaumer. *Storytelling with Data: A Data Visualization Guide for Business Professionals*. Wiley, 2015.
 [2] Dykes, Brent. "Data Storytelling: When Your Best Insights Meet Stubborn Minds". Forbes, 30/06/2025.
 [3] Duarte, Nancy. *Resonate: Present Visual Stories that Transform Audiences*. Wiley, 2010.

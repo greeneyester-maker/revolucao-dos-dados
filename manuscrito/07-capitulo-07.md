@@ -16,7 +16,7 @@ Você vai sair daqui com quatro sinais para reconhecer o erro plausível, quatro
 O diretor financeiro abre o painel gerado pelo novo assistente de IA. Está bonito: dois gráficos, uma conclusão em destaque, atualizado em tempo real. Ele olha o número da margem. Depois abre a planilha mestra dele, a mesma que usa há seis anos. O número é outro — 3,4 pontos de diferença. A resposta curta para a pergunta que abre o estudo: nenhum dos dois está provado, e provar qual deles sobrevive é o seu ofício. Ele faz a pergunta que toda diretoria vai fazer na era dos agentes: "qual dos dois está certo?" Ninguém na sala sabe responder na hora. E é exatamente esse o problema. Não a máquina errada — a **confiança** sem base.
 ---
 ## O custo da confiança quebrada
-### Se ninguém confia no número, quanto a empresa perga por isso?
+### Se ninguém confia no número, quanto a empresa perde por isso?
 Confiança é um ativo com preço, e ele aparece na conta de três formas. A primeira é o tempo: cada vez que dois números discordam, alguém para de trabalhar para descobrir qual vale. Uma hora de reunião de seis pessoas custa o equivalente a um dia inteiro de trabalho de uma delas — e ela foi gasta comparando planilha, não decidindo nada. A segunda forma é a velocidade da decisão. Quando a diretoria desconfia do número, ela adia. E adiar tem preço: a campanha que não sai no mês, o estoque que não é reposicionado, o desconto que não é aprovado. O custo da desconfiança raramente aparece no relatório — aparece na oportunidade que passou.
 
 A terceira forma é a mais perigosa: a decisão tomada mesmo assim. Sem confiança no número, o diretor escolhe com o instinto e justifica depois com o dado que calhou de estar na tela. É assim que uma empresa entra num projeto de oito milhões convencida de que a análise apoiou. Some as três e você tem o argumento deste estudo: confiança não é luxo de purista. É infraestrutura de decisão — e é a parte que a IA não gera, só consome.
@@ -77,12 +77,12 @@ Por isso eu não levava um número sem a definição, a fonte e o limite escrito
 - A frase final seria compreensível por alguém de fora da área de dados?
 ---
 ## Como responderia?
-*Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo? (parágrafos 5–5)*
-*Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos? (parágrafos 9–9)*
-*Pergunta para você: Por que "máquina não assina, você assina" muda a sua rotina de trabalho? (parágrafos 14–14)*
+*Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo? (parágrafo 5)*
+*Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos? (parágrafos 7–8)*
+*Pergunta para você: Por que "máquina não assina, você assina" muda a sua rotina de trabalho? (parágrafo 11)*
 Se a confiança é o ativo, o próximo capítulo mostra o que a destrói em escala: o BI slop e a economia da atenção executiva. Confiança sem leitor é confiança guardada em gaveta.
 ---
-## Referências
+## Referênciasncias
 [1] Precisely + Drexel University LeBow College of Business. *Data Integrity Trends and Insights — 2025 Outlook*. 09/2024. precisely.com.
 [2] Knaflic, Cole Nussbaumer. "Data storytelling in the age of AI: what humans still do best". storytelling with data, 23/04/2026.
 [3] ThoughtSpot. "ThoughtSpot launches four BI agents that work as a team to deliver modern analytics" (Spotter: "shows every step and returns the same number every time"). 2025.

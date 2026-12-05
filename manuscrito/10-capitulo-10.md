@@ -77,12 +77,12 @@ Anos antes da Stanley Black & Decker, ainda na Newell Brands, quando meu primeir
 - Eu escolhi no máximo dois dentes novos (sem dispersão)?
 ---
 ## Como responderia?
-*Pergunta para você: Qual é a diferença entre o perfil em T e o perfil em pente? (parágrafos 5–7)*
-*Pergunta para você: Quais são os três dentes que o mercado está pagando para ter? (parágrafos 11–12)*
-*Pergunta para você: Como escolher um dente sem se dispersar — e como saber que ele está funcionando? (parágrafos 15–16)*
+*Pergunta para você: Qual é a diferença entre o perfil em T e o perfil em pente? (parágrafos 1–3)*
+*Pergunta para você: Quais são os três dentes que o mercado está pagando para ter? (parágrafo 5)*
+*Pergunta para você: Como escolher um dente sem se dispersar — e como saber que ele está funcionando? (parágrafos 7–8)*
 Se o Capítulo 10 desenhou o profissional, o Capítulo 11 é o plano de noventa dias para chegar lá — começando na segunda-feira, com o que você já tem.
 ---
-## Referências
+## Referênciasncias
 [1] Conceito de David Guest (The Independent, 1991), popularizado por Tim Brown (IDEO) — rastreado via Wikipedia, verbete *T-shaped skills*.
 [2] PwC. *Barômetro de Empregos de IA 2025* (prêmio salarial de 56% para habilidades de IA; competências mudando 66% mais rápido). 08/2025. pwc.com.br.
 [3] Gupy. *Panorama da Empregabilidade 2025/2026* (vagas com menção a IA +110,7% em um ano; IA transforma funções antes de criar cargos).

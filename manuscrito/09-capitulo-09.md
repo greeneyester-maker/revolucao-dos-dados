@@ -87,17 +87,17 @@ Voltei enxergando a LGPD com outros olhos. Ela não é burocracia que atrasa a a
 ---
 ## Como responderia?
 
-*Pergunta para você: Quais são os princípios da LGPD que afetam o seu trabalho diário? (parágrafos 5–5)*
+*Pergunta para você: Quais são os princípios da LGPD que afetam o seu trabalho diário? (parágrafos 5–6)*
 
-*Pergunta para você: O que o AI Act mudou — e o que o Digital Omnibus adiou? (parágrafos 10–12)*
+*Pergunta para você: O que o AI Act mudou — e o que o Digital Omnibus adiou? (parágrafos 5–6)*
 
-*Pergunta para você: Que dados nunca devem ser colados em uma ferramenta pública de IA? (parágrafos 15–17)*
+*Pergunta para você: Que dados nunca devem ser colados em uma ferramenta pública de IA? (parágrafos 11–13)*
 
 Se a soberania é a regra do jogo, o próximo capítulo é sobre o jogador: o profissional que ninguém substitui barato. O Capítulo 10 desenha o seu perfil — do T ao Pente.
 
 ---
 
-## Referências
+## Referênciasncias
 [1] Brasil. Lei 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados). planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm.
 [2] União Europeia. Regulation (EU) 2024/1689 (AI Act); Regulation (EU) 2026/1744 (Digital Omnibus on AI — adia as obrigações de alto risco de 02/08/2026 para 02/12/2027; transparência do Artigo 50 em vigor desde 02/08/2026). artificialintelligenceact.eu; whitecase.com.
 [3] MIT (iniciativa NANDA). *The GenAI Divide: State of AI in Business 2025* (shadow AI em mais de 90% das empresas). 08/2025. Cobertura: Fortune, 18/08/2025.

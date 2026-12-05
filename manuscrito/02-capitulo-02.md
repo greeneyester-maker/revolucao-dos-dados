@@ -96,11 +96,11 @@ Depois reli com atenção. O texto não tinha a coisa que faz a história funcio
 - Escolhi pelo menos uma voz que pensa diferente de mim?
 ---
 ## Como responderia?
-*Pergunta para você: Qual é a diferença entre a profecia de um fundador e o pedido de auditoria que ele faz no mesmo parágrafo? (parágrafos 5–6)*
-*Pergunta para você: Se você lesse as doze vozes desta mesa, qual delas descreve melhor o seu trabalho — e qual delas você rejeitaria? (parágrafos 13–13)*
-*Pergunta para você: O que fazer, na prática, quando o líder que você admira e o líder que você descrê dizem coisas opostas sobre o mesmo futuro? (parágrafos 22–22)*
+*Pergunta para você: Qual é a diferença entre a profecia de um fundador e o pedido de auditoria que ele faz no mesmo parágrafo? (parágrafos 4–5)*
+*Pergunta para você: Se você lesse as doze vozes desta mesa, qual delas descreve melhor o seu trabalho — e qual delas você rejeitaria? (parágrafo 14)*
+*Pergunta para você: O que fazer, na prática, quando o líder que você admira e o líder que você descrê dizem coisas opostas sobre o mesmo futuro? (parágrafo 15)*
 ---
-## Referências
+## Referênciasncias
 [1] Amodei, Dario. *Machines of Loving Grace*. Anthropic, out/2024. darioamodei.com/essay/machines-of-loving-grace.
 [2] Amodei, Dario. *AI jobs danger: sleepwalking into a white-collar bloodbath*. Entrevista ao Axios, 28/05/2025. axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic.
 [3] Amodei, Dario. *We Must Pace the Frontier* (e Parte 2). 2026. darioamodei.com/post/we-must-pace-the-frontier.
