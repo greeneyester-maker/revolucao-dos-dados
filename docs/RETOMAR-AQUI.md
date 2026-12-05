@@ -25,7 +25,7 @@ C:\Users\Note HP\OneDrive\Documents\Livros\
     │   ├── medir_caps.py                          mede palavras por capítulo
     │   └── DOCUMENTACAO.md                        documentação técnica do projeto
     │
-    ├── site-livro-2\                              O SITE (repo: livro2-revolucao-dos-dados)
+    ├── site-livro-2\                              O SITE (repo: revolucao-dos-dados)
     │   ├── manuscrito\                            espelho dos 15 markdowns (versionado)
     │   ├── docs\                                  dossiê, exports, ABRIR-O-LIVRO-2-AQUI.html
     │   └── src\                                   código React (Tailwind + Vite, bundle único)
@@ -41,8 +41,8 @@ C:\Users\Note HP\OneDrive\Documents\Livros\
 
 | O quê | URL |
 |---|---|
-| Livro 2 (site) | https://greeneyester-maker.github.io/livro2-revolucao-dos-dados/ |
-| Livro 2 (repo) | https://github.com/greeneyester-maker/livro2-revolucao-dos-dados |
+| Livro 2 (site) | https://greeneyester-maker.github.io/revolucao-dos-dados/ |
+| Livro 2 (repo) | https://github.com/greeneyester-maker/revolucao-dos-dados |
 | Livro 1 (site) | https://greeneyester-maker.github.io/desvendando-analise-de-dados/ |
 | Livro 1 (repo) | https://github.com/greeneyester-maker/desvendando-analise-de-dados |
 | Ipiranga (repo privado) | https://github.com/greeneyester-maker/ipiranga-dsp |

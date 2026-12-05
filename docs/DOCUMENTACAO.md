@@ -24,7 +24,7 @@ C:\Users\Note HP\OneDrive\Documents\Livros\
     │   ├── publicar.py                            pipeline completo (ver seção 3)
     │   └── DOCUMENTACAO.md                        este arquivo
     │
-    ├── site-livro-2\                               O SITE (repo: livro2-revolucao-dados)
+    ├── site-livro-2\                               O SITE (repo: revolucao-dos-dados)
     │   ├── manuscrito\                            espelho dos markdowns (versionado = backup)
     │   ├── docs\                                  dossiê, exports, prompts, ABRIR-O-LIVRO-2-AQUI.html
     │   └── src\                                   código React do site
@@ -85,7 +85,7 @@ Cada capítulo segue esta anatomia, nesta ordem:
 ```
 
 **Depois de cada `git push`, o site atualiza sozinho** em
-`https://greeneyester-maker.github.io/livro2-revolucao-dados/` (a URL antiga `livro2-depois-do-dashboard` foi aposentada de propósito).
+`https://greeneyester-maker.github.io/revolucao-dos-dados/` (as URLs antigas — `livro2-depois-do-dashboard` e `livro2-revolucao-dos-dados` — foram aposentadas de propósito).
 
 ---
 
