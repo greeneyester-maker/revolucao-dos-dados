@@ -1,6 +1,15 @@
 # Capítulo 5 — A barra horizontal: falar a língua da diretoria
 **Você fala "receita menos custo" ou fala "margem"?**
 **OBJETIVO:** aprender a traduzir uma análise em consequência — a barra horizontal do seu T — para que o seu número chegue à decisão em vez de morrer na sala.
+
+---
+
+Um analista apresenta vinte minutos de método impecável e ouve do diretor: "e daí?". O trabalho era bom. Morreu na mesma frase. O que faltou não foi dado nem técnica — foi a tradução do achado em consequência, que é a moeda com que a diretoria realmente negocia.
+Este capítulo é sobre a barra horizontal do seu perfil: falar a língua de quem decide. Não se trata de virar especialista em todas as áreas, mas de ser fluente o suficiente para não precisar de tradutor — e de saber o que a diretoria está comprando quando pede o seu número.
+Você vai sair daqui com os três movimentos que transformam um achado em consequência, o vocabulário que abre porta em cada área, e a prática que quase ninguém faz: a conversa antes da reunião.
+
+---
+
 ---
 ## A reunião de onze minutos
 ### Se a sua análise é tecnicamente impecável, por que ela pode morrer na sala?
@@ -11,7 +20,11 @@ Um analista apresenta seu trabalho. Vinte minutos de método, dez slides, quatro
 ### O que a diretoria está comprando quando pede o seu número?
 Quem decide pensa em dinheiro, risco e tempo. Pensa em margem que some, em ruptura que esvazia a prateleira, em caixa que aperta, em concorrente que rouba o cliente. A sua análise entra na mesa dela como **insumo para uma decisão**, não como espetáculo de método. Existe uma lei prática que atravessa este capítulo: quanto mais alto o cargo, menor o tempo e maior a consequência. Um diretor não tem quarenta minutos. Tem três. E a pergunta dele nunca é "como você calculou?" — é "quanto custa agir, e quanto custa não agir?". Os mestres do storytelling com dados convergem nesse ponto. Cole Nussbaumer Knaflic ensina que o contexto vem antes do gráfico; Brent Dykes mostra que um insight de verdade desafia o que a pessoa já acreditava; Nancy Duarte estrutura a apresentação para criar ressonância, não para despejar informação. A frase vem antes do gráfico — sempre.
 
-Por isso a barra horizontal começa com uma tradução. O primeiro movimento é começar pela Grande Ideia em uma frase: uma frase afirmativa, com ponto de vista, o que está em jogo e uma chamada à ação. Não "Análise de Vendas do T3" — algo como "as vendas do canal B2B caíram 18% no trimestre por uma mudança na política de crédito, e precisamos reverter antes do fechamento do ano." O segundo é dizer o que está em jogo em dinheiro: converter o achado em reais, em pontos de margem, em clientes — e, quando o número exato não existir, trazer a ordem de grandeza com a premissa declarada, porque diretoria prefere aproximação honesta a precisão irrelevante. O terceiro é propor uma ação com dono e prazo: quem faz o quê, até quando. Uma análise sem proposta de ação é um mapa sem destino.
+Por isso a barra horizontal começa com uma tradução.
+
+- **Comece pela Grande Ideia em uma frase:** afirmativa, com ponto de vista, o que está em jogo e chamada à ação. Não "Análise de Vendas do T3" — algo como "as vendas do canal B2B caíram 18% por uma mudança na política de crédito, e precisamos reverter antes do fechamento do ano".
+- **Diga o que está em jogo em dinheiro:** converta o achado em reais, pontos de margem ou clientes. Sem número exato, traga a ordem de grandeza com a premissa declarada.
+- **Proponha uma ação com dono e prazo:** quem faz o quê, até quando. Uma análise sem proposta de ação é um mapa sem destino.
 ---
 ## As três moedas da diretoria
 
@@ -79,11 +92,11 @@ A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa
 ---
 ## Como responderia?
 
-*Pergunta para você: O que a diretoria está comprando quando pede o seu número — e o que ela comprava antes?*
+*Pergunta para você: O que a diretoria está comprando quando pede o seu número — e o que ela comprava antes? (parágrafos 5–5)*
 
-*Pergunta para você: Quais são os três movimentos que transformam um achado em consequência?*
+*Pergunta para você: Quais são os três movimentos que transformam um achado em consequência? (parágrafos 11–12)*
 
-*Pergunta para você: Onde a máquina ajuda a ponte com a diretoria — e onde ela cai?*
+*Pergunta para você: Onde a máquina ajuda a ponte com a diretoria — e onde ela cai? (parágrafos 16–16)*
 
 ---
 

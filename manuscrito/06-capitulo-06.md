@@ -4,6 +4,15 @@
 
 **OBJETIVO:** entender por que a mesma pergunta gera números diferentes dentro da mesma empresa — e construir a primeira definição certificada que acaba com a briga.
 
+---
+
+A mesma pergunta, feita na mesma empresa, no mesmo dia, devolve números diferentes. Não é bug: é ausência de acordo. Cada área, cada sistema e cada agente escolhe uma regra e responde com confiança — e a reunião morre discutindo qual porcentagem é a verdadeira.
+Este capítulo explica o que é a camada semântica, por que ela não é ferramenta nem documentação, e por que os agentes a tornaram mais urgente do que qualquer dashboard jamais foi. Ele mostra ainda como se escreve, na prática, a primeira definição certificada que acaba com a briga.
+Você vai sair daqui sabendo por que a fonte da verdade não é um sistema, o que sobra do dashboard quando o agente responde em texto, e por onde começar na segunda-feira sem pedir aprovação de ninguém.
+
+---
+
+
 ### O diretor faz a mesma pergunta em dois dias e recebe duas margens diferentes. Qual dos dois números ele leva para o conselho?
 
 Terça-feira, nove da manhã, reunião de fechamento. O diretor comercial abre o novo assistente de IA da empresa, digita no chat: "qual foi a margem do trimestre?" e, em três segundos, lê na tela: 22,7%. Ele sorri, aliviado. Na quarta-feira, preparando a apresentação para o conselho, faz exatamente a mesma pergunta no mesmo sistema — e recebe 19,4%. Desconfiado, liga para o gerente financeiro, que abre a planilha oficial da área e crava um terceiro número: 21,1%.
@@ -137,11 +146,11 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 
 ## Como responderia?
 
-*Pergunta para você: O que diferencia um dicionário de métricas de uma camada semântica de verdade?*
+*Pergunta para você: O que diferencia um dicionário de métricas de uma camada semântica de verdade? (parágrafos 5–7)*
 
-*Pergunta para você: Por que um agente sem definição certificada é mais perigoso do que um humano sem definição?*
+*Pergunta para você: Por que um agente sem definição certificada é mais perigoso do que um humano sem definição? (parágrafos 14–17)*
 
-*Pergunta para você: Se o dashboard é o armazém e o agente é o entregador, qual é o seu papel nessa logística — e o que acontece quando o armazém está desorganizado?*
+*Pergunta para você: Se o dashboard é o armazém e o agente é o entregador, qual é o seu papel nessa logística — e o que acontece quando o armazém está desorganizado? (parágrafos 23–29)*
 
 ---
 

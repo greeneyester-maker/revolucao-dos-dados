@@ -1,6 +1,15 @@
 # Capítulo 2 — O que os fundadores das IAs estão dizendo
 **Eles sabem de algo que você não sabe?**
 **OBJETIVO:** ler o que os líderes que constroem a IA dizem sobre o trabalho — na fonte original, com data — e separar o que é profecia do que é pedido de auditoria, para você saber qual dessas vozes guia a sua carreira.
+
+---
+
+Existe uma mesa imaginária onde seis pessoas discutem o futuro do trabalho. Uma delas disse que metade dos empregos júnior de colarinho branco pode desaparecer. Outra afirma que 75% do código novo da maior empresa de engenharia do mundo já é escrito por máquina. Uma terceira chama a ideia toda de absurdo completo. Elas não concordam entre si — e todas estão construindo a tecnologia que protagoniza a discussão.
+Este capítulo reúne o que essas vozes dizem, na fonte e com data, e o que cada uma significa para quem vive de dados. Você não precisa concordar com nenhuma delas. Precisa saber o que estão pedindo, porque é disso que depende o que o mercado vai exigir de você nos próximos anos.
+A leitura termina com uma pergunta desconfortável: se os fundadores estiverem certos, qual é o seu papel num mundo onde pensar ficou barato? A resposta do livro cabe uma linha — auditar, governar, traduzir — e o resto destas páginas explica como.
+
+---
+
 ---
 ## A mesa dos seis
 ### Se quem constrói a tecnologia discorda sobre o que ela vai fazer, o que um profissional de BI deveria concluir?
@@ -87,9 +96,9 @@ Depois reli com atenção. O texto não tinha a coisa que faz a história funcio
 - Escolhi pelo menos uma voz que pensa diferente de mim?
 ---
 ## Como responderia?
-*Pergunta para você: Qual é a diferença entre a profecia de um fundador e o pedido de auditoria que ele faz no mesmo parágrafo?*
-*Pergunta para você: Se você lesse as doze vozes desta mesa, qual delas descreve melhor o seu trabalho — e qual delas você rejeitaria?*
-*Pergunta para você: O que fazer, na prática, quando o líder que você admira e o líder que você descrê dizem coisas opostas sobre o mesmo futuro?*
+*Pergunta para você: Qual é a diferença entre a profecia de um fundador e o pedido de auditoria que ele faz no mesmo parágrafo? (parágrafos 5–6)*
+*Pergunta para você: Se você lesse as doze vozes desta mesa, qual delas descreve melhor o seu trabalho — e qual delas você rejeitaria? (parágrafos 13–13)*
+*Pergunta para você: O que fazer, na prática, quando o líder que você admira e o líder que você descrê dizem coisas opostas sobre o mesmo futuro? (parágrafos 22–22)*
 ---
 ## Referências
 [1] Amodei, Dario. *Machines of Loving Grace*. Anthropic, out/2024. darioamodei.com/essay/machines-of-loving-grace.

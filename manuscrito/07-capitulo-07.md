@@ -1,6 +1,15 @@
 # Capítulo 7 — Confiança e alucinação analítica
 **Quanto você confia no número que a máquina te deu?**
 **OBJETIVO:** entender por que a confiança no número sempre foi frágil — e como a IA apenas aumentou a velocidade do estrago — e aplicar o protocolo de verificação de dez minutos antes de qualquer número entrar em reunião.
+
+---
+
+O diretor abre dois sistemas e vê dois números para a mesma métrica. Nenhum está comprovado. A pergunta que vem em seguida não é sobre a máquina: é sobre confiança — e a resposta honesta é que a confiança nos números sempre foi frágil, muito antes de existir inteligência artificial.
+Este capítulo trata da crise de confiança, da alucinação analítica — o erro que chega bem-vestido, com decimal e conclusão — e do protocolo de verificação que separa um número confiável de um chute apresentável. A máquina aumentou a temperatura; a fragilidade já existia.
+Você vai sair daqui com quatro sinais para reconhecer o erro plausível, quatro checagens de dez minutos, e a regra que a IA não revoga: máquina não assina, você assina.
+
+---
+
 ---
 ## Duas telas, dois números
 ### Se dois sistemas dão dois números para a mesma pergunta, qual deles você levaria para a reunião?
@@ -68,9 +77,9 @@ Por isso eu não levava um número sem a definição, a fonte e o limite escrito
 - A frase final seria compreensível por alguém de fora da área de dados?
 ---
 ## Como responderia?
-*Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo?*
-*Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos?*
-*Pergunta para você: Por que "máquina não assina, você assina" muda a sua rotina de trabalho?*
+*Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo? (parágrafos 5–5)*
+*Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos? (parágrafos 9–9)*
+*Pergunta para você: Por que "máquina não assina, você assina" muda a sua rotina de trabalho? (parágrafos 14–14)*
 Se a confiança é o ativo, o próximo capítulo mostra o que a destrói em escala: o BI slop e a economia da atenção executiva. Confiança sem leitor é confiança guardada em gaveta.
 ---
 ## Referências

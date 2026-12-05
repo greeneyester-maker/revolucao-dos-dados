@@ -1,6 +1,15 @@
 # Capítulo 3 — Do tirador de pedido ao auditor de máquinas
 **Se a máquina produz, o que sobra para você?**
 **OBJETIVO:** mapear, tarefa por tarefa, o que a máquina já absorveu do trabalho de BI e o que ela apenas pressupõe — e aprender o fluxo de quatro portas que permite orquestrar sem terceirizar o seu julgamento.
+
+---
+
+Durante anos existiu, em quase toda empresa, um profissional invisível na sala de reuniões. Não era quem decidia: era quem buscava. Trazia o dado, atualizava o relatório, juntava as planilhas. Era competente, rápido, e não tinha culpa nenhuma de ter virado o botão que a máquina agora aperta melhor.
+Este capítulo separa o que a máquina já absorveu do que ela apenas pressupõe — e a distinção não é técnica, é de sobrevivência profissional. O que foi absorvido não volta. O que foi pressuposto continua exigindo gente, e essa gente é você.
+Você sai daqui com um mapa de tarefas, um fluxo de quatro portas para orquestrar sem terceirizar o julgamento, e a resposta à pergunta que ninguém faz em voz alta: se as vagas de auditoria são menores que as de produção, qual degrau da escada ocupar agora.
+
+---
+
 ---
 ## O profissional que virou botão
 ### Se a máquina aperta o botão melhor, o que aconteceu com o trabalho que havia por trás dele?
@@ -22,7 +31,12 @@ Tem um dado que resume essa nova divisão do trabalho melhor do que qualquer arg
 ---
 ## Como orquestrar sem terceirizar o julgamento
 ### Como mandar na máquina sem entregar a ela o seu julgamento?
-Orquestrar não é "delegar e torcer". É um fluxo com quatro portas, e você fica na última. A primeira porta é **delegar com clareza**: a máquina recebe a tarefa, não a decisão. "Cruze estas duas tabelas, compare com o critério X e me devolva as divergências" — não "analisa isso para mim". A segunda é a **entrada verificada**: tudo que a máquina usa como base passa pelo seu crivo — o calendário promocional, a definição da métrica, a regra de exclusão. Base errada escala o erro. A terceira é a **trava de segurança**: a máquina não publica, não envia, não decide sozinha; ela propõe, você aprova. O produto disso já existe no mercado — o que a ThoughtSpot chama de "retornar o mesmo número toda vez" é exatamente essa trava. A quarta é a **checagem de saída**: o protocolo de verificação de dez minutos, que veremos em detalhes no Capítulo 7, roda antes de qualquer número entrar em reunião. Sem exceção para o que veio da máquina.
+Orquestrar não é "delegar e torcer".
+
+- **Delegar com clareza:** a máquina recebe a tarefa, não a decisão. "Cruze estas duas tabelas, compare com o critério X e me devolva as divergências" — não "analisa isso para mim".
+- **Entrada verificada:** tudo que a máquina usa como base passa pelo seu crivo — calendário promocional, definição da métrica, regra de exclusão. Base errada escala o erro.
+- **Trava de segurança:** a máquina não publica, não envia, não decide sozinha; ela propõe, você aprova. É o que a ThoughtSpot chama de "retornar o mesmo número toda vez".
+- **Checagem de saída:** o protocolo de verificação de dez minutos (Capítulo 7) roda antes de qualquer número entrar em reunião. Sem exceção para o que veio da máquina.
 
 O que separa quem orquestra de quem é orquestrado é a quarta porta. Qualquer um delega; quase ninguém confere a saída. E é justamente a saída que a diretoria vê.
 ---
@@ -78,9 +92,9 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 - A frase de reconhecimento descreve um resultado de negócio, não uma tarefa?
 ---
 ## Como responderia?
-*Pergunta para você: Qual é a diferença entre a tarefa que a máquina absorveu e a tarefa que ela apenas pressupõe?*
-*Pergunta para você: Por que as vagas de auditoria e governança não preenchem o espaço das vagas de produção — e o que isso significa para quem está começando?*
-*Pergunta para você: Quais são as quatro portas do fluxo de orquestração — e qual delas você costuma deixar aberta?*
+*Pergunta para você: Qual é a diferença entre a tarefa que a máquina absorveu e a tarefa que ela apenas pressupõe? (parágrafos 5–6)*
+*Pergunta para você: Por que as vagas de auditoria e governança não preenchem o espaço das vagas de produção — e o que isso significa para quem está começando? (parágrafos 11–12)*
+*Pergunta para você: Quais são as quatro portas do fluxo de orquestração — e qual delas você costuma deixar aberta? (parágrafos 18–19)*
 ---
 ## Referências
 [1] Google / Sundar Pichai. "Google CEO says 75% of the company's code is AI-generated". Business Insider, 04/2026.

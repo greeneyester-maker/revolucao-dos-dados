@@ -1,6 +1,15 @@
 # Capítulo 9 — Soberania de dados: LGPD, GDPR e AI Act
 **O que pode subir na nuvem — e o que não pode sair da sua mesa?**
 **OBJETIVO:** saber o que a LGPD, a GDPR e o AI Act exigem de você no dia a dia — especialmente ao usar ferramentas de IA com dados da empresa — e transformar conformidade em vantagem profissional.
+
+---
+
+Colar a base de clientes num chatbot público leva cinco segundos. As consequências podem levar anos. Entre os dois extremos existe uma região que quase nenhum profissional de dados conhece bem, e que hoje decide se a sua empresa confia em você com dados.
+Este capítulo traduz a LGPD, a GDPR e o AI Act para o português do dia a dia: o que a lei exige, o que ela não proíbe, o que mudou no calendário europeu e por que o RH está no meio. Não é burocracia: é a régua que separa análise que sustenta decisão de análise que vira passivo.
+Você vai sair daqui com o teste de trinta segundos antes de colar qualquer dado numa ferramenta de IA, e com a prova de que soberania de dados não é só compliance — é proteção de carreira.
+
+---
+
 ---
 ## O copiar e colar que quase virou problema
 ### Onde está a linha entre agilizar o trabalho e criar um problema legal?
@@ -78,11 +87,11 @@ Voltei enxergando a LGPD com outros olhos. Ela não é burocracia que atrasa a a
 ---
 ## Como responderia?
 
-*Pergunta para você: Quais são os princípios da LGPD que afetam o seu trabalho diário?*
+*Pergunta para você: Quais são os princípios da LGPD que afetam o seu trabalho diário? (parágrafos 5–5)*
 
-*Pergunta para você: O que o AI Act mudou — e o que o Digital Omnibus adiou?*
+*Pergunta para você: O que o AI Act mudou — e o que o Digital Omnibus adiou? (parágrafos 10–12)*
 
-*Pergunta para você: Que dados nunca devem ser colados em uma ferramenta pública de IA?*
+*Pergunta para você: Que dados nunca devem ser colados em uma ferramenta pública de IA? (parágrafos 15–17)*
 
 Se a soberania é a regra do jogo, o próximo capítulo é sobre o jogador: o profissional que ninguém substitui barato. O Capítulo 10 desenha o seu perfil — do T ao Pente.
 

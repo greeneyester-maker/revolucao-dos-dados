@@ -1,6 +1,15 @@
 # Capítulo 11 — O mapa: o que fazer na segunda-feira
 **Se o jogo mudou, qual é a primeira jogada?**
 **OBJETIVO:** sair deste estudo com um plano de noventa dias — o que fazer na segunda-feira, como medir se está funcionando e o que fazer se, apesar de tudo, você for substituído.
+
+---
+
+Toda esta conversa termina numa segunda-feira, nove da manhã, com a caixa de e-mails cheia e a reunião de resultado às dez. O que fazer primeiro, sem esperar permissão de ninguém, é a pergunta que este capítulo responde com um plano de noventa dias em três movimentos.
+Antes do movimento, o diagnóstico; antes do remédio, a medida. Você vai ver o que levantar nos primeiros trinta dias, o que construir entre o trigésimo e o sexagésimo, o que ampliar nos últimos trinta — e como saber se está funcionando sem enganar a si mesmo.
+E se, apesar de tudo, você for substituído? Este capítulo também responde a isso, com o que fazer primeiro e o que fazer quando a porta que se abre é a que você não esperava.
+
+---
+
 ---
 ## Segunda-feira, nove da manhã
 ### O que fazer nesta segunda-feira, sem esperar permissão de ninguém?
@@ -84,9 +93,9 @@ Em 2013, ninguém me convidou para nada. Eu estava montando meu primeiro BI na r
 - A frase final descreve resultado de negócio, não tarefa?
 ---
 ## Como responderia?
-*Pergunta para você: Quais são os três movimentos do plano de noventa dias?*
-*Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa?*
-*Pergunta para você: O que fazer primeiro se você for substituído amanhã?*
+*Pergunta para você: Quais são os três movimentos do plano de noventa dias? (parágrafos 5–5)*
+*Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa? (parágrafos 11–11)*
+*Pergunta para você: O que fazer primeiro se você for substituído amanhã? (parágrafos 18–19)*
 O plano terminou. O Capítulo Final fecha o livro com o compromisso — e com a resposta à pergunta que abriu o prefácio.
 ---
 ## Referências

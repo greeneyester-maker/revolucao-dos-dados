@@ -1,6 +1,15 @@
 # Capítulo 4 — A barra vertical: fundamentos que nenhum prompt escreve por você
 **O que continua valendo dinheiro quando a produção fica de graça?**
 **OBJETIVO:** entender por que modelagem dimensional, SQL analítico, definição de KPI e qualidade de dados ficaram mais valiosos — e não menos — na era dos agentes, e voltar a treinar esses quatro músculos sem sair da sua rotina.
+
+---
+
+Toda análise começa por uma fundação que ninguém vê: a forma como o dado está organizado antes de virar gráfico. Quando essa fundação é sólida, qualquer ferramenta acerta — inclusive a máquina. Quando ela é uma sopa de tabelas, nem a máquina acerta, e ela erra com uma confiança que assusta.
+Este capítulo trata dos quatro fundamentos que nenhum prompt escreve por você: modelagem dimensional, SQL analítico, definição rigorosa de KPI e qualidade de dados. Nenhum deles saiu de moda; todos ficaram mais valiosos, porque a máquina os pressupõe em vez de substituí-los.
+Você vai sair daqui sabendo reconhecer uma fundação podre em cinco minutos, com um teste de bolso para o grão da sua tabela, e com três hábitos de trinta minutos por dia para reconstruir essa base sem voltar à faculdade.
+
+---
+
 ---
 ## A cena que se repete em toda empresa
 ### Quando você recebe um dashboard pronto, qual é a primeira pergunta que você faz sobre a base?
@@ -79,9 +88,9 @@ Anos depois, na Stanley Black & Decker, esse músculo foi testado em escala. Na 
 - Minha frase de ação tem nome, prazo e algo mensurável?
 ---
 ## Como responderia?
-*Pergunta para você: Quais são os quatro fundamentos da barra vertical — e por que a máquina os pressupõe em vez de substituí-los?*
-*Pergunta para você: Qual é o teste de bolso para descobrir se o seu modelo dimensional tem grão definido?*
-*Pergunta para você: Quais são os três hábitos de trinta minutos que reconstroem a barra vertical sem curso novo?*
+*Pergunta para você: Quais são os quatro fundamentos da barra vertical — e por que a máquina os pressupõe em vez de substituí-los? (parágrafos 5–6)*
+*Pergunta para você: Qual é o teste de bolso para descobrir se o seu modelo dimensional tem grão definido? (parágrafos 13–14)*
+*Pergunta para você: Quais são os três hábitos de trinta minutos que reconstroem a barra vertical sem curso novo? (parágrafos 18–19)*
 ---
 Se este capítulo foi sobre o que a máquina pressupõe, o próximo é sobre o que ela não entende: a barra horizontal — falar a língua da diretoria, traduzir o número em consequência. A suspeita metódica, sem a tradução, fica no porão.
 ---

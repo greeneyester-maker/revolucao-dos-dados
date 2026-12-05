@@ -6,6 +6,15 @@
 
 ---
 
+Antes de qualquer ferramenta, um retrato. Empresas brasileiras enxugam o time de relatórios pela manhã e publicam uma vaga de analista sênior à tarde. A mesma frase aparece nos dois comunicados: inteligência artificial. Se você trabalha com dados, essa contradição chega à sua mesa por três caminhos — o RH da sua empresa, o grupo do seu time e a sua própria cabeça, às três da manhã.
+Este capítulo não vai falar de prompt nem de agente. Ele vai colocar os números na mesa: o que o Fórum Econômico Mundial projeta, o que a Challenger registrou sobre os cortes, o que a Stanford enxergou nos empregos de quem está começando. Nenhum desses números fala de você em particular — mas o desenho que eles formam juntos é o mapa onde a sua carreira vai acontecer.
+Ao final destas páginas você terá três coisas: a prova de que o paradoxo é real e não é impressão sua, a explicação de por que falta gente e sobra gente ao mesmo tempo, e a primeira pista do que fazer com isso — que o resto do livro desenvolve, um capítulo de cada vez.
+
+---
+
+
+---
+
 ## A vaga que ficou aberta noventa dias
 
 ### Se falta gente, por que a vaga não é preenchida?
@@ -145,11 +154,11 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 
 ## Como responderia?
 
-*Pergunta para você: Qual é o paradoxo do mercado de dados no Brasil em 2026 — e por que ele não é uma contradição?*
+*Pergunta para você: Qual é o paradoxo do mercado de dados no Brasil em 2026 — e por que ele não é uma contradição? (parágrafos 5–7)*
 
-*Pergunta para você: Por que o saldo positivo de empregos do Fórum Econômico Mundial não responde à pergunta "e o meu emprego?"*
+*Pergunta para você: Por que o saldo positivo de empregos do Fórum Econômico Mundial não responde à pergunta "e o meu emprego?" (parágrafos 18–21)*
 
-*Pergunta para você: O que o estudo do MIT sobre 95% dos pilotos sem retorno diz sobre o valor do seu trabalho — e o que ele não diz?*
+*Pergunta para você: O que o estudo do MIT sobre 95% dos pilotos sem retorno diz sobre o valor do seu trabalho — e o que ele não diz? (parágrafos 29–31)*
 
 ---
 

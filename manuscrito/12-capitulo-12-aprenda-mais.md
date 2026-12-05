@@ -1,6 +1,15 @@
 # Aprenda Mais — Da leitura à prática
 **O que fazer depois da última página**
 **OBJETIVO:** transformar a leitura em prática — quatro passos, uma biblioteca mínima e um compromisso — e saber acompanhar o mercado sem enlouquecer.
+
+---
+
+Ler é o começo. O que faz diferença no trabalho é a prática do que você leu — e a prática tem um inimigo específico: a sensação de que poderia estar fazendo algo mais avançado. Não poderia. O avançado sem fundação é o que este livro inteiro tentou evitar.
+Este capítulo final transforma a leitura em rotina: quatro passos, uma biblioteca mínima na ordem certa e uma forma de acompanhar o mercado sem enlouquecer nem virar refém de notícia. Meia hora por semana, uma conversa por semana, e você está à frente da maioria.
+E fecha com o compromisso — uma linha, escrita por você, com o que vai fazer na segunda-feira que vem. É o que sobra quando o livro fecha.
+
+---
+
 ---
 ## O que este livro não pode fazer por você
 ### O que este livro não pode fazer por você — e o que só você pode?
@@ -20,7 +29,11 @@ Vou ser direto, porque você merece: este livro não pode tornar você insubstit
 
 Existe uma diferença entre ler e praticar, e ela tem data de validade. O que você leu neste livro vai evaporar em semanas se não encontrar uma tarefa real onde pousar. A prática não é uma etapa depois do livro: é o próprio livro, na forma de uma segunda-feira.
 
-A regra que torna isso concreto: nada entra na sua rotina sem um consumidor. Uma definição de métrica sem painel apontando para ela é documento. Um protocolo de verificação sem reunião onde ele roda é teoria. Uma conversa com outra área sem pergunta preparada é café. O consumidor é o que transforma conhecimento em ofício — e ele é sempre uma pessoa, com nome, que espera algo de você amanhã.
+A regra que torna isso concreto: nada entra na sua rotina sem um consumidor.
+
+- **Uma definição de métrica** sem painel apontando para ela é documento.
+- **Um protocolo de verificação** sem reunião onde ele roda é teoria.
+- **Uma conversa com outra área** sem pergunta preparada é café.
 
 E a prática tem um inimigo específico, que mora na sua própria cabeça: a sensação de que poderia estar fazendo algo mais avançado. Não podia. O avançado sem fundamento é o que este livro inteiro tentou desesperadamente evitar. A prática do básico bem-feito é o que sobra quando a euforia passa.
 
@@ -90,11 +103,11 @@ Boa leitura. Bom trabalho. E boa segunda-feira.
 
 ## Como responderia?
 
-*Pergunta para você: O que este livro não pode fazer por você — e o que ele pode?*
+*Pergunta para você: O que este livro não pode fazer por você — e o que ele pode? (parágrafos 5–5)*
 
-*Pergunta para você: Quais são os quatro passos da prática?*
+*Pergunta para você: Quais são os quatro passos da prática? (parágrafos 9–9)*
 
-*Pergunta para você: Qual é o compromisso de uma linha que você assina hoje?*
+*Pergunta para você: Qual é o compromisso de uma linha que você assina hoje? (parágrafos 10–12)*
 
 ---
 

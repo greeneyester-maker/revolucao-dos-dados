@@ -129,6 +129,14 @@ Boa leitura. E bom trabalho.
 
 ---
 
+Antes de qualquer ferramenta, um retrato. Empresas brasileiras enxugam o time de relatórios pela manhã e publicam uma vaga de analista sênior à tarde. A mesma frase aparece nos dois comunicados: inteligência artificial. Se você trabalha com dados, essa contradição chega à sua mesa por três caminhos — o RH da sua empresa, o grupo do seu time e a sua própria cabeça, às três da manhã.
+Este capítulo não vai falar de prompt nem de agente. Ele vai colocar os números na mesa: o que o Fórum Econômico Mundial projeta, o que a Challenger registrou sobre os cortes, o que a Stanford enxergou nos empregos de quem está começando. Nenhum desses números fala de você em particular — mas o desenho que eles formam juntos é o mapa onde a sua carreira vai acontecer.
+Ao final destas páginas você terá três coisas: a prova de que o paradoxo é real e não é impressão sua, a explicação de por que falta gente e sobra gente ao mesmo tempo, e a primeira pista do que fazer com isso — que o resto do livro desenvolve, um capítulo de cada vez.
+
+---
+
+---
+
 ## A vaga que ficou aberta noventa dias
 
 ### Se falta gente, por que a vaga não é preenchida?
@@ -268,11 +276,11 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 
 ## Como responderia?
 
-*Pergunta para você: Qual é o paradoxo do mercado de dados no Brasil em 2026 — e por que ele não é uma contradição?*
+*Pergunta para você: Qual é o paradoxo do mercado de dados no Brasil em 2026 — e por que ele não é uma contradição? (parágrafos 5–7)*
 
-*Pergunta para você: Por que o saldo positivo de empregos do Fórum Econômico Mundial não responde à pergunta "e o meu emprego?"*
+*Pergunta para você: Por que o saldo positivo de empregos do Fórum Econômico Mundial não responde à pergunta "e o meu emprego?" (parágrafos 18–21)*
 
-*Pergunta para você: O que o estudo do MIT sobre 95% dos pilotos sem retorno diz sobre o valor do seu trabalho — e o que ele não diz?*
+*Pergunta para você: O que o estudo do MIT sobre 95% dos pilotos sem retorno diz sobre o valor do seu trabalho — e o que ele não diz? (parágrafos 29–31)*
 
 ---
 
@@ -301,6 +309,15 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 # Capítulo 2 — O que os fundadores das IAs estão dizendo
 **Eles sabem de algo que você não sabe?**
 **OBJETIVO:** ler o que os líderes que constroem a IA dizem sobre o trabalho — na fonte original, com data — e separar o que é profecia do que é pedido de auditoria, para você saber qual dessas vozes guia a sua carreira.
+
+---
+
+Existe uma mesa imaginária onde seis pessoas discutem o futuro do trabalho. Uma delas disse que metade dos empregos júnior de colarinho branco pode desaparecer. Outra afirma que 75% do código novo da maior empresa de engenharia do mundo já é escrito por máquina. Uma terceira chama a ideia toda de absurdo completo. Elas não concordam entre si — e todas estão construindo a tecnologia que protagoniza a discussão.
+Este capítulo reúne o que essas vozes dizem, na fonte e com data, e o que cada uma significa para quem vive de dados. Você não precisa concordar com nenhuma delas. Precisa saber o que estão pedindo, porque é disso que depende o que o mercado vai exigir de você nos próximos anos.
+A leitura termina com uma pergunta desconfortável: se os fundadores estiverem certos, qual é o seu papel num mundo onde pensar ficou barato? A resposta do livro cabe uma linha — auditar, governar, traduzir — e o resto destas páginas explica como.
+
+---
+
 ---
 ## A mesa dos seis
 ### Se quem constrói a tecnologia discorda sobre o que ela vai fazer, o que um profissional de BI deveria concluir?
@@ -387,9 +404,9 @@ Depois reli com atenção. O texto não tinha a coisa que faz a história funcio
 - Escolhi pelo menos uma voz que pensa diferente de mim?
 ---
 ## Como responderia?
-*Pergunta para você: Qual é a diferença entre a profecia de um fundador e o pedido de auditoria que ele faz no mesmo parágrafo?*
-*Pergunta para você: Se você lesse as doze vozes desta mesa, qual delas descreve melhor o seu trabalho — e qual delas você rejeitaria?*
-*Pergunta para você: O que fazer, na prática, quando o líder que você admira e o líder que você descrê dizem coisas opostas sobre o mesmo futuro?*
+*Pergunta para você: Qual é a diferença entre a profecia de um fundador e o pedido de auditoria que ele faz no mesmo parágrafo? (parágrafos 5–6)*
+*Pergunta para você: Se você lesse as doze vozes desta mesa, qual delas descreve melhor o seu trabalho — e qual delas você rejeitaria? (parágrafos 13–13)*
+*Pergunta para você: O que fazer, na prática, quando o líder que você admira e o líder que você descrê dizem coisas opostas sobre o mesmo futuro? (parágrafos 22–22)*
 ---
 ## Referências
 [1] Amodei, Dario. *Machines of Loving Grace*. Anthropic, out/2024. darioamodei.com/essay/machines-of-loving-grace.
@@ -418,6 +435,15 @@ Depois reli com atenção. O texto não tinha a coisa que faz a história funcio
 # Capítulo 3 — Do tirador de pedido ao auditor de máquinas
 **Se a máquina produz, o que sobra para você?**
 **OBJETIVO:** mapear, tarefa por tarefa, o que a máquina já absorveu do trabalho de BI e o que ela apenas pressupõe — e aprender o fluxo de quatro portas que permite orquestrar sem terceirizar o seu julgamento.
+
+---
+
+Durante anos existiu, em quase toda empresa, um profissional invisível na sala de reuniões. Não era quem decidia: era quem buscava. Trazia o dado, atualizava o relatório, juntava as planilhas. Era competente, rápido, e não tinha culpa nenhuma de ter virado o botão que a máquina agora aperta melhor.
+Este capítulo separa o que a máquina já absorveu do que ela apenas pressupõe — e a distinção não é técnica, é de sobrevivência profissional. O que foi absorvido não volta. O que foi pressuposto continua exigindo gente, e essa gente é você.
+Você sai daqui com um mapa de tarefas, um fluxo de quatro portas para orquestrar sem terceirizar o julgamento, e a resposta à pergunta que ninguém faz em voz alta: se as vagas de auditoria são menores que as de produção, qual degrau da escada ocupar agora.
+
+---
+
 ---
 ## O profissional que virou botão
 ### Se a máquina aperta o botão melhor, o que aconteceu com o trabalho que havia por trás dele?
@@ -439,7 +465,12 @@ Tem um dado que resume essa nova divisão do trabalho melhor do que qualquer arg
 ---
 ## Como orquestrar sem terceirizar o julgamento
 ### Como mandar na máquina sem entregar a ela o seu julgamento?
-Orquestrar não é "delegar e torcer". É um fluxo com quatro portas, e você fica na última. A primeira porta é **delegar com clareza**: a máquina recebe a tarefa, não a decisão. "Cruze estas duas tabelas, compare com o critério X e me devolva as divergências" — não "analisa isso para mim". A segunda é a **entrada verificada**: tudo que a máquina usa como base passa pelo seu crivo — o calendário promocional, a definição da métrica, a regra de exclusão. Base errada escala o erro. A terceira é a **trava de segurança**: a máquina não publica, não envia, não decide sozinha; ela propõe, você aprova. O produto disso já existe no mercado — o que a ThoughtSpot chama de "retornar o mesmo número toda vez" é exatamente essa trava. A quarta é a **checagem de saída**: o protocolo de verificação de dez minutos, que veremos em detalhes no Capítulo 7, roda antes de qualquer número entrar em reunião. Sem exceção para o que veio da máquina.
+Orquestrar não é "delegar e torcer".
+
+- **Delegar com clareza:** a máquina recebe a tarefa, não a decisão. "Cruze estas duas tabelas, compare com o critério X e me devolva as divergências" — não "analisa isso para mim".
+- **Entrada verificada:** tudo que a máquina usa como base passa pelo seu crivo — calendário promocional, definição da métrica, regra de exclusão. Base errada escala o erro.
+- **Trava de segurança:** a máquina não publica, não envia, não decide sozinha; ela propõe, você aprova. É o que a ThoughtSpot chama de "retornar o mesmo número toda vez".
+- **Checagem de saída:** o protocolo de verificação de dez minutos (Capítulo 7) roda antes de qualquer número entrar em reunião. Sem exceção para o que veio da máquina.
 
 O que separa quem orquestra de quem é orquestrado é a quarta porta. Qualquer um delega; quase ninguém confere a saída. E é justamente a saída que a diretoria vê.
 ---
@@ -495,9 +526,9 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 - A frase de reconhecimento descreve um resultado de negócio, não uma tarefa?
 ---
 ## Como responderia?
-*Pergunta para você: Qual é a diferença entre a tarefa que a máquina absorveu e a tarefa que ela apenas pressupõe?*
-*Pergunta para você: Por que as vagas de auditoria e governança não preenchem o espaço das vagas de produção — e o que isso significa para quem está começando?*
-*Pergunta para você: Quais são as quatro portas do fluxo de orquestração — e qual delas você costuma deixar aberta?*
+*Pergunta para você: Qual é a diferença entre a tarefa que a máquina absorveu e a tarefa que ela apenas pressupõe? (parágrafos 5–6)*
+*Pergunta para você: Por que as vagas de auditoria e governança não preenchem o espaço das vagas de produção — e o que isso significa para quem está começando? (parágrafos 11–12)*
+*Pergunta para você: Quais são as quatro portas do fluxo de orquestração — e qual delas você costuma deixar aberta? (parágrafos 18–19)*
 ---
 ## Referências
 [1] Google / Sundar Pichai. "Google CEO says 75% of the company's code is AI-generated". Business Insider, 04/2026.
@@ -513,6 +544,15 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 # Capítulo 4 — A barra vertical: fundamentos que nenhum prompt escreve por você
 **O que continua valendo dinheiro quando a produção fica de graça?**
 **OBJETIVO:** entender por que modelagem dimensional, SQL analítico, definição de KPI e qualidade de dados ficaram mais valiosos — e não menos — na era dos agentes, e voltar a treinar esses quatro músculos sem sair da sua rotina.
+
+---
+
+Toda análise começa por uma fundação que ninguém vê: a forma como o dado está organizado antes de virar gráfico. Quando essa fundação é sólida, qualquer ferramenta acerta — inclusive a máquina. Quando ela é uma sopa de tabelas, nem a máquina acerta, e ela erra com uma confiança que assusta.
+Este capítulo trata dos quatro fundamentos que nenhum prompt escreve por você: modelagem dimensional, SQL analítico, definição rigorosa de KPI e qualidade de dados. Nenhum deles saiu de moda; todos ficaram mais valiosos, porque a máquina os pressupõe em vez de substituí-los.
+Você vai sair daqui sabendo reconhecer uma fundação podre em cinco minutos, com um teste de bolso para o grão da sua tabela, e com três hábitos de trinta minutos por dia para reconstruir essa base sem voltar à faculdade.
+
+---
+
 ---
 ## A cena que se repete em toda empresa
 ### Quando você recebe um dashboard pronto, qual é a primeira pergunta que você faz sobre a base?
@@ -591,9 +631,9 @@ Anos depois, na Stanley Black & Decker, esse músculo foi testado em escala. Na 
 - Minha frase de ação tem nome, prazo e algo mensurável?
 ---
 ## Como responderia?
-*Pergunta para você: Quais são os quatro fundamentos da barra vertical — e por que a máquina os pressupõe em vez de substituí-los?*
-*Pergunta para você: Qual é o teste de bolso para descobrir se o seu modelo dimensional tem grão definido?*
-*Pergunta para você: Quais são os três hábitos de trinta minutos que reconstroem a barra vertical sem curso novo?*
+*Pergunta para você: Quais são os quatro fundamentos da barra vertical — e por que a máquina os pressupõe em vez de substituí-los? (parágrafos 5–6)*
+*Pergunta para você: Qual é o teste de bolso para descobrir se o seu modelo dimensional tem grão definido? (parágrafos 13–14)*
+*Pergunta para você: Quais são os três hábitos de trinta minutos que reconstroem a barra vertical sem curso novo? (parágrafos 18–19)*
 ---
 Se este capítulo foi sobre o que a máquina pressupõe, o próximo é sobre o que ela não entende: a barra horizontal — falar a língua da diretoria, traduzir o número em consequência. A suspeita metódica, sem a tradução, fica no porão.
 ---
@@ -609,6 +649,15 @@ Se este capítulo foi sobre o que a máquina pressupõe, o próximo é sobre o q
 # Capítulo 5 — A barra horizontal: falar a língua da diretoria
 **Você fala "receita menos custo" ou fala "margem"?**
 **OBJETIVO:** aprender a traduzir uma análise em consequência — a barra horizontal do seu T — para que o seu número chegue à decisão em vez de morrer na sala.
+
+---
+
+Um analista apresenta vinte minutos de método impecável e ouve do diretor: "e daí?". O trabalho era bom. Morreu na mesma frase. O que faltou não foi dado nem técnica — foi a tradução do achado em consequência, que é a moeda com que a diretoria realmente negocia.
+Este capítulo é sobre a barra horizontal do seu perfil: falar a língua de quem decide. Não se trata de virar especialista em todas as áreas, mas de ser fluente o suficiente para não precisar de tradutor — e de saber o que a diretoria está comprando quando pede o seu número.
+Você vai sair daqui com os três movimentos que transformam um achado em consequência, o vocabulário que abre porta em cada área, e a prática que quase ninguém faz: a conversa antes da reunião.
+
+---
+
 ---
 ## A reunião de onze minutos
 ### Se a sua análise é tecnicamente impecável, por que ela pode morrer na sala?
@@ -619,7 +668,11 @@ Um analista apresenta seu trabalho. Vinte minutos de método, dez slides, quatro
 ### O que a diretoria está comprando quando pede o seu número?
 Quem decide pensa em dinheiro, risco e tempo. Pensa em margem que some, em ruptura que esvazia a prateleira, em caixa que aperta, em concorrente que rouba o cliente. A sua análise entra na mesa dela como **insumo para uma decisão**, não como espetáculo de método. Existe uma lei prática que atravessa este capítulo: quanto mais alto o cargo, menor o tempo e maior a consequência. Um diretor não tem quarenta minutos. Tem três. E a pergunta dele nunca é "como você calculou?" — é "quanto custa agir, e quanto custa não agir?". Os mestres do storytelling com dados convergem nesse ponto. Cole Nussbaumer Knaflic ensina que o contexto vem antes do gráfico; Brent Dykes mostra que um insight de verdade desafia o que a pessoa já acreditava; Nancy Duarte estrutura a apresentação para criar ressonância, não para despejar informação. A frase vem antes do gráfico — sempre.
 
-Por isso a barra horizontal começa com uma tradução. O primeiro movimento é começar pela Grande Ideia em uma frase: uma frase afirmativa, com ponto de vista, o que está em jogo e uma chamada à ação. Não "Análise de Vendas do T3" — algo como "as vendas do canal B2B caíram 18% no trimestre por uma mudança na política de crédito, e precisamos reverter antes do fechamento do ano." O segundo é dizer o que está em jogo em dinheiro: converter o achado em reais, em pontos de margem, em clientes — e, quando o número exato não existir, trazer a ordem de grandeza com a premissa declarada, porque diretoria prefere aproximação honesta a precisão irrelevante. O terceiro é propor uma ação com dono e prazo: quem faz o quê, até quando. Uma análise sem proposta de ação é um mapa sem destino.
+Por isso a barra horizontal começa com uma tradução.
+
+- **Comece pela Grande Ideia em uma frase:** afirmativa, com ponto de vista, o que está em jogo e chamada à ação. Não "Análise de Vendas do T3" — algo como "as vendas do canal B2B caíram 18% por uma mudança na política de crédito, e precisamos reverter antes do fechamento do ano".
+- **Diga o que está em jogo em dinheiro:** converta o achado em reais, pontos de margem ou clientes. Sem número exato, traga a ordem de grandeza com a premissa declarada.
+- **Proponha uma ação com dono e prazo:** quem faz o quê, até quando. Uma análise sem proposta de ação é um mapa sem destino.
 ---
 ## As três moedas da diretoria
 
@@ -687,11 +740,11 @@ A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa
 ---
 ## Como responderia?
 
-*Pergunta para você: O que a diretoria está comprando quando pede o seu número — e o que ela comprava antes?*
+*Pergunta para você: O que a diretoria está comprando quando pede o seu número — e o que ela comprava antes? (parágrafos 5–5)*
 
-*Pergunta para você: Quais são os três movimentos que transformam um achado em consequência?*
+*Pergunta para você: Quais são os três movimentos que transformam um achado em consequência? (parágrafos 11–12)*
 
-*Pergunta para você: Onde a máquina ajuda a ponte com a diretoria — e onde ela cai?*
+*Pergunta para você: Onde a máquina ajuda a ponte com a diretoria — e onde ela cai? (parágrafos 16–16)*
 
 ---
 
@@ -711,59 +764,67 @@ Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próxi
 
 **OBJETIVO:** entender por que a mesma pergunta gera números diferentes dentro da mesma empresa — e construir a primeira definição certificada que acaba com a briga.
 
-### 1-3. O diretor faz a mesma pergunta em dois dias e recebe duas margens diferentes. Qual dos dois números ele leva para o conselho?
+---
 
-1. Terça-feira, nove da manhã, reunião de fechamento. O diretor comercial abre o novo assistente de IA da empresa, digita no chat: "qual foi a margem do trimestre?" e, em três segundos, lê na tela: 22,7%. Ele sorri, aliviado. Na quarta-feira, preparando a apresentação para o conselho, faz exatamente a mesma pergunta no mesmo sistema — e recebe 19,4%. Desconfiado, liga para o gerente financeiro, que abre a planilha oficial da área e crava um terceiro número: 21,1%.
+1. A mesma pergunta, feita na mesma empresa, no mesmo dia, devolve números diferentes. Não é bug: é ausência de acordo. Cada área, cada sistema e cada agente escolhe uma regra e responde com confiança — e a reunião morre discutindo qual porcentagem é a verdadeira.
+2. Este capítulo explica o que é a camada semântica, por que ela não é ferramenta nem documentação, e por que os agentes a tornaram mais urgente do que qualquer dashboard jamais foi. Ele mostra ainda como se escreve, na prática, a primeira definição certificada que acaba com a briga.
+3. Você vai sair daqui sabendo por que a fonte da verdade não é um sistema, o que sobra do dashboard quando o agente responde em texto, e por onde começar na segunda-feira sem pedir aprovação de ninguém.
 
-2. Ninguém estava agindo de má-fé, e nenhum sistema quebrou. O que aconteceu foi mais simples e mais perigoso: cada ponta da empresa usou uma regra diferente para responder à mesma palavra. O assistente puxou margem bruta na terça, considerou devoluções na quarta, e o financeiro aplicou o rateio logístico na planilha dele. Quando o diretor comercial pergunta qual dos três usar, o analista diz que o do sistema, porque é o oficial — e o financeiro responde que o oficial é o dele, porque é o que foi para o fechamento. A reunião de uma hora, que deveria servir para decidir como recuperar a rentabilidade, morreu inteira discutindo qual porcentagem era "a verdadeira". A resposta curta para a pergunta que abre esta seção: nenhuma das três. Cada número está certo dentro de uma regra diferente — e nenhuma dessas regras foi assinada por ninguém. O problema nunca foi a porcentagem; é a ausência de acordo sobre o que a palavra "margem" significa.
+---
 
-3. Se você já viveu essa cena, conhece o problema. E se ainda não viveu, vai viver — porque a era dos agentes multiplica perguntas, e perguntas sem definição única multiplicam respostas. Um humano que não sabe a definição pergunta. Um agente que não sabe a definição escolhe uma — e escolhe com confiança, em voz alta, na frente da diretoria. A diferença é que o humano erra devagar, e a máquina erra na velocidade da luz.
+### 4-6. O diretor faz a mesma pergunta em dois dias e recebe duas margens diferentes. Qual dos dois números ele leva para o conselho?
+
+4. Terça-feira, nove da manhã, reunião de fechamento. O diretor comercial abre o novo assistente de IA da empresa, digita no chat: "qual foi a margem do trimestre?" e, em três segundos, lê na tela: 22,7%. Ele sorri, aliviado. Na quarta-feira, preparando a apresentação para o conselho, faz exatamente a mesma pergunta no mesmo sistema — e recebe 19,4%. Desconfiado, liga para o gerente financeiro, que abre a planilha oficial da área e crava um terceiro número: 21,1%.
+
+5. Ninguém estava agindo de má-fé, e nenhum sistema quebrou. O que aconteceu foi mais simples e mais perigoso: cada ponta da empresa usou uma regra diferente para responder à mesma palavra. O assistente puxou margem bruta na terça, considerou devoluções na quarta, e o financeiro aplicou o rateio logístico na planilha dele. Quando o diretor comercial pergunta qual dos três usar, o analista diz que o do sistema, porque é o oficial — e o financeiro responde que o oficial é o dele, porque é o que foi para o fechamento. A reunião de uma hora, que deveria servir para decidir como recuperar a rentabilidade, morreu inteira discutindo qual porcentagem era "a verdadeira". A resposta curta para a pergunta que abre esta seção: nenhuma das três. Cada número está certo dentro de uma regra diferente — e nenhuma dessas regras foi assinada por ninguém. O problema nunca foi a porcentagem; é a ausência de acordo sobre o que a palavra "margem" significa.
+
+6. Se você já viveu essa cena, conhece o problema. E se ainda não viveu, vai viver — porque a era dos agentes multiplica perguntas, e perguntas sem definição única multiplicam respostas. Um humano que não sabe a definição pergunta. Um agente que não sabe a definição escolhe uma — e escolhe com confiança, em voz alta, na frente da diretoria. A diferença é que o humano erra devagar, e a máquina erra na velocidade da luz.
 
 ## O que é a Camada Semântica?
 
-### 4-6. Em português claro, sem jargão de TI: o que é, afinal, a camada semântica?
+### 7-9. Em português claro, sem jargão de TI: o que é, afinal, a camada semântica?
 
-4. Esqueça o nome técnico por um minuto e pense no que a camada semântica é de verdade: **um dicionário certificado dos significados da sua empresa.** Não é um sistema, não é uma ferramenta, não é um projeto de TI — é um acordo. Um acordo que diz: nesta empresa, quando alguém escreve "receita", quer dizer exatamente isto, com estas regras, e quem garante isso é esta pessoa, com nome e sobrenome.
+7. Esqueça o nome técnico por um minuto e pense no que a camada semântica é de verdade: **um dicionário certificado dos significados da sua empresa.** Não é um sistema, não é uma ferramenta, não é um projeto de TI — é um acordo. Um acordo que diz: nesta empresa, quando alguém escreve "receita", quer dizer exatamente isto, com estas regras, e quem garante isso é esta pessoa, com nome e sobrenome.
 
-5. Nesse dicionário, cada métrica da empresa — receita, margem, ruptura, ticket — tem uma definição única, com dono, fórmula, exceções e regra de arredondamento. Cada dimensão — cliente, produto, período, região — tem um significado estável. Quando qualquer pessoa, ferramenta, dashboard ou agente pergunta "qual foi a margem?", a resposta sai do mesmo lugar, com a mesma regra, sempre. A discussão para de ser sobre o número e passa a ser sobre a decisão — que é onde ela deveria ter começado.
-6. Três peças desse quebra-cabeça merecem nota mental. A primeira é a **métrica com dono**: cada número tem uma pessoa responsável por mantê-lo correto — sem dono, definição envelhece, e ninguém percebe quando ela apodrece. A segunda é a **linhagem**: você consegue responder, em dois cliques, de onde veio cada número que está na tela, e quais transformações ele sofreu pelo caminho. A terceira é o **acesso às mesmas definições**: dashboards, planilhas, aplicações e agentes de IA leem a mesma fonte — não existem cinco "receitas", existe uma, servida para todos.
+8. Nesse dicionário, cada métrica da empresa — receita, margem, ruptura, ticket — tem uma definição única, com dono, fórmula, exceções e regra de arredondamento. Cada dimensão — cliente, produto, período, região — tem um significado estável. Quando qualquer pessoa, ferramenta, dashboard ou agente pergunta "qual foi a margem?", a resposta sai do mesmo lugar, com a mesma regra, sempre. A discussão para de ser sobre o número e passa a ser sobre a decisão — que é onde ela deveria ter começado.
+9. Três peças desse quebra-cabeça merecem nota mental. A primeira é a **métrica com dono**: cada número tem uma pessoa responsável por mantê-lo correto — sem dono, definição envelhece, e ninguém percebe quando ela apodrece. A segunda é a **linhagem**: você consegue responder, em dois cliques, de onde veio cada número que está na tela, e quais transformações ele sofreu pelo caminho. A terceira é o **acesso às mesmas definições**: dashboards, planilhas, aplicações e agentes de IA leem a mesma fonte — não existem cinco "receitas", existe uma, servida para todos.
 
 ## O que a Camada Semântica não é
 
-### 7-9. Se ela é tão importante, por que quase nenhuma empresa tem uma?
+### 10-12. Se ela é tão importante, por que quase nenhuma empresa tem uma?
 
-7. Porque quase todo mundo confunde a camada semântica com outras três coisas — e nenhuma das três resolve o problema. A primeira confusão é achar que ela é uma ferramenta que se compra: existe produto no mercado que promete "camada semântica em uma semana", e o que ele entrega é um repositório de definições que ninguém assina, não vira acordo e morre em três meses. A segunda confusão é achar que ela é documentação: wiki corporativa, planilha de glossário, PDF que ninguém abre depois do kick-off. Documentação descreve; acordo obriga. A terceira é achar que é projeto de TI — e é justamente aí que a maioria morre, porque definição de métrica é decisão de negócio, e negócio não terceiriza decisão para a área de sistemas.
+10. Porque quase todo mundo confunde a camada semântica com outras três coisas — e nenhuma das três resolve o problema. A primeira confusão é achar que ela é uma ferramenta que se compra: existe produto no mercado que promete "camada semântica em uma semana", e o que ele entrega é um repositório de definições que ninguém assina, não vira acordo e morre em três meses. A segunda confusão é achar que ela é documentação: wiki corporativa, planilha de glossário, PDF que ninguém abre depois do kick-off. Documentação descreve; acordo obriga. A terceira é achar que é projeto de TI — e é justamente aí que a maioria morre, porque definição de métrica é decisão de negócio, e negócio não terceiriza decisão para a área de sistemas.
 
-8. A consequência das três confusões é o mesmo sintoma, em empresas de todos os tamanhos: a camada semântica entra no plano estratégico, ganha um patrocinador executivo, atravessa três reformulações de escopo e termina como uma planilha esquecida no drive. Não é problema de tecnologia nem de orçamento — é problema de autoridade. Quem assina a definição de margem nesta empresa? Se a resposta é "o time de dados", a camada já nasce morta, porque quem usa a margem não é o time de dados. A boa notícia é que a barreira de entrada é baixa e o retorno é rápido: uma única métrica certificada, com dono e assinatura, já muda o tom da reunião em que ela é usada — e o efeito é visível na semana seguinte, não no ano seguinte. A camada semântica não começa grande: começa com uma página, uma métrica e uma assinatura. O resto é repetição — e a convicção de que, desta vez, ninguém vai deixar a planilha morrer no drive.
+11. A consequência das três confusões é o mesmo sintoma, em empresas de todos os tamanhos: a camada semântica entra no plano estratégico, ganha um patrocinador executivo, atravessa três reformulações de escopo e termina como uma planilha esquecida no drive. Não é problema de tecnologia nem de orçamento — é problema de autoridade. Quem assina a definição de margem nesta empresa? Se a resposta é "o time de dados", a camada já nasce morta, porque quem usa a margem não é o time de dados. A boa notícia é que a barreira de entrada é baixa e o retorno é rápido: uma única métrica certificada, com dono e assinatura, já muda o tom da reunião em que ela é usada — e o efeito é visível na semana seguinte, não no ano seguinte. A camada semântica não começa grande: começa com uma página, uma métrica e uma assinatura. O resto é repetição — e a convicção de que, desta vez, ninguém vai deixar a planilha morrer no drive.
 
-9. A mesma decepção já foi vivida com o self-service BI: a promessa de deixar cada área montar a própria análise fracassou em boa parte das empresas por falta de letramento de dados — e, mais fundo, pela mesma falta que este capítulo ataca. Sem definição certificada, cada pessoa construía o seu próprio número, e ninguém sabia dizer qual era o número da empresa. Toda empresa grande que tem um idioma corporativo começou com alguém que resolveu uma única briga de número e mostrou o resultado na reunião seguinte.
+12. A mesma decepção já foi vivida com o self-service BI: a promessa de deixar cada área montar a própria análise fracassou em boa parte das empresas por falta de letramento de dados — e, mais fundo, pela mesma falta que este capítulo ataca. Sem definição certificada, cada pessoa construía o seu próprio número, e ninguém sabia dizer qual era o número da empresa. Toda empresa grande que tem um idioma corporativo começou com alguém que resolveu uma única briga de número e mostrou o resultado na reunião seguinte.
 
 ## Por que os agentes precisam dela mais do que você?
 
-### 10-13. Se já convivi anos com dashboards, por que os agentes tornam a camada semântica mais urgente?
+### 13-16. Se já convivi anos com dashboards, por que os agentes tornam a camada semântica mais urgente?
 
-10. Porque o agente tem uma característica que o humano não tem: ele nunca pede esclarecimento. O humano sem definição para e pergunta; a máquina sem definição segue — e entrega o número com a mesma segurança com que entrega o certo. Na era do dashboard, uma definição errada gerava uma tela errada, que alguém eventualmente conferia. Na era do agente, a mesma definição errada é consultada mil vezes por dia, em três idiomas, sem que ninguém pare para perguntar.
+13. Porque o agente tem uma característica que o humano não tem: ele nunca pede esclarecimento. O humano sem definição para e pergunta; a máquina sem definição segue — e entrega o número com a mesma segurança com que entrega o certo. Na era do dashboard, uma definição errada gerava uma tela errada, que alguém eventualmente conferia. Na era do agente, a mesma definição errada é consultada mil vezes por dia, em três idiomas, sem que ninguém pare para perguntar.
 
-11. Foi exatamente por isso que a dbt Labs — a empresa que criou um dos padrões mais usados no mundo para organizar e testar código SQL de projetos de dados — publicou em 2025 um alerta direto: *Why your AI will fail without a semantic layer* ("por que sua IA vai falhar sem uma camada semântica"). O ponto dela é simples: agentes acertam muito mais quando leem entidades e cálculos já definidos por humanos, em vez de tentar adivinhar relações no meio de tabelas brutas. A camada semântica transforma um palpite estatístico em uma consulta governada. Não é teoria de fornecedor: a dbt chegou a abrir o motor da sua camada semântica, o MetricFlow, em código aberto — um sinal de que a indústria decidiu que isso é infraestrutura, não produto.
+14. Foi exatamente por isso que a dbt Labs — a empresa que criou um dos padrões mais usados no mundo para organizar e testar código SQL de projetos de dados — publicou em 2025 um alerta direto: *Why your AI will fail without a semantic layer* ("por que sua IA vai falhar sem uma camada semântica"). O ponto dela é simples: agentes acertam muito mais quando leem entidades e cálculos já definidos por humanos, em vez de tentar adivinhar relações no meio de tabelas brutas. A camada semântica transforma um palpite estatístico em uma consulta governada. Não é teoria de fornecedor: a dbt chegou a abrir o motor da sua camada semântica, o MetricFlow, em código aberto — um sinal de que a indústria decidiu que isso é infraestrutura, não produto.
 
-12. As principais consultorias de tecnologia confirmaram essa virada de chave. A Gartner, nas previsões de dados e analytics para 2026, cravou que construir uma camada semântica universal deixou de ser projeto opcional e virou obrigação para quem lidera iniciativas de IA — e projetou que, até 2030, essa estrutura será tratada como infraestrutura crítica da empresa, no mesmo patamar de energia ou rede. Já a Forrester, em junho de 2026, definiu a camada semântica de próxima geração como um verdadeiro plano de controle: definições, fórmulas e regras de acesso centralizadas em um único ponto, para alimentar tanto o BI tradicional quanto os novos agentes.
+15. As principais consultorias de tecnologia confirmaram essa virada de chave. A Gartner, nas previsões de dados e analytics para 2026, cravou que construir uma camada semântica universal deixou de ser projeto opcional e virou obrigação para quem lidera iniciativas de IA — e projetou que, até 2030, essa estrutura será tratada como infraestrutura crítica da empresa, no mesmo patamar de energia ou rede. Já a Forrester, em junho de 2026, definiu a camada semântica de próxima geração como um verdadeiro plano de controle: definições, fórmulas e regras de acesso centralizadas em um único ponto, para alimentar tanto o BI tradicional quanto os novos agentes.
 
-13. Os fabricantes de software correram atrás dessa demanda. A Microsoft passou a permitir que agentes construam e ajustem modelos semânticos no Power BI por comando de texto, e abriu um padrão técnico chamado MCP (Model Context Protocol) para que assistentes externos consultem suas métricas governadas com segurança. Na mesma linha, a ThoughtSpot lançou seu analista virtual, o Spotter, vendendo uma promessa que resume a dor de todo diretor financeiro: ele responde perguntas sobre dados governados, mostra cada passo do cálculo e "retorna o mesmo número toda vez". É discurso comercial de fornecedor, claro — mas mostra exatamente onde está o dinheiro do mercado.
+16. Os fabricantes de software correram atrás dessa demanda. A Microsoft passou a permitir que agentes construam e ajustem modelos semânticos no Power BI por comando de texto, e abriu um padrão técnico chamado MCP (Model Context Protocol) para que assistentes externos consultem suas métricas governadas com segurança. Na mesma linha, a ThoughtSpot lançou seu analista virtual, o Spotter, vendendo uma promessa que resume a dor de todo diretor financeiro: ele responde perguntas sobre dados governados, mostra cada passo do cálculo e "retorna o mesmo número toda vez". É discurso comercial de fornecedor, claro — mas mostra exatamente onde está o dinheiro do mercado.
 
 **A verdade inteira, para não pintar mais fácil do que é:** a camada única e universal ainda não existe. A própria Gartner registra que ela continua elusiva — a tendência de 2026 é a *camada semântica composta*, com várias camadas interoperando. O que não existe é consenso; o que existe é arquitetura. E arquitetura se constrói com método, não com promessa. Quem espera a ferramenta mágica que resolve tudo de uma vez vai esperar sentado — e a concorrência vai passar.
 
 ## A página de definição
 
-### 14-15. Como se escreve, na prática, a primeira definição certificada?
+### 17-18. Como se escreve, na prática, a primeira definição certificada?
 
-14. A resposta curta: uma página, seis campos, uma tarde de trabalho. A página de definição não é burocracia: é um documento de uma página, com seis campos, que qualquer pessoa da empresa consegue ler em dois minutos. Métrica: margem bruta. Dono: controladoria. Fórmula: receita líquida menos custo direto do produto, dividido pela receita líquida. Exceções: devoluções deduzem no mês do reembolso; descontos promocionais não deduzem. Fonte: tabela de vendas do warehouse. Arredondamento: uma casa decimal. Seis campos, e a briga acaba.
-15. Esteja avisado: a primeira versão dessa página sempre está errada — e quase nunca na fórmula. Erra nas exceções. A devolução entra no mês do pedido ou do reembolso? O frete rateado entra no custo direto? A amostra grátis para o vendedor conta como receita? São essas perguntas, e não o cálculo, que consomem a reunião. A definição só fica pronta quando o dono responde a todas — e a resposta dele, não a sua, é a que vale. O teste de prontidão é simples e cruel: pegue a página e entregue a duas pessoas de áreas diferentes, sem explicar nada. Se as duas calcularem a mesma métrica na mesma semana e chegarem a números diferentes, a página não está pronta — e o problema é dela, não delas. Esse teste leva dez minutos e evita meses de discussão. Ele é a versão industrial da regra que a gente já conhece: se você não consegue explicar, não está pronto.
+17. A resposta curta: uma página, seis campos, uma tarde de trabalho. A página de definição não é burocracia: é um documento de uma página, com seis campos, que qualquer pessoa da empresa consegue ler em dois minutos. Métrica: margem bruta. Dono: controladoria. Fórmula: receita líquida menos custo direto do produto, dividido pela receita líquida. Exceções: devoluções deduzem no mês do reembolso; descontos promocionais não deduzem. Fonte: tabela de vendas do warehouse. Arredondamento: uma casa decimal. Seis campos, e a briga acaba.
+18. Esteja avisado: a primeira versão dessa página sempre está errada — e quase nunca na fórmula. Erra nas exceções. A devolução entra no mês do pedido ou do reembolso? O frete rateado entra no custo direto? A amostra grátis para o vendedor conta como receita? São essas perguntas, e não o cálculo, que consomem a reunião. A definição só fica pronta quando o dono responde a todas — e a resposta dele, não a sua, é a que vale. O teste de prontidão é simples e cruel: pegue a página e entregue a duas pessoas de áreas diferentes, sem explicar nada. Se as duas calcularem a mesma métrica na mesma semana e chegarem a números diferentes, a página não está pronta — e o problema é dela, não delas. Esse teste leva dez minutos e evita meses de discussão. Ele é a versão industrial da regra que a gente já conhece: se você não consegue explicar, não está pronto.
 
 ## O destino do dashboard
 
-### 16-18. Se o agente responde em texto, para que ainda serve a tela?
+### 19-21. Se o agente responde em texto, para que ainda serve a tela?
 
-16. Essa é a pergunta que todo profissional de BI faz no segundo mês de convivência com agentes — e quem responde "vai morrer tudo" ou "não muda nada" está errando pelas duas pontas. A resposta honesta tem três partes, e nenhuma delas é confortável de graça. Vale a pena olhar cada uma de perto, porque é nessa distinção que se decide se a sua carreira encolhe ou se valoriza.
+19. Essa é a pergunta que todo profissional de BI faz no segundo mês de convivência com agentes — e quem responde "vai morrer tudo" ou "não muda nada" está errando pelas duas pontas. A resposta honesta tem três partes, e nenhuma delas é confortável de graça. Vale a pena olhar cada uma de perto, porque é nessa distinção que se decide se a sua carreira encolhe ou se valoriza.
 
 **A primeira parte: morre o dashboard como lugar de montar gráfico.** A tela que existia para alguém arrastar campo, escolher cor e publicar PDF está com os dias contados — a Microsoft já permite que agentes construam e refinem modelos e relatórios por prompt, e o caminho é de mão única. Quem passa o dia montando telas está montando a própria substituição. É desconfortável, é verdade, e é melhor ouvir isso agora, com tempo de sobra para se reposicionar, do que daqui a dois anos, sem ele.
 
@@ -771,23 +832,23 @@ Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próxi
 
 **A terceira parte é a que ninguém conta: o que morre é a tela sem número atrás.** Painel bonito, métrica sem dono, definição solta — isso morria antes da IA e morre mais rápido agora. O agente apenas fotografa o buraco: se a base está errada, ele entrega o erro em segundos, com confiança e em formato de resposta, para quantas pessoas quiserem ouvir. A IA não criou a crise de confiança que veremos em detalhes no Capítulo 7; ela apenas aumentou a velocidade do estrago — e velocidade de estrago, em ambiente corporativo, se chama risco operacional. A tela bonita sobre a base fraca deixou de ser um problema estético há muito tempo; na era dos agentes, ela é um problema de caixa, de credibilidade e, em alguns setores, de conformidade. Quem tem o número certificado dorme mais tranquilo; quem tem só a tela bonita torce para ninguém perguntar o porquê.
 
-17. Pense num armazém. Durante décadas, o cliente ia ao balcão ver o que existia, e o balconista organizava a prateleira para ele achar. Depois chegou o entregador: você pede pelo celular e recebe em casa. Quem anunciou o fim do balcão se esqueceu de uma coisa — sem o armazém organizado, o entregador entrega caixa vazia, ou pior, entrega a caixa errada, com etiqueta bonita e produto trocado. O dashboard é o armazém. O agente é o entregador. E o profissional de BI, o armazenista que decide o que existe, onde está e com que etiqueta. Note que o armazenista não ficou mais visível para o cliente final — mas ficou mais poderoso: é ele que determina o que o entregador pode oferecer. Quando o armazém é bagunçado, o entregador passa a inventar o que não tem, e o cliente recebe o que não pediu.
+20. Pense num armazém. Durante décadas, o cliente ia ao balcão ver o que existia, e o balconista organizava a prateleira para ele achar. Depois chegou o entregador: você pede pelo celular e recebe em casa. Quem anunciou o fim do balcão se esqueceu de uma coisa — sem o armazém organizado, o entregador entrega caixa vazia, ou pior, entrega a caixa errada, com etiqueta bonita e produto trocado. O dashboard é o armazém. O agente é o entregador. E o profissional de BI, o armazenista que decide o que existe, onde está e com que etiqueta. Note que o armazenista não ficou mais visível para o cliente final — mas ficou mais poderoso: é ele que determina o que o entregador pode oferecer. Quando o armazém é bagunçado, o entregador passa a inventar o que não tem, e o cliente recebe o que não pediu.
 
-18. O que isso muda na sua mesa, em concreto? Trocamos uma função por outra, não por nenhuma. Antes, o profissional entregava telas; agora entrega o estoque certificado que as telas e os agentes leem — definição, dono, frescor, linhagem, regra de exceção. É menos glamouroso? É. É mais escasso? Muito. E escassez, neste livro, você já sabe onde dá. A régua da sua relevância deixou de ser quantas telas você entrega e passou a ser quantas definições sobrevivem com a sua assinatura. A resposta curta para a pergunta que abre a seção: a tela continua existindo — como vitrine de um produto que passou a ser o número certificado. Quem olha só a vitrine acha que o produto morreu. Quem olha o estoque entende por que o mercado está com fome. É a mesma empresa, o mesmo dado, o mesmo profissional — com uma mudança de endereço que separa quem será substituído de quem será disputado.
+21. O que isso muda na sua mesa, em concreto? Trocamos uma função por outra, não por nenhuma. Antes, o profissional entregava telas; agora entrega o estoque certificado que as telas e os agentes leem — definição, dono, frescor, linhagem, regra de exceção. É menos glamouroso? É. É mais escasso? Muito. E escassez, neste livro, você já sabe onde dá. A régua da sua relevância deixou de ser quantas telas você entrega e passou a ser quantas definições sobrevivem com a sua assinatura. A resposta curta para a pergunta que abre a seção: a tela continua existindo — como vitrine de um produto que passou a ser o número certificado. Quem olha só a vitrine acha que o produto morreu. Quem olha o estoque entende por que o mercado está com fome. É a mesma empresa, o mesmo dado, o mesmo profissional — com uma mudança de endereço que separa quem será substituído de quem será disputado.
 
 ## Como começar na segunda-feira?
 
-### 19-21. Se a empresa inteira precisa de definições, por onde eu começo na segunda-feira — sem pedir aprovação de ninguém?
+### 22-24. Se a empresa inteira precisa de definições, por onde eu começo na segunda-feira — sem pedir aprovação de ninguém?
 
-19. Comece pelo que causa briga, não pelo que é fácil. Ninguém constrói uma camada semântica da noite para o dia — mas ninguém precisa. Quatro passos, uma tarde de trabalho, e o primeiro tijolo está no lugar. A empresa não precisa de cem métricas certificadas para começar; precisa de três que parem de gerar discussão, para provar que o método funciona antes de escalar. A tentação é começar pela métrica mais simples, a que dá menos trabalho — e é justamente o erro, porque métrica simples não gera dor, e quem não sente dor não prioriza a assinatura. Comece pela que faz duas pessoas chegarem com dois números na mesma reunião.
+22. Comece pelo que causa briga, não pelo que é fácil. Ninguém constrói uma camada semântica da noite para o dia — mas ninguém precisa. Quatro passos, uma tarde de trabalho, e o primeiro tijolo está no lugar. A empresa não precisa de cem métricas certificadas para começar; precisa de três que parem de gerar discussão, para provar que o método funciona antes de escalar. A tentação é começar pela métrica mais simples, a que dá menos trabalho — e é justamente o erro, porque métrica simples não gera dor, e quem não sente dor não prioriza a assinatura. Comece pela que faz duas pessoas chegarem com dois números na mesma reunião.
 
 1. Liste as três métricas que mais geram discussão nas reuniões — aquelas em que duas pessoas chegam com dois números e a reunião vira um debate de definição.
 2. Escreva a definição de cada uma em uma página: fórmula, dono, exceções (o que entra, o que sai), fonte do dado, regra de arredondamento.
 3. Faça o dono assinar — verbalmente não conta. A assinatura é o que transforma opinião em governo.
 4. Aponte os consumidores para ela: o dashboard, a planilha mestra e o agente passam a ler aquela definição. Um lugar, uma regra.
 
-20. Com três métricas certas, você já tem o esqueleto. Com dez, você tem um padrão de empresa. Com trinta, você tem um idioma corporativo — e a Gartner projeta que, até 2030, camadas semânticas universais serão tratadas como infraestrutura crítica. O caminho é longo, mas a primeira página de definição você escreve hoje, em uma tarde, com um café do lado e a paciência de quem sabe que está construindo a base de tudo o que vem depois.
-21. E quando o dono não assina? Acontece mais do que você imagina. O dono tem dez mil coisas para fazer, e assinar uma definição de métrica parece importante mas nunca urgente. A saída não é insistir no e-mail: é mostrar o custo da ausência dele — a reunião de ontem que gastou quarenta minutos discutindo um número, a campanha que foi calculada duas vezes, o relatório que foi refeito porque duas áreas não concordavam. Definir métrica não é favor que o dono faz a você; é o trabalho dele, que ninguém fez por ele ainda. Leve o custo, não o pedido. Pedidos se perdem na pilha; custos abrem agenda.
+23. Com três métricas certas, você já tem o esqueleto. Com dez, você tem um padrão de empresa. Com trinta, você tem um idioma corporativo — e a Gartner projeta que, até 2030, camadas semânticas universais serão tratadas como infraestrutura crítica. O caminho é longo, mas a primeira página de definição você escreve hoje, em uma tarde, com um café do lado e a paciência de quem sabe que está construindo a base de tudo o que vem depois.
+24. E quando o dono não assina? Acontece mais do que você imagina. O dono tem dez mil coisas para fazer, e assinar uma definição de métrica parece importante mas nunca urgente. A saída não é insistir no e-mail: é mostrar o custo da ausência dele — a reunião de ontem que gastou quarenta minutos discutindo um número, a campanha que foi calculada duas vezes, o relatório que foi refeito porque duas áreas não concordavam. Definir métrica não é favor que o dono faz a você; é o trabalho dele, que ninguém fez por ele ainda. Leve o custo, não o pedido. Pedidos se perdem na pilha; custos abrem agenda.
 
 ---
 
@@ -844,11 +905,11 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 
 ## Como responderia?
 
-*Pergunta para você: O que diferencia um dicionário de métricas de uma camada semântica de verdade?*
+*Pergunta para você: O que diferencia um dicionário de métricas de uma camada semântica de verdade? (parágrafos 5–7)*
 
-*Pergunta para você: Por que um agente sem definição certificada é mais perigoso do que um humano sem definição?*
+*Pergunta para você: Por que um agente sem definição certificada é mais perigoso do que um humano sem definição? (parágrafos 14–17)*
 
-*Pergunta para você: Se o dashboard é o armazém e o agente é o entregador, qual é o seu papel nessa logística — e o que acontece quando o armazém está desorganizado?*
+*Pergunta para você: Se o dashboard é o armazém e o agente é o entregador, qual é o seu papel nessa logística — e o que acontece quando o armazém está desorganizado? (parágrafos 23–29)*
 
 ---
 
@@ -871,6 +932,15 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 # Capítulo 7 — Confiança e alucinação analítica
 **Quanto você confia no número que a máquina te deu?**
 **OBJETIVO:** entender por que a confiança no número sempre foi frágil — e como a IA apenas aumentou a velocidade do estrago — e aplicar o protocolo de verificação de dez minutos antes de qualquer número entrar em reunião.
+
+---
+
+O diretor abre dois sistemas e vê dois números para a mesma métrica. Nenhum está comprovado. A pergunta que vem em seguida não é sobre a máquina: é sobre confiança — e a resposta honesta é que a confiança nos números sempre foi frágil, muito antes de existir inteligência artificial.
+Este capítulo trata da crise de confiança, da alucinação analítica — o erro que chega bem-vestido, com decimal e conclusão — e do protocolo de verificação que separa um número confiável de um chute apresentável. A máquina aumentou a temperatura; a fragilidade já existia.
+Você vai sair daqui com quatro sinais para reconhecer o erro plausível, quatro checagens de dez minutos, e a regra que a IA não revoga: máquina não assina, você assina.
+
+---
+
 ---
 ## Duas telas, dois números
 ### Se dois sistemas dão dois números para a mesma pergunta, qual deles você levaria para a reunião?
@@ -938,9 +1008,9 @@ Por isso eu não levava um número sem a definição, a fonte e o limite escrito
 - A frase final seria compreensível por alguém de fora da área de dados?
 ---
 ## Como responderia?
-*Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo?*
-*Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos?*
-*Pergunta para você: Por que "máquina não assina, você assina" muda a sua rotina de trabalho?*
+*Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo? (parágrafos 5–5)*
+*Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos? (parágrafos 9–9)*
+*Pergunta para você: Por que "máquina não assina, você assina" muda a sua rotina de trabalho? (parágrafos 14–14)*
 Se a confiança é o ativo, o próximo capítulo mostra o que a destrói em escala: o BI slop e a economia da atenção executiva. Confiança sem leitor é confiança guardada em gaveta.
 ---
 ## Referências
@@ -956,6 +1026,14 @@ Se a confiança é o ativo, o próximo capítulo mostra o que a destrói em esca
 **Quem vai ler o relatório que ninguém pediu?**
 
 **OBJETIVO:** entender por que publicar mais análise pode reduzir a sua influência — e construir a regra de curadoria que faz o seu trabalho ser lido em vez de arquivado.
+
+---
+
+Quarenta "insights automáticos" por dia chegam à caixa de um gestor. Ele abre um ou dois. O resto vai para o arquivo — inclusive, um dia, a informação que salvaria o trimestre. Produzir ficou de graça; o que encolheu foi o recurso mais escasso da empresa: a atenção de quem decide.
+Este capítulo dá nome ao fenômeno — BI slop, o lixo analítico com aparência de valor — e explica a economia da atenção executiva: publicar mais não aumenta a sua fatia, dilui ela. É a disciplina de saber o que não publicar que passou a valer dinheiro.
+Você vai sair daqui com quatro movimentos para filtrar antes de publicar, um teste de uma linha para decidir o que merece atenção, e a regra de curadoria que separa o sênior do produtor de volume.
+
+---
 
 ---
 
@@ -1090,11 +1168,11 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 
 ## Como responderia?
 
-*Pergunta para você: O que é BI slop — e por que ele não é um problema de ferramenta, e sim de curadoria?*
+*Pergunta para você: O que é BI slop — e por que ele não é um problema de ferramenta, e sim de curadoria? (parágrafos 5–7)*
 
-*Pergunta para você: Por que publicar mais pode diminuir a sua influência em vez de aumentá-la?*
+*Pergunta para você: Por que publicar mais pode diminuir a sua influência em vez de aumentá-la? (parágrafos 13–14)*
 
-*Pergunta para você: Qual é o teste de uma linha que decide se uma análise merece ser publicada — e o que fazer quando o chefe pede volume?*
+*Pergunta para você: Qual é o teste de uma linha que decide se uma análise merece ser publicada — e o que fazer quando o chefe pede volume? (parágrafos 17–27)*
 
 ---
 
@@ -1117,6 +1195,15 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 # Capítulo 9 — Soberania de dados: LGPD, GDPR e AI Act
 **O que pode subir na nuvem — e o que não pode sair da sua mesa?**
 **OBJETIVO:** saber o que a LGPD, a GDPR e o AI Act exigem de você no dia a dia — especialmente ao usar ferramentas de IA com dados da empresa — e transformar conformidade em vantagem profissional.
+
+---
+
+Colar a base de clientes num chatbot público leva cinco segundos. As consequências podem levar anos. Entre os dois extremos existe uma região que quase nenhum profissional de dados conhece bem, e que hoje decide se a sua empresa confia em você com dados.
+Este capítulo traduz a LGPD, a GDPR e o AI Act para o português do dia a dia: o que a lei exige, o que ela não proíbe, o que mudou no calendário europeu e por que o RH está no meio. Não é burocracia: é a régua que separa análise que sustenta decisão de análise que vira passivo.
+Você vai sair daqui com o teste de trinta segundos antes de colar qualquer dado numa ferramenta de IA, e com a prova de que soberania de dados não é só compliance — é proteção de carreira.
+
+---
+
 ---
 ## O copiar e colar que quase virou problema
 ### Onde está a linha entre agilizar o trabalho e criar um problema legal?
@@ -1194,11 +1281,11 @@ Voltei enxergando a LGPD com outros olhos. Ela não é burocracia que atrasa a a
 ---
 ## Como responderia?
 
-*Pergunta para você: Quais são os princípios da LGPD que afetam o seu trabalho diário?*
+*Pergunta para você: Quais são os princípios da LGPD que afetam o seu trabalho diário? (parágrafos 5–5)*
 
-*Pergunta para você: O que o AI Act mudou — e o que o Digital Omnibus adiou?*
+*Pergunta para você: O que o AI Act mudou — e o que o Digital Omnibus adiou? (parágrafos 10–12)*
 
-*Pergunta para você: Que dados nunca devem ser colados em uma ferramenta pública de IA?*
+*Pergunta para você: Que dados nunca devem ser colados em uma ferramenta pública de IA? (parágrafos 15–17)*
 
 Se a soberania é a regra do jogo, o próximo capítulo é sobre o jogador: o profissional que ninguém substitui barato. O Capítulo 10 desenha o seu perfil — do T ao Pente.
 
@@ -1216,6 +1303,15 @@ Se a soberania é a regra do jogo, o próximo capítulo é sobre o jogador: o pr
 # Capítulo 10 — Do T ao Pente: o profissional que ninguém substitui barato
 **Quantas competências você precisa para ser insubstituível?**
 **OBJETIVO:** desenhar o seu perfil em pente — uma especialidade profunda e dentes complementares — e escolher os dentes certos sem se dispersar, sabendo o que o mercado está disposto a pagar por eles.
+
+---
+
+O anúncio de vaga que resume este livro não pede uma ferramenta: pede profundidade em algo, amplitude em outra coisa e a capacidade de mandar na máquina. É o perfil que o mercado está disposto a pagar caro para não ficar sem — e que quase ninguém monta por acaso.
+Este capítulo desenha esse perfil: do T ao Pente. Explica por que a barra horizontal já não basta, quais são os três dentes que faltam na maioria dos pentes e como escolher os seus sem se dispersar em catálogo de cursos.
+Você vai sair daqui sabendo como um dente se prova no pedido de um colega, e com a frase de Yoshua Bengio como bússola: trabalhe no ser humano que você pode se tornar, porque o toque humano vai valer cada vez mais.
+
+---
+
 ---
 ## O anúncio de vaga que resume o livro
 ### O que um anúncio de vaga revela sobre o profissional que o mercado procura?
@@ -1283,9 +1379,9 @@ Anos antes da Stanley Black & Decker, ainda na Newell Brands, quando meu primeir
 - Eu escolhi no máximo dois dentes novos (sem dispersão)?
 ---
 ## Como responderia?
-*Pergunta para você: Qual é a diferença entre o perfil em T e o perfil em pente?*
-*Pergunta para você: Quais são os três dentes que o mercado está pagando para ter?*
-*Pergunta para você: Como escolher um dente sem se dispersar — e como saber que ele está funcionando?*
+*Pergunta para você: Qual é a diferença entre o perfil em T e o perfil em pente? (parágrafos 5–7)*
+*Pergunta para você: Quais são os três dentes que o mercado está pagando para ter? (parágrafos 11–12)*
+*Pergunta para você: Como escolher um dente sem se dispersar — e como saber que ele está funcionando? (parágrafos 15–16)*
 Se o Capítulo 10 desenhou o profissional, o Capítulo 11 é o plano de noventa dias para chegar lá — começando na segunda-feira, com o que você já tem.
 ---
 ## Referências
@@ -1303,6 +1399,15 @@ Se o Capítulo 10 desenhou o profissional, o Capítulo 11 é o plano de noventa 
 # Capítulo 11 — O mapa: o que fazer na segunda-feira
 **Se o jogo mudou, qual é a primeira jogada?**
 **OBJETIVO:** sair deste estudo com um plano de noventa dias — o que fazer na segunda-feira, como medir se está funcionando e o que fazer se, apesar de tudo, você for substituído.
+
+---
+
+Toda esta conversa termina numa segunda-feira, nove da manhã, com a caixa de e-mails cheia e a reunião de resultado às dez. O que fazer primeiro, sem esperar permissão de ninguém, é a pergunta que este capítulo responde com um plano de noventa dias em três movimentos.
+Antes do movimento, o diagnóstico; antes do remédio, a medida. Você vai ver o que levantar nos primeiros trinta dias, o que construir entre o trigésimo e o sexagésimo, o que ampliar nos últimos trinta — e como saber se está funcionando sem enganar a si mesmo.
+E se, apesar de tudo, você for substituído? Este capítulo também responde a isso, com o que fazer primeiro e o que fazer quando a porta que se abre é a que você não esperava.
+
+---
+
 ---
 ## Segunda-feira, nove da manhã
 ### O que fazer nesta segunda-feira, sem esperar permissão de ninguém?
@@ -1386,9 +1491,9 @@ Em 2013, ninguém me convidou para nada. Eu estava montando meu primeiro BI na r
 - A frase final descreve resultado de negócio, não tarefa?
 ---
 ## Como responderia?
-*Pergunta para você: Quais são os três movimentos do plano de noventa dias?*
-*Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa?*
-*Pergunta para você: O que fazer primeiro se você for substituído amanhã?*
+*Pergunta para você: Quais são os três movimentos do plano de noventa dias? (parágrafos 5–5)*
+*Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa? (parágrafos 11–11)*
+*Pergunta para você: O que fazer primeiro se você for substituído amanhã? (parágrafos 18–19)*
 O plano terminou. O Capítulo Final fecha o livro com o compromisso — e com a resposta à pergunta que abriu o prefácio.
 ---
 ## Referências
@@ -1407,6 +1512,15 @@ O plano terminou. O Capítulo Final fecha o livro com o compromisso — e com a 
 # Aprenda Mais — Da leitura à prática
 **O que fazer depois da última página**
 **OBJETIVO:** transformar a leitura em prática — quatro passos, uma biblioteca mínima e um compromisso — e saber acompanhar o mercado sem enlouquecer.
+
+---
+
+Ler é o começo. O que faz diferença no trabalho é a prática do que você leu — e a prática tem um inimigo específico: a sensação de que poderia estar fazendo algo mais avançado. Não poderia. O avançado sem fundação é o que este livro inteiro tentou evitar.
+Este capítulo final transforma a leitura em rotina: quatro passos, uma biblioteca mínima na ordem certa e uma forma de acompanhar o mercado sem enlouquecer nem virar refém de notícia. Meia hora por semana, uma conversa por semana, e você está à frente da maioria.
+E fecha com o compromisso — uma linha, escrita por você, com o que vai fazer na segunda-feira que vem. É o que sobra quando o livro fecha.
+
+---
+
 ---
 ## O que este livro não pode fazer por você
 ### O que este livro não pode fazer por você — e o que só você pode?
@@ -1426,7 +1540,11 @@ Vou ser direto, porque você merece: este livro não pode tornar você insubstit
 
 Existe uma diferença entre ler e praticar, e ela tem data de validade. O que você leu neste livro vai evaporar em semanas se não encontrar uma tarefa real onde pousar. A prática não é uma etapa depois do livro: é o próprio livro, na forma de uma segunda-feira.
 
-A regra que torna isso concreto: nada entra na sua rotina sem um consumidor. Uma definição de métrica sem painel apontando para ela é documento. Um protocolo de verificação sem reunião onde ele roda é teoria. Uma conversa com outra área sem pergunta preparada é café. O consumidor é o que transforma conhecimento em ofício — e ele é sempre uma pessoa, com nome, que espera algo de você amanhã.
+A regra que torna isso concreto: nada entra na sua rotina sem um consumidor.
+
+- **Uma definição de métrica** sem painel apontando para ela é documento.
+- **Um protocolo de verificação** sem reunião onde ele roda é teoria.
+- **Uma conversa com outra área** sem pergunta preparada é café.
 
 E a prática tem um inimigo específico, que mora na sua própria cabeça: a sensação de que poderia estar fazendo algo mais avançado. Não podia. O avançado sem fundamento é o que este livro inteiro tentou desesperadamente evitar. A prática do básico bem-feito é o que sobra quando a euforia passa.
 
@@ -1496,11 +1614,11 @@ Boa leitura. Bom trabalho. E boa segunda-feira.
 
 ## Como responderia?
 
-*Pergunta para você: O que este livro não pode fazer por você — e o que ele pode?*
+*Pergunta para você: O que este livro não pode fazer por você — e o que ele pode? (parágrafos 5–5)*
 
-*Pergunta para você: Quais são os quatro passos da prática?*
+*Pergunta para você: Quais são os quatro passos da prática? (parágrafos 9–9)*
 
-*Pergunta para você: Qual é o compromisso de uma linha que você assina hoje?*
+*Pergunta para você: Qual é o compromisso de uma linha que você assina hoje? (parágrafos 10–12)*
 
 ---
 

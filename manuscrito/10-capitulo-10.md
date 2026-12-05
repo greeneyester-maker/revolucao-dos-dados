@@ -1,6 +1,15 @@
 # Capítulo 10 — Do T ao Pente: o profissional que ninguém substitui barato
 **Quantas competências você precisa para ser insubstituível?**
 **OBJETIVO:** desenhar o seu perfil em pente — uma especialidade profunda e dentes complementares — e escolher os dentes certos sem se dispersar, sabendo o que o mercado está disposto a pagar por eles.
+
+---
+
+O anúncio de vaga que resume este livro não pede uma ferramenta: pede profundidade em algo, amplitude em outra coisa e a capacidade de mandar na máquina. É o perfil que o mercado está disposto a pagar caro para não ficar sem — e que quase ninguém monta por acaso.
+Este capítulo desenha esse perfil: do T ao Pente. Explica por que a barra horizontal já não basta, quais são os três dentes que faltam na maioria dos pentes e como escolher os seus sem se dispersar em catálogo de cursos.
+Você vai sair daqui sabendo como um dente se prova no pedido de um colega, e com a frase de Yoshua Bengio como bússola: trabalhe no ser humano que você pode se tornar, porque o toque humano vai valer cada vez mais.
+
+---
+
 ---
 ## O anúncio de vaga que resume o livro
 ### O que um anúncio de vaga revela sobre o profissional que o mercado procura?
@@ -68,9 +77,9 @@ Anos antes da Stanley Black & Decker, ainda na Newell Brands, quando meu primeir
 - Eu escolhi no máximo dois dentes novos (sem dispersão)?
 ---
 ## Como responderia?
-*Pergunta para você: Qual é a diferença entre o perfil em T e o perfil em pente?*
-*Pergunta para você: Quais são os três dentes que o mercado está pagando para ter?*
-*Pergunta para você: Como escolher um dente sem se dispersar — e como saber que ele está funcionando?*
+*Pergunta para você: Qual é a diferença entre o perfil em T e o perfil em pente? (parágrafos 5–7)*
+*Pergunta para você: Quais são os três dentes que o mercado está pagando para ter? (parágrafos 11–12)*
+*Pergunta para você: Como escolher um dente sem se dispersar — e como saber que ele está funcionando? (parágrafos 15–16)*
 Se o Capítulo 10 desenhou o profissional, o Capítulo 11 é o plano de noventa dias para chegar lá — começando na segunda-feira, com o que você já tem.
 ---
 ## Referências

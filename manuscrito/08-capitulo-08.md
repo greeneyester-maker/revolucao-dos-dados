@@ -6,6 +6,15 @@
 
 ---
 
+Quarenta "insights automáticos" por dia chegam à caixa de um gestor. Ele abre um ou dois. O resto vai para o arquivo — inclusive, um dia, a informação que salvaria o trimestre. Produzir ficou de graça; o que encolheu foi o recurso mais escasso da empresa: a atenção de quem decide.
+Este capítulo dá nome ao fenômeno — BI slop, o lixo analítico com aparência de valor — e explica a economia da atenção executiva: publicar mais não aumenta a sua fatia, dilui ela. É a disciplina de saber o que não publicar que passou a valer dinheiro.
+Você vai sair daqui com quatro movimentos para filtrar antes de publicar, um teste de uma linha para decidir o que merece atenção, e a regra de curadoria que separa o sênior do produtor de volume.
+
+---
+
+
+---
+
 ## O boletim que ninguém abre
 
 ### Se o sinal está lá, por que ninguém o vê?
@@ -137,11 +146,11 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 
 ## Como responderia?
 
-*Pergunta para você: O que é BI slop — e por que ele não é um problema de ferramenta, e sim de curadoria?*
+*Pergunta para você: O que é BI slop — e por que ele não é um problema de ferramenta, e sim de curadoria? (parágrafos 5–7)*
 
-*Pergunta para você: Por que publicar mais pode diminuir a sua influência em vez de aumentá-la?*
+*Pergunta para você: Por que publicar mais pode diminuir a sua influência em vez de aumentá-la? (parágrafos 13–14)*
 
-*Pergunta para você: Qual é o teste de uma linha que decide se uma análise merece ser publicada — e o que fazer quando o chefe pede volume?*
+*Pergunta para você: Qual é o teste de uma linha que decide se uma análise merece ser publicada — e o que fazer quando o chefe pede volume? (parágrafos 17–27)*
 
 ---
 
