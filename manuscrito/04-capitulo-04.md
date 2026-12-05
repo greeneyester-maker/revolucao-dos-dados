@@ -88,13 +88,13 @@ Anos depois, na Stanley Black & Decker, esse músculo foi testado em escala. Na 
 - Minha frase de ação tem nome, prazo e algo mensurável?
 ---
 ## Como responderia?
-*Pergunta para você: Quais são os quatro fundamentos da barra vertical — e por que a máquina os pressupõe em vez de substituí-los? (parágrafos 4–6)*
-*Pergunta para você: Qual é o teste de bolso para descobrir se o seu modelo dimensional tem grão definido? (parágrafos 4–6)*
-*Pergunta para você: Quais são os três hábitos de trinta minutos que reconstroem a barra vertical sem curso novo? (parágrafos 15–16)*
+*Pergunta para você: Quais são os quatro fundamentos da barra vertical — e por que a máquina os pressupõe em vez de substituí-los? (na seção "Quais fundamentos a máquina pressupõe — e por que nenhum prompt escreve por você?")*
+*Pergunta para você: Qual é o teste de bolso para descobrir se o seu modelo dimensional tem grão definido? (na seção "Quais fundamentos a máquina pressupõe — e por que nenhum prompt escreve por você?")*
+*Pergunta para você: Quais são os três hábitos de trinta minutos que reconstroem a barra vertical sem curso novo? (na seção "Quais três hábitos de trinta minutos por dia reconstroem a sua barra vertical?")*
 ---
 Se este capítulo foi sobre o que a máquina pressupõe, o próximo é sobre o que ela não entende: a barra horizontal — falar a língua da diretoria, traduzir o número em consequência. A suspeita metódica, sem a tradução, fica no porão.
 ---
-## Referênciasncias
+## Referências
 [1] dbt Labs. *Why your AI will fail without a semantic layer*; *Announcing open source MetricFlow: governed metrics to power trustworthy AI and agents*. 2025. getdbt.com/blog.
 [2] Gartner. "Gartner announces top predictions for data and analytics in 2026" ("desenvolver uma camada semântica universal é agora um must-do para líderes de D&A"). Press release, 03/2026.
 [3] KDnuggets. *AI and Data Science Salaries in 2026*; *Senior data science skills in 2026 job postings*. 2026. kdnuggets.com.

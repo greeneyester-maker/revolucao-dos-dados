@@ -77,12 +77,12 @@ Por isso eu não levava um número sem a definição, a fonte e o limite escrito
 - A frase final seria compreensível por alguém de fora da área de dados?
 ---
 ## Como responderia?
-*Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo? (parágrafo 5)*
-*Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos? (parágrafos 7–8)*
-*Pergunta para você: Por que "máquina não assina, você assina" muda a sua rotina de trabalho? (parágrafo 11)*
+*Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo? (na seção "A desconfiança nos números nasceu com a IA — ou só ficou mais rápida?")*
+*Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos? (na seção "Como os quatro sinais da alucinação analítica aparecem no dia a dia?")*
+*Pergunta para você: Por que "máquina não assina, você assina" muda a sua rotina de trabalho? (na seção "Se a máquina erra com confiança, o que continua sendo só seu?")*
 Se a confiança é o ativo, o próximo capítulo mostra o que a destrói em escala: o BI slop e a economia da atenção executiva. Confiança sem leitor é confiança guardada em gaveta.
 ---
-## Referênciasncias
+## Referências
 [1] Precisely + Drexel University LeBow College of Business. *Data Integrity Trends and Insights — 2025 Outlook*. 09/2024. precisely.com.
 [2] Knaflic, Cole Nussbaumer. "Data storytelling in the age of AI: what humans still do best". storytelling with data, 23/04/2026.
 [3] ThoughtSpot. "ThoughtSpot launches four BI agents that work as a team to deliver modern analytics" (Spotter: "shows every step and returns the same number every time"). 2025.

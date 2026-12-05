@@ -93,12 +93,12 @@ Em 2013, ninguém me convidou para nada. Eu estava montando meu primeiro BI na r
 - A frase final descreve resultado de negócio, não tarefa?
 ---
 ## Como responderia?
-*Pergunta para você: Quais são os três movimentos do plano de noventa dias? (parágrafos 5–6)*
-*Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa? (parágrafo 9)*
-*Pergunta para você: O que fazer primeiro se você for substituído amanhã? (parágrafos 10–11)*
+*Pergunta para você: Quais são os três movimentos do plano de noventa dias? (na seção "O que diagnosticar nos primeiros trinta dias — e por que diagnosticar antes de remediar?")*
+*Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa? (na seção "Se o plano não sobrevive ao primeiro mês, o que protege ele?")*
+*Pergunta para você: O que fazer primeiro se você for substituído amanhã? (na seção "Como medir se o plano está funcionando — sem enganar a si mesmo?")*
 O plano terminou. O Capítulo Final fecha o livro com o compromisso — e com a resposta à pergunta que abriu o prefácio.
 ---
-## Referênciasncias
+## Referências
 [1] World Economic Forum. *The Future of Jobs Report 2025* (170 milhões de empregos criados e 92 milhões deslocados até 2030; 39% das competências transformadas).
 [2] Pesquisa Ford/Datafolha (cobertura Forbes Brasil, 04/2026): 98% das médias e grandes empresas brasileiras com dificuldade de encontrar profissionais de tecnologia.
 [3] PwC. *Barômetro de Empregos de IA 2025* (prêmio salarial de 56% para habilidades de IA).

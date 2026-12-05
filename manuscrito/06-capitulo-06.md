@@ -146,15 +146,15 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 
 ## Como responderia?
 
-*Pergunta para você: O que diferencia um dicionário de métricas de uma camada semântica de verdade? (parágrafos 5–6)*
+*Pergunta para você: O que diferencia um dicionário de métricas de uma camada semântica de verdade? (na seção "Em português claro, sem jargão de TI: o que é, afinal, a camada semântica?")*
 
-*Pergunta para você: Por que um agente sem definição certificada é mais perigoso do que um humano sem definição? (parágrafos 10–14)*
+*Pergunta para você: Por que um agente sem definição certificada é mais perigoso do que um humano sem definição? (na seção "Se já convivi anos com dashboards, por que os agentes tornam a camada semântica mais urgente?")*
 
-*Pergunta para você: Se o dashboard é o armazém e o agente é o entregador, qual é o seu papel nessa logística — e o que acontece quando o armazém está desorganizado? (parágrafos 16–21)*
+*Pergunta para você: Se o dashboard é o armazém e o agente é o entregador, qual é o seu papel nessa logística — e o que acontece quando o armazém está desorganizado? (na seção "Se o agente responde em texto, para que ainda serve a tela?")*
 
 ---
 
-## Referênciasncias
+## Referências
 
 [1] dbt Labs. *Why your AI will fail without a semantic layer*; *Announcing open source MetricFlow*. 2025. getdbt.com/blog.
 

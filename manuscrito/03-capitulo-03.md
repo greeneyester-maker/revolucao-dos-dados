@@ -94,11 +94,11 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 - A frase de reconhecimento descreve um resultado de negócio, não uma tarefa?
 ---
 ## Como responderia?
-*Pergunta para você: Qual é a diferença entre a tarefa que a máquina absorveu e a tarefa que ela apenas pressupõe? (parágrafos 4–5)*
-*Pergunta para você: Por que as vagas de auditoria e governança não preenchem o espaço das vagas de produção — e o que isso significa para quem está começando? (parágrafos 9–10)*
-*Pergunta para você: Quais são as quatro portas do fluxo de orquestração — e qual delas você costuma deixar aberta? (parágrafos 7–8)*
+*Pergunta para você: Qual é a diferença entre a tarefa que a máquina absorveu e a tarefa que ela apenas pressupõe? (na seção "Quais tarefas já foram entregues à automação — e o que elas têm em comum?")*
+*Pergunta para você: Por que as vagas de auditoria e governança não preenchem o espaço das vagas de produção — e o que isso significa para quem está começando? (na seção "Se as vagas de auditoria crescem, por que elas não substituem as de produção?")*
+*Pergunta para você: Quais são as quatro portas do fluxo de orquestração — e qual delas você costuma deixar aberta? (na seção "Como mandar na máquina sem entregar a ela o seu julgamento?")*
 ---
-## Referênciasncias
+## Referências
 [1] Google / Sundar Pichai. "Google CEO says 75% of the company's code is AI-generated". Business Insider, 04/2026.
 [2] MIT (iniciativa NANDA). *The GenAI Divide: State of AI in Business 2025*. 08/2025. Cobertura: Fortune, 18/08/2025.
 [3] Gartner. "Gartner identifies 4 shifts shaping the future of work" (previsão: até 2029, 30% dos demitidos por substituição por IA serão recontratados). Press release, 09/2026.

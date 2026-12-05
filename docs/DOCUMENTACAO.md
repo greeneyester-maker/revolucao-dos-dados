@@ -49,9 +49,9 @@ Cada capítulo segue esta anatomia, nesta ordem:
 | 1 | **Título** | frase + subtítulo provocativo (pergunta) |
 | 2 | **OBJETIVO** | um parágrafo: o que o leitor vai dominar |
 | 3 | **Tópico** | `## Título` em CAIXA NORMAL, faixa esmeralda de destaque |
-| 4 | **Pergunta-chave** | `### Pergunta?` — sútil (cinza, médio), numerada com o range dos parágrafos que introduz (ex.: `1-3.`) |
+| 4 | **Pergunta-chave** | `### Pergunta?` — sútil (cinza, médio), sem numeração (numeração de parágrafos removida em 05/12/2026) |
 | 5 | **Caixa branca** | campo de uma linha abaixo de cada pergunta; cresce ao escrever; resposta salva no navegador |
-| 6 | **Parágrafos numerados** | `1.`, `2.`... em coluna própria à esquerda (monoespaçada, pequena, negrito) |
+| 6 | **Parágrafos** | texto corrido, sem numeração na margem (removida em 05/12/2026 — referências agora citam seções) |
 | 7 | **Resposta curta** | o primeiro parágrafo de cada bloco começa com "A resposta curta para a pergunta que abre…" |
 | 8 | **Da Minha Trajetória** | memória real e inédita + `Conexão com o estudo:` |
 | 9 | **Caso Ilustrativo (Hipotético)** | O problema / O erro / A virada / A lição |
@@ -107,10 +107,10 @@ Cada capítulo segue esta anatomia, nesta ordem:
 
 ## Tópico em caixa normal                  <- h2: faixa esmeralda
 
-### Pergunta-chave que abre o bloco?      <- h3: numerada automática (1-3., 4-5....)
+### Pergunta-chave que abre o bloco?      <- h3: sem numeração
 
 Parágrafo de corpo. A resposta curta para a pergunta que abre a seção: ...
-                                          <- parágrafo: numerado automático (1., 2....)
+                                          <- parágrafo: sem numeração
 
 ---
 

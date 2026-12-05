@@ -92,17 +92,17 @@ A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa
 ---
 ## Como responderia?
 
-*Pergunta para você: O que a diretoria está comprando quando pede o seu número — e o que ela comprava antes? (parágrafos 3–4)*
+*Pergunta para você: O que a diretoria está comprando quando pede o seu número — e o que ela comprava antes? (na seção "O que a diretoria está comprando quando pede o seu número?")*
 
-*Pergunta para você: Quais são os três movimentos que transformam um achado em consequência? (parágrafos 5–7)*
+*Pergunta para você: Quais são os três movimentos que transformam um achado em consequência? (na seção "Se a diretoria fala uma língua estrangeira, qual é o dicionário dela?")*
 
-*Pergunta para você: Onde a máquina ajuda a ponte com a diretoria — e onde ela cai? (parágrafo 13)*
+*Pergunta para você: Onde a máquina ajuda a ponte com a diretoria — e onde ela cai? (na seção "O que a máquina pode fazer pela sua ponte com a diretoria — e onde ela cai?")*
 
 ---
 
 Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próximo capítulo desce ao chão onde esse abismo é escavado: a fonte da verdade. O Capítulo 6 explica por que a mesma pergunta dá três respostas diferentes — e como a camada semântica acaba com a briga antes de ela chegar à diretoria.
 
-## Referênciasncias
+## Referências
 [1] Knaflic, Cole Nussbaumer. *Storytelling with Data: A Data Visualization Guide for Business Professionals*. Wiley, 2015.
 [2] Dykes, Brent. "Data Storytelling: When Your Best Insights Meet Stubborn Minds". Forbes, 30/06/2025.
 [3] Duarte, Nancy. *Resonate: Present Visual Stories that Transform Audiences*. Wiley, 2010.

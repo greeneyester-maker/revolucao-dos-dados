@@ -88,9 +88,9 @@ Ordem fixa dos componentes, do início ao fim:
 1. **Título** (frase) + subtítulo provocativo (pergunta) + tagline
 2. **OBJETIVO** — um parágrafo: o que o leitor vai dominar
 3. **Tópicos** (`## `) — títulos em CAIXA NORMAL ("O que é a Camada Semântica?"), faixa esmeralda de destaque
-4. **Pergunta-chave** (`### Pergunta?`) — sútil (cinza, médio), numerada com o range dos parágrafos que introduz (ex.: `1-3.`)
+4. **Pergunta-chave** (`### Pergunta?`) — sútil (cinza, médio), sem numeração (removida em 05/12/2026)
 5. **Caixa branca** abaixo de cada pergunta — 1 linha, cresce ao escrever, resposta salva no navegador (localStorage)
-6. **Parágrafos numerados** `1.`, `2.`… em coluna própria à esquerda (monoespaçada, pequena, cinza)
+6. **Parágrafos** — texto corrido, sem numeração na margem (removida em 05/12/2026 — as recapitulações citam seções)
 7. **Resposta curta** no primeiro parágrafo de cada bloco ("A resposta curta para a pergunta que abre…")
 8. **Da Minha Trajetória** — memória real e inédita + `Conexão com o estudo:`
 9. **Caso Ilustrativo (Hipotético)** — O problema / O erro / A virada / A lição

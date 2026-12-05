@@ -154,15 +154,15 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 
 ## Como responderia?
 
-*Pergunta para você: Qual é o paradoxo do mercado de dados no Brasil em 2026 — e por que ele não é uma contradição? (parágrafos 1–4)*
+*Pergunta para você: Qual é o paradoxo do mercado de dados no Brasil em 2026 — e por que ele não é uma contradição? (na seção "Se falta gente, por que a vaga não é preenchida?")*
 
-*Pergunta para você: Por que o saldo positivo de empregos do Fórum Econômico Mundial não responde à pergunta "e o meu emprego?" (parágrafos 5–9)*
+*Pergunta para você: Por que o saldo positivo de empregos do Fórum Econômico Mundial não responde à pergunta "e o meu emprego?" (na seção "O que os dados mostram que a manchete não conta?")*
 
-*Pergunta para você: O que o estudo do MIT sobre 95% dos pilotos sem retorno diz sobre o valor do seu trabalho — e o que ele não diz? (parágrafos 15–18)*
+*Pergunta para você: O que o estudo do MIT sobre 95% dos pilotos sem retorno diz sobre o valor do seu trabalho — e o que ele não diz? (na seção "Se a IA faz o meu trabalho, o que exatamente sobra para mim?")*
 
 ---
 
-## Referênciasncias
+## Referências
 
 [1] World Economic Forum. *The Future of Jobs Report 2025*. 2025. Disponível em: weforum.org/publications/the-future-of-jobs-report-2025.
 
