@@ -5,7 +5,9 @@
 ---
 
 O anúncio de vaga que resume este livro não pede uma ferramenta: pede profundidade em algo, amplitude em outra coisa e a capacidade de mandar na máquina. É o perfil que o mercado está disposto a pagar caro para não ficar sem — e que quase ninguém monta por acaso.
+
 Este capítulo desenha esse perfil: do T ao Pente. Explica por que a barra horizontal já não basta, quais são os três dentes que faltam na maioria dos pentes e como escolher os seus sem se dispersar em catálogo de cursos.
+
 Você vai sair daqui sabendo como um dente se prova no pedido de um colega, e com a frase de Yoshua Bengio como bússola: trabalhe no ser humano que você pode se tornar, porque o toque humano vai valer cada vez mais.
 
 ---
@@ -16,11 +18,13 @@ Você vai sair daqui sabendo como um dente se prova no pedido de um colega, e co
 Leia comigo um anúncio de vaga — montado a partir de dezenas reais que circulam em 2026, com os nomes trocados:
 > *"Analista de BI Sênior. Requisitos: SQL e modelagem dimensional; domínio do ciclo comercial (sell-in, sell-out, ruptura); experiência com agentes de IA aplicados a analytics; capacidade de comunicar recomendações à diretoria."*
 Repare na soma: técnica + negócio + máquina + narrativa. Não é uma vaga. É um **pente.** E é exatamente esse o profissional que este livro inteiro preparou. O conceito é antigo e você já o conhece do livro 1: o profissional em **T** — uma barra vertical de profundidade técnica e uma barra horizontal de conhecimento de negócio e comunicação. A ideia vem de longe (a referência mais antiga é de David Guest, em 1991, popularizada por Tim Brown, da IDEO) e funcionou por trinta anos. O problema é que, em 2026, a barra horizontal deixou de ser diferencial. Todo mundo tem alguma amplitude. O diferencial passou a ser o **pente:** uma especialidade principal profunda, com dois ou três dentes longos e complementares — imagem que o debate de carreira vem usando desde 2025 (o perfil "comb-shaped", em inglês) e que aqui eu adapto ao nosso contexto de BI.
+
 Uma ressalva para não parecer contradição com o capítulo 1: escassa e suficiente não são a mesma coisa. A barra horizontal continua sendo a mais escassa do mercado — o que mudou é que ela deixou de ser suficiente sozinha. Todo mundo tem um pouco; quase ninguém tem o bastante.
 ---
 ## Por que a horizontal já não basta
 ### Se a barra horizontal virou commodity, o que ainda separa você da fila?
 A razão é econômica, não vaidade. O Barômetro de Empregos de IA 2025, da PwC, analisou quase um bilhão de anúncios e concluiu que as competências mudam **66% mais rápido** nas ocupações mais expostas à IA — e que quem tem habilidades de IA ganha um **prêmio salarial de 56%**. A Gupy mostrou que as vagas com menção a IA no Brasil cresceram 110,7% em um ano, e que a IA **transforma funções antes de criar cargos novos.** Some tudo e você tem um mercado que paga mais por quem recombinar competências — e que não espera você virar "outra pessoa". Espera que você some camadas ao que já é. O LinkedIn, na sua lista de habilidades em ascensão de 2025, colocou o letramento em IA no topo, ao lado de criatividade e adaptabilidade. A DataCamp, na pesquisa *State of Data & AI Literacy 2025*, mostrou que o letramento em IA é a competência que mais cresce na demanda do C-level.
+
 E tem uma evidência bonita de como a coisa funciona na prática. O Índice Econômico da Anthropic — que analisa o uso real de IA no trabalho — mostrou que 57% dos usos são aumentativos (a pessoa iterando com a máquina), que apenas 4% das ocupações têm mais de três quartos de suas tarefas feitas por IA, e que a IA entra **por tarefas**, não por cargos. Você não é substituído em bloco. Você é recomposto tarefa por tarefa — e quem tem mais dentes, recompõe mais alto.
 ---
 ## Os três dentes que estão faltando na maioria dos pentes
@@ -33,6 +37,7 @@ A soma dos três com a sua barra vertical (modelagem, SQL, qualidade) é um perf
 ## O dente que a máquina não pode ter
 ### Se a máquina pode ter qualquer dente técnico, qual é o que sobra?
 Yoshua Bengio — um dos três pais da IA moderna, o cientista mais citado do mundo na área — deu em 2025 o conselho de carreira mais direto que ouvi nos últimos anos. Perguntado o que ensinar ao neto de quatro anos, respondeu: trabalhe no ser humano que você pode se tornar. E completou: se eu estiver num hospital, eu quero um ser humano segurando a minha mão enquanto estou ansioso ou com dor. O toque humano vai valer cada vez mais.
+
 Leia isso como quem lê um mapa do mercado. Bengio não disse "aprenda a programar". Disse que a parte de nós que persiste é justamente a que não se terceiriza: cuidar, explicar, sustentar uma decisão, estar presente. Para o profissional de BI, a tradução é esta: a máquina terá todos os dentes técnicos que existirem. O dente que ela não pode ter é o de responder por alguém — assinar embaixo, olhar no olho, dizer "eu confiro". É por isso que o pente deste livro não é uma lista de cursos. É uma lista de responsabilidades que você assume — e cada dente que você adiciona é mais uma responsabilidade que a empresa pode te dar.
 
 ## Como escolher seus dentes sem se dispersar

@@ -5,7 +5,9 @@
 ---
 
 Toda esta conversa termina numa segunda-feira, nove da manhã, com a caixa de e-mails cheia e a reunião de resultado às dez. O que fazer primeiro, sem esperar permissão de ninguém, é a pergunta que este capítulo responde com um plano de noventa dias em três movimentos.
+
 Antes do movimento, o diagnóstico; antes do remédio, a medida. Você vai ver o que levantar nos primeiros trinta dias, o que construir entre o trigésimo e o sexagésimo, o que ampliar nos últimos trinta — e como saber se está funcionando sem enganar a si mesmo.
+
 E se, apesar de tudo, você for substituído? Este capítulo também responde a isso, com o que fazer primeiro e o que fazer quando a porta que se abre é a que você não esperava.
 
 ---

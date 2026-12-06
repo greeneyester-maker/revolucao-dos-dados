@@ -95,7 +95,7 @@ Este livro é o mapa dessa adaptação. Não é sobre utopias tecnológicas nem 
 
 O mapa não é o território. E a ferramenta não é o analista.
 
-Boa leitura. E bom trabalho.
+Boa leitura.
 
 José Cabral
 

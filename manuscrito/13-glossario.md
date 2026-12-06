@@ -2,6 +2,8 @@
 > Termos marcados com asterisco (*) ao longo do livro, explicados em português claro — como eu explicaria a um colega no corredor.
 ---
 
+**Agente** — programa de IA que executa tarefas com alguma autonomia: recebe uma instrução, escolhe os passos e devolve o resultado. No livro, o agente é a máquina que produz — aprovar, auditar e responder pelo resultado continua sendo trabalho de gente.
+
 **AGI (Inteligência Geral Artificial)** — máquina hipotética capaz de qualquer tarefa intelectual humana. Nenhum sistema atual chegou lá; as estimativas variam de "alguns anos" a "décadas".
 
 **AI Act** — Regulamento (EU) 2024/1689, a lei europeia de IA: organiza os sistemas por nível de risco. Transparência de conteúdo gerado por IA vale desde 2/8/2026; alto risco foi adiado pelo Digital Omnibus para 2/12/2027.
@@ -19,6 +21,8 @@
 **BI slop** — lixo analítico: gráficos e relatórios gerados com IA, sem curadoria, que ninguém lê. Vem de "slop", palavra do ano de 2025 do Merriam-Webster.
 
 **Camada semântica** — o dicionário certificado da empresa: centraliza as definições de métricas, dimensões e regras, e serve a mesma resposta para dashboards, planilhas e agentes. A Gartner a trata como infraestrutura crítica; a Forrester, como "plano de controle".
+
+**Challenger** — Challenger, Gray & Christmas: empresa americana de recolocação profissional que registra os anúncios de demissão no país. Seus relatórios mensais são a fonte mais antiga de cortes anunciados nos Estados Unidos.
 
 **Capability overhang** — "excedente de capacidade", na expressão de Demis Hassabis: as ferramentas de IA são mais capazes do que a maioria extrai delas.
 
@@ -39,6 +43,8 @@
 **Dimensão** — na modelagem dimensional, a tabela que responde "quem, quando, onde, qual produto" (cliente, data, região, produto). Fica em volta da tabela de fatos.
 
 **DPO (Data Protection Officer / Encarregado de dados)** — pessoa designada pela empresa para ser o canal entre ela, os titulares de dados e a autoridade nacional (ANPD, no Brasil).
+
+**Fórum Econômico Mundial** — organização internacional que reúne líderes de governo e empresas; publica o relatório anual Future of Jobs, usado no Capítulo 1.
 
 **GDPR** — Regulamento Europeu de Proteção de Dados: a lei de privacidade da União Europeia e referência global.
 
@@ -102,7 +108,11 @@
 
 **Shadow AI** — uso de ferramentas de IA não aprovadas pela empresa, por conta própria. Presente em mais de 90% das empresas, segundo o estudo do MIT (2025).
 
+**Snowflake** — plataforma de dados em nuvem usada em projetos corporativos de BI; base da arquitetura da migração do autor na Stanley Black & Decker.
+
 **SQL** — linguagem de consulta a bancos de dados. Presente em 64% das vagas seniores de dados nos EUA em 2026 (KDnuggets). A IA escreve SQL; quem revisa precisa saber ler SQL.
+
+**Stanford** — universidade americana cujo Laboratório de Economia Digital mede o efeito da IA nos empregos (estudo *Canaries in the Coal Mine?*, 2025).
 
 **Star Schema** — o esquema estrela: uma tabela de fatos no centro cercada de dimensões — a forma mais comum de organizar dados para análise.
 

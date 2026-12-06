@@ -5,7 +5,9 @@
 ---
 
 O diretor abre dois sistemas e vê dois números para a mesma métrica. Nenhum está comprovado. A pergunta que vem em seguida não é sobre a máquina: é sobre confiança — e a resposta honesta é que a confiança nos números sempre foi frágil, muito antes de existir inteligência artificial.
+
 Este capítulo trata da crise de confiança, da alucinação analítica — o erro que chega bem-vestido, com decimal e conclusão — e do protocolo de verificação que separa um número confiável de um chute apresentável. A máquina aumentou a temperatura; a fragilidade já existia.
+
 Você vai sair daqui com quatro sinais para reconhecer o erro plausível, quatro checagens de dez minutos, e a regra que a IA não revoga: máquina não assina, você assina.
 
 ---

@@ -5,7 +5,9 @@
 ---
 
 Um analista apresenta vinte minutos de método impecável e ouve do diretor: "e daí?". O trabalho era bom. Morreu na mesma frase. O que faltou não foi dado nem técnica — foi a tradução do achado em consequência, que é a moeda com que a diretoria realmente negocia.
+
 Este capítulo é sobre a barra horizontal do seu perfil: falar a língua de quem decide. Não se trata de virar especialista em todas as áreas, mas de ser fluente o suficiente para não precisar de tradutor — e de saber o que a diretoria está comprando quando pede o seu número.
+
 Você vai sair daqui com os três movimentos que transformam um achado em consequência, o vocabulário que abre porta em cada área, e a prática que quase ninguém faz: a conversa antes da reunião.
 
 ---

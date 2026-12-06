@@ -5,7 +5,9 @@
 ---
 
 Toda análise começa por uma fundação que ninguém vê: a forma como o dado está organizado antes de virar gráfico. Quando essa fundação é sólida, qualquer ferramenta acerta — inclusive a máquina. Quando ela é uma sopa de tabelas, nem a máquina acerta, e ela erra com uma confiança que assusta.
+
 Este capítulo trata dos quatro fundamentos que nenhum prompt escreve por você: modelagem dimensional, SQL analítico, definição rigorosa de KPI e qualidade de dados. Nenhum deles saiu de moda; todos ficaram mais valiosos, porque a máquina os pressupõe em vez de substituí-los.
+
 Você vai sair daqui sabendo reconhecer uma fundação podre em cinco minutos, com um teste de bolso para o grão da sua tabela, e com três hábitos de trinta minutos por dia para reconstruir essa base sem voltar à faculdade.
 
 ---

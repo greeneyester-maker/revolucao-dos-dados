@@ -5,7 +5,9 @@
 ---
 
 Colar a base de clientes num chatbot público leva cinco segundos. As consequências podem levar anos. Entre os dois extremos existe uma região que quase nenhum profissional de dados conhece bem, e que hoje decide se a sua empresa confia em você com dados.
+
 Este capítulo traduz a LGPD, a GDPR e o AI Act para o português do dia a dia: o que a lei exige, o que ela não proíbe, o que mudou no calendário europeu e por que o RH está no meio. Não é burocracia: é a régua que separa análise que sustenta decisão de análise que vira passivo.
+
 Você vai sair daqui com o teste de trinta segundos antes de colar qualquer dado numa ferramenta de IA, e com a prova de que soberania de dados não é só compliance — é proteção de carreira.
 
 ---
@@ -43,6 +45,7 @@ E há um detalhe que pega muita gente no dia a dia: reutilizar dado para outra f
 ## A soberania protege a sua carreira — e aqui está a prova
 ### Como a soberania de dados protege a sua carreira, e não só a empresa?
 Existe uma hipocrisia grande no mercado. As empresas proíbem subir dado confidencial em IA pública — e ao mesmo tempo mais de 90% delas convivem com "shadow AI": gente resolvendo trabalho real em ferramentas públicas, por conta própria. Um estudo do MIT encontrou exatamente isso. A Thomson Reuters, em seu relatório de 2026 sobre serviços profissionais, mostrou a outra face da mesma moeda: o uso organizacional de IA quase dobrou em um ano — mas apenas 18% das organizações medem o retorno, e 40% das firmas receberam de clientes ordens contraditórias sobre onde a IA pode ser usada. Uso sem medição é o sintoma; o profissional de BI é o remédio.
+
 Onde a proibição existe e a alternativa governada não, a solução caseira vence. Onde existe alternativa governada — ambiente interno, dados sob controle, métricas certificadas —, o trabalho volta para casa. Esse ambiente tem um nome que você já conhece: **BI governado, com camada semântica, linhagem e qualidade (capítulos 6 e 7).** A lei não está apenas te restringindo. Ela está criando demanda por exatamente o que você sabe fazer: construir o caminho interno, seguro e auditável para a IA.
 
 ---

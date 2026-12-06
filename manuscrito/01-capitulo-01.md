@@ -7,7 +7,9 @@
 ---
 
 Antes de qualquer ferramenta, um retrato. Empresas brasileiras enxugam o time de relatórios pela manhã e publicam uma vaga de analista sênior à tarde. A mesma frase aparece nos dois comunicados: inteligência artificial. Se você trabalha com dados, essa contradição chega à sua mesa por três caminhos — o RH da sua empresa, o grupo do seu time e a sua própria cabeça, às três da manhã.
+
 Este capítulo não vai falar de prompt nem de agente. Ele vai colocar os números na mesa: o que o Fórum Econômico Mundial projeta, o que a Challenger registrou sobre os cortes, o que a Stanford enxergou nos empregos de quem está começando. Nenhum desses números fala de você em particular — mas o desenho que eles formam juntos é o mapa onde a sua carreira vai acontecer.
+
 Ao final destas páginas você terá três coisas: a prova de que o paradoxo é real e não é impressão sua, a explicação de por que falta gente e sobra gente ao mesmo tempo, e a primeira pista do que fazer com isso — que o resto do livro desenvolve, um capítulo de cada vez.
 
 ---
@@ -132,26 +134,6 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 - Síntese de relatórios longos: peça ao modelo os "cinco números que importam" de um relatório de cem páginas. Confira os cinco antes de usar.
 - Limite crítico: a IA lê o que foi escrito, não o que foi vivido. Ela não sabe que a sua fábrica parou, que o seu diretor mudou, que a sua região tem comportamento diferente. Contexto continua sendo conversa humana.
 
----
-
-## Na prática
-
-**Cenário:** Você apresenta ao seu diretor, em uma página, o diagnóstico do Paradoxo 2026 na sua própria empresa.
-
-**Sua missão:**
-
-1. CORTES: levante (ou estime com honestidade) quantas posições do seu time saíram nos últimos 12 meses e quais tarefas elas faziam.
-2. VAGAS: levante quantas vagas de dados foram abertas no mesmo período e quais habilidades elas pedem.
-3. CLASSIFIQUE: divida as tarefas do seu time em três colunas — "a máquina já absorve", "a máquina absorve com supervisão", "só humano faz".
-
-**Checklist:**
-- Eu separei tarefas de cargos, em vez de tratar "meu trabalho" como um bloco só?
-- Meus números têm fonte identificada — mesmo que a fonte seja o próprio RH?
-- A coluna "só humano faz" tem, no mínimo, três itens?
-- Minha recomendação é específica o suficiente para começar na segunda-feira?
-
----
-
 ## Como responderia?
 
 *Pergunta para você: Qual é o paradoxo do mercado de dados no Brasil em 2026 — e por que ele não é uma contradição? (na seção "Se falta gente, por que a vaga não é preenchida?")*
@@ -165,7 +147,9 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 
 ---
 
-Se o mapa do mercado está na mesa, a próxima pergunta é o que fazer com ele. O Capítulo 2 reúne as vozes que constroem essa tecnologia — o que elas profetizam e, mais importante, o que pedem a quem trabalha com dados.
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 2 reúne as vozes que constroem essa tecnologia — os fundadores e líderes dos maiores laboratórios de IA do mundo. Você vai ver o que cada um projeta para o trabalho, por que eles discordam entre si e qual é o pedido concreto que todos fazem a quem vive de dados: responder pelos números. Ao final, uma pergunta desconfortável — se os fundadores estiverem certos, qual é o seu papel num mundo onde pensar ficou barato? — e a resposta que o livro inteiro sustenta.
 
 ## Referências
 

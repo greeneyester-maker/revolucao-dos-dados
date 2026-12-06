@@ -7,7 +7,9 @@
 ---
 
 Quarenta "insights automáticos" por dia chegam à caixa de um gestor. Ele abre um ou dois. O resto vai para o arquivo — inclusive, um dia, a informação que salvaria o trimestre. Produzir ficou de graça; o que encolheu foi o recurso mais escasso da empresa: a atenção de quem decide.
+
 Este capítulo dá nome ao fenômeno — BI slop, o lixo analítico com aparência de valor — e explica a economia da atenção executiva: publicar mais não aumenta a sua fatia, dilui ela. É a disciplina de saber o que não publicar que passou a valer dinheiro.
+
 Você vai sair daqui com quatro movimentos para filtrar antes de publicar, um teste de uma linha para decidir o que merece atenção, e a regra de curadoria que separa o sênior do produtor de volume.
 
 ---

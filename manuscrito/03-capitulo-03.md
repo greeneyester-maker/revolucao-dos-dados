@@ -5,7 +5,9 @@
 ---
 
 Durante anos existiu, em quase toda empresa, um profissional invisível na sala de reuniões. Não era quem decidia: era quem buscava. Trazia o dado, atualizava o relatório, juntava as planilhas. Era competente, rápido, e não tinha culpa nenhuma de ter virado o botão que a máquina agora aperta melhor.
+
 Este capítulo separa o que a máquina já absorveu do que ela apenas pressupõe — e a distinção não é técnica, é de sobrevivência profissional. O que foi absorvido não volta. O que foi pressuposto continua exigindo gente, e essa gente é você.
+
 Você sai daqui com um mapa de tarefas, um fluxo de quatro portas para orquestrar sem terceirizar o julgamento, e a resposta à pergunta que ninguém faz em voz alta: se as vagas de auditoria são menores que as de produção, qual degrau da escada ocupar agora.
 
 ---
@@ -26,6 +28,7 @@ E o padrão tem uma consequência prática. Se essas quatro tarefas são a maior
 ## O que a máquina ainda não faz
 ### Se a produção foi absorvida, quais tarefas foram valorizadas?
 E aqui a maré vira. Auditar — decidir se um número merece confiança antes de virar decisão — não foi absorvido: foi valorizado. Exige saber onde o dado pode estar errado, e suspeitar dele. Governar, que é garantir que "receita" signifique a mesma coisa em três plantas, dois canais e quatro países, também não: isso é arquitetura de significado, não de consulta. Decidir o que importa, num mundo onde qualquer um gera cinquenta gráficos por dia, é o produto mais escasso do mercado — a síntese, o que olhar primeiro e o que ignorar. E responder pelo resultado, quando o número decide uma campanha, um bônus ou uma demissão, continua sendo assunto de gente: máquina não assina.
+
 Tem um dado que resume essa nova divisão do trabalho melhor do que qualquer argumento. Como vimos no Capítulo 2, o Google revelou que 75% de todo o seu código novo é gerado por IA — **e aprovado por engenheiros.** A máquina produz; o humano aprova. O papel mudou de mão, não desapareceu. E tem um segundo dado, vindo do outro lado da mesa: o estudo do MIT que citamos no Capítulo 1 — 95% dos pilotos corporativos sem retorno mensurável — tem uma causa principal que não é o modelo. É integração, fluxo e qualidade de dados. Some os dois números e você tem o mapa da sua oportunidade: a produção está sendo automatizada; a confiança, não.
 
 ---
