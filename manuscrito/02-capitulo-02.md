@@ -15,7 +15,7 @@ A leitura termina com uma pergunta desconfortável: se os fundadores estiverem c
 ### Se quem constrói a tecnologia discorda sobre o que ela vai fazer, o que um profissional de BI deveria concluir?
 Imagine seis pessoas numa mesa. Uma delas admitiu, em maio de 2025, publicamente, que a inteligência artificial pode eliminar metade dos empregos júnior de colarinho branco. Outra diz que estamos "nas encostas da singularidade". Uma terceira afirma que 75% de todo o código novo da sua empresa é escrito por máquina. E uma quarta chama de "absurdo completo" a ideia de que escalar os modelos atuais leva à inteligência humana. Parece ficção? Não. É a mesa dos fundadores e líderes das maiores empresas de IA do mundo — e nenhum dos seis concorda inteiramente com os outros cinco.
 
-A resposta curta para a pergunta que abre o estudo: você não deveria concluir nada de uma voz só — deveria concluir que **ninguém lá dentro sabe**, e que quem constrói a tecnologia discute entre si sobre o que ela vai fazer com o trabalho. Um profissional de BI não deveria estar mais calmo do que eles. Deveria estar mais atento.
+A resposta curta para a pergunta que abre o capítulo: você não deveria concluir nada de uma voz só — deveria concluir que **ninguém lá dentro sabe**, e que quem constrói a tecnologia discute entre si sobre o que ela vai fazer com o trabalho. Um profissional de BI não deveria estar mais calmo do que eles. Deveria estar mais atento.
 ---
 ## "Pare de adoçar a realidade" — Dario Amodei, Anthropic
 ### Se o alerta mais duro sobre o júnior vem de dentro da casa, o que ele está pedindo que você faça?
@@ -69,7 +69,7 @@ Depois de ler tudo isto, uma pergunta fica desconfortável no ar: e se os fundad
 **O DIA EM QUE A MÁQUINA ME SUPEROU — E O DIA EM QUE ELA ME PROCUROU**
 Em 2025, já fora da Stanley Black & Decker (SBD), pedi a um modelo de IA que escrevesse uma análise de um dos meus cases antigos. Em quarenta segundos, ele devolveu um texto com estrutura impecável: contexto, problema, solução, lição. Confesso: doeu. Parecia bom.
 Depois reli com atenção. O texto não tinha a coisa que faz a história funcionar — a tensão real do dia, a pergunta que ninguém fazia, o erro que eu cometi e aprendi. A máquina tinha a forma. Eu tinha o atrito. E atrito é o que faz decisão acontecer.
-**Conexão com o estudo:** os líderes desta mesa não estão falando de ferramentas. Estão falando de julgamento, auditoria, velocidade e contexto. É o mesmo ofício. Só mudou o tamanho da aposta.
+**Conexão com o capítulo:** os líderes desta mesa não estão falando de ferramentas. Estão falando de julgamento, auditoria, velocidade e contexto. É o mesmo ofício. Só mudou o tamanho da aposta.
 ---
 ## Caso Ilustrativo (Hipotético)
 **O problema:** Uma diretora comercial decide adotar um agente de IA para gerar semanalmente o relatório de performance dos vendedores. Em um mês, o tempo de produção cai de dois dias para duas horas.

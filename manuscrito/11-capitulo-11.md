@@ -1,6 +1,6 @@
 # Capítulo 11 — O mapa: o que fazer na segunda-feira
 **Se o jogo mudou, qual é a primeira jogada?**
-**OBJETIVO:** sair deste estudo com um plano de noventa dias — o que fazer na segunda-feira, como medir se está funcionando e o que fazer se, apesar de tudo, você for substituído.
+**OBJETIVO:** sair deste capítulo com um plano de noventa dias — o que fazer na segunda-feira, como medir se está funcionando e o que fazer se, apesar de tudo, você for substituído.
 
 ---
 
@@ -22,18 +22,32 @@ Antes de marcar a primeira tarefa, três conferências. A primeira é o inventá
 A terceira é a pergunta incômoda: se você fizesse apenas um dos três movimentos, qual seria? A resposta certa é quase sempre o Movimento 1 — diagnosticar. Não porque fundação e amplitude não importem, mas porque diagnosticar é o que evita construir o fundamento errado com esforço de herói.
 ## Movimento 1 (dias 1 a 30): diagnosticar antes de remédio
 ### O que diagnosticar nos primeiros trinta dias — e por que diagnosticar antes de remediar?
-Sem diagnóstico, todo plano é ansiedade com cronograma. Quatro levantamentos, uma tarde cada: 1. **Inventário de tarefas.** Liste o que você faz na semana. Classifique cada item: "a máquina já absorve", "absorve com supervisão", "só humano faz". (Capítulo 3.) 2. **Teste de confiança.** Pegue três números que você consome ou produz e submeta ao protocolo de verificação de dez minutos. O que falhar é a sua fila de trabalho. (Capítulo 7.) 3. **Mapa de definições.** Para as três métricas que mais geram discussão, verifique se existe definição única, com dono, escrita. Onde não existir, você encontrou o primeiro tijolo da camada semântica. (Capítulo 6.) 4. **Raio-X de perfil.** Compare o seu currículo com dez anúncios da vaga que você quer em dois anos. Anote os dentes que faltam. (Capítulo 10.)
+Sem diagnóstico, todo plano é ansiedade com cronograma. Quatro levantamentos, uma tarde cada:
+
+- **Inventário de tarefas.** Liste o que você faz na semana. Classifique cada item: "a máquina já absorve", "absorve com supervisão", "só humano faz". (Capítulo 3.)
+- **Teste de confiança.** Pegue três números que você consome ou produz e submeta ao protocolo de verificação de dez minutos. O que falhar é a sua fila de trabalho. (Capítulo 7.)
+- **Mapa de definições.** Para as três métricas que mais geram discussão, verifique se existe definição única, com dono, escrita. Onde não existir, você encontrou o primeiro tijolo da camada semântica. (Capítulo 6.)
+- **Raio-X de perfil.** Compare o seu currículo com dez anúncios da vaga que você quer em dois anos. Anote os dentes que faltam. (Capítulo 10.)
 
 No fim do mês, você tem algo que a maioria dos profissionais não tem: **um retrato honesto da sua posição no novo jogo.**
 ---
 ## Movimento 2 (dias 31 a 60): construir fundação
 ### O que construir entre o trigésimo e o sexagésimo dia?
-Agora a obra. Três entregas concretas: 1. **Uma página de definição por métrica** — fórmula, dono, exceções, fonte, arredondamento — publicada e assinada pelo dono. 2. **Um protocolo de verificação rodando** em pelo menos um relatório que vá para a diretoria, com o resultado da checagem documentado. 3. **Um relatório podado:** cancele ou funda algo que você publica hoje, e comunique a decisão com a razão. (Capítulo 8.) Nenhuma dessas entregas pede orçamento, ferramenta nova ou aprovação de comitê. Todas pedem a coisa mais rara do mercado: **critério.**
+Agora a obra. Três entregas concretas:
+
+- **Uma página de definição por métrica** — fórmula, dono, exceções, fonte, arredondamento — publicada e assinada pelo dono.
+- **Um protocolo de verificação rodando** em pelo menos um relatório que vá para a diretoria, com o resultado da checagem documentado.
+- **Um relatório podado:** cancele ou funda algo que você publica hoje, e comunique a decisão com a razão. (Capítulo 8.)
+
+Nenhuma dessas entregas pede orçamento, ferramenta nova ou aprovação de comitê. Todas pedem a coisa mais rara do mercado: **critério.**
 
 ---
 ## Movimento 3 (dias 61 a 90): construir amplitude e orquestração
 ### O que construir nos últimos trinta dias do ciclo?
-1. **Uma conversa por semana com outra área.** Comercial, financeiro, supply, gente. Não para pedir dado — para entender o que os mantém acordados. Foi assim que nasceu o Business Review na minha carreira: de conversa, não de sistema. 2. **Um termo de negócio novo por semana**, anotado, usado em reunião até soar natural. Em um trimestre, você fala outra língua. 3. **Um agente interno governado:** escolha UMA tarefa repetitiva sua e monte um fluxo com entrada verificada, saída auditada e trava de segurança. Dentro do perímetro aprovado pela sua empresa. (Capítulo 9.) 4. **Uma Grande Ideia por análise:** a partir de agora, nenhuma entrega sua sai sem a frase que carrega ponto de vista, consequência e ação. (Capítulo 5.)
+- **Uma conversa por semana com outra área.** Comercial, financeiro, supply, gente. Não para pedir dado — para entender o que os mantém acordados. Foi assim que nasceu o Business Review na minha carreira: de conversa, não de sistema.
+- **Um termo de negócio novo por semana**, anotado, usado em reunião até soar natural. Em um trimestre, você fala outra língua.
+- **Um agente interno governado:** escolha UMA tarefa repetitiva sua e monte um fluxo com entrada verificada, saída auditada e trava de segurança. Dentro do perímetro aprovado pela sua empresa. (Capítulo 9.)
+- **Uma Grande Ideia por análise:** a partir de agora, nenhuma entrega sua sai sem a frase que carrega ponto de vista, consequência e ação. (Capítulo 5.)
 
 ---
 ## O plano não sobrevive ao primeiro mês sem proteção
@@ -53,20 +67,27 @@ E um indicador de mercado, que você acompanha por fora: vagas na sua região ex
 ---
 ## E se, apesar de tudo, você for substituído?
 ### E se, apesar de tudo, você for substituído amanhã?
-Você merece uma resposta honesta, não um sermão. Se acontecer, trinta dias, em quatro passos: 1. **Inventário do que só você fazia.** A lista dos números que ninguém mais sabe conferir, dos processos que ninguém documentou, das exceções que só na sua cabeça existiam. Essa lista é o seu currículo real — e, ironicamente, a prova de que a sua saída vai custar caro. 2. **Portfólio de evidências.** Três análises que viraram decisão, com número, antes e depois. Não o que você fez — o que mudou porque você fez. 3. **Ajuste de mira.** Não disputar vaga de produtor de relatório (a máquina ganha essa). Disputar vaga de auditor, governante e tradutor — onde o mercado está com fome — a mesma escassez de 98% que vimos no capítulo 1.
+Você merece uma resposta honesta, não um sermão. Se acontecer, trinta dias, em quatro passos:
 
-4. **Rede antes da necessidade.** Uma conversa por semana com alguém do seu mercado, mesmo quando você está empregado. As melhores portas que eu atravessei na carreira foram abertas por trabalho bem-feito — mas foi gente quem as abriu. E um último recado, com o peso de quem já sentiu o frio na barriga: substituição, muitas vezes, não é falha sua. É decisão de estrutura — corte de custo, aposta errada da diretoria, onda que veio para o setor inteiro. Posicionamento é o que você controla daqui para a frente, e é exatamente isso que este livro existe para ajudar a controlar.
+- **Inventário do que só você fazia.** A lista dos números que ninguém mais sabe conferir, dos processos que ninguém documentou, das exceções que só na sua cabeça existiam. Essa lista é o seu currículo real — e, ironicamente, a prova de que a sua saída vai custar caro.
+- **Portfólio de evidências.** Três análises que viraram decisão, com número, antes e depois. Não o que você fez — o que mudou porque você fez.
+- **Ajuste de mira.** Não disputar vaga de produtor de relatório (a máquina ganha essa). Disputar vaga de auditor, governante e tradutor — onde o mercado está com fome — a mesma escassez de 98% que vimos no capítulo 1.
+- **Rede antes da necessidade.** Uma conversa por semana com alguém do seu mercado, mesmo quando você está empregado. As melhores portas que eu atravessei na carreira foram abertas por trabalho bem-feito — mas foi gente quem as abriu.
+
+E um último recado, com o peso de quem já sentiu o frio na barriga: substituição, muitas vezes, não é falha sua. É decisão de estrutura — corte de custo, aposta errada da diretoria, onda que veio para o setor inteiro. Posicionamento é o que você controla daqui para a frente, e é exatamente isso que este livro existe para ajudar a controlar.
 
 ---
 ## Se você está fora do mercado há mais de um ano
 ### O que fazer se você está fora do mercado há mais de um ano?
-Se esse é o seu caso, o plano acima precisa de uma camada extra. Três movimentos, na ordem: 1. **Narre a pausa como capítulo, não como silêncio.** "Fiquei um ano estudando, escrevendo e construindo" é um currículo; "fiquei um ano desempregado" é um buraco. A mesma verdade, com enredo. Eu passei três meses em Portugal em 2026 estudando e conhecendo a terra do meu avô — e essa pausa virou combustível para dois livros. Pausa bem contada é ativo. 2. **Portfólio com consequência.** Duas ou três análises que viraram decisão, com número, antes e depois — ainda que de projeto próprio, estudo de caso público ou trabalho voluntário. Avaliador quer evidência, não saudade.
+Se esse é o seu caso, o plano acima precisa de uma camada extra. Três movimentos, na ordem:
 
-3. **Realinhamento salarial sem culpa.** O mercado reprecificou a função; reprecificar não é abaixar a cabeça, é recalibrar a entrada. Quem entra pelo valor que entrega hoje sobe mais rápido do que quem insiste no preço de 2024.
+- **Narre a pausa como capítulo, não como silêncio.** "Fiquei um ano estudando, escrevendo e construindo" é um currículo; "fiquei um ano desempregado" é um buraco. A mesma verdade, com enredo. Eu passei três meses em Portugal em 2026 estudando e conhecendo a terra do meu avô — e essa pausa virou combustível para dois livros. Pausa bem contada é ativo.
+- **Portfólio com consequência.** Duas ou três análises que viraram decisão, com número, antes e depois — ainda que de projeto próprio, estudo de caso público ou trabalho voluntário. Avaliador quer evidência, não saudade.
+- **Realinhamento salarial sem culpa.** O mercado reprecificou a função; reprecificar não é abaixar a cabeça, é recalibrar a entrada. Quem entra pelo valor que entrega hoje sobe mais rápido do que quem insiste no preço de 2024.
 ## Da Minha Trajetória
 **O CONVITE QUE VEIO DO TRABALHO, NÃO DO CURRÍCULO**
 Em 2013, ninguém me convidou para nada. Eu estava montando meu primeiro BI na raça, sem tutorial em português, sem IA, sem ninguém para explicar. Quando o trabalho chamou a atenção do VP Latam e o convite para atuar em toda a América Latina veio, não foi por eu ter o melhor currículo da sala. Foi por eu ter feito, com fundamento, uma coisa que ninguém mais tinha feito.
-**Conexão com o estudo:** eu não planejei aquela porta. Planejei o fundamento. A porta apareceu porque o trabalho era sólido.
+**Conexão com o capítulo:** eu não planejei aquela porta. Planejei o fundamento. A porta apareceu porque o trabalho era sólido.
 ---
 ## Caso Ilustrativo (Hipotético)
 **O problema:** Uma analista de BI, depois de ler um livro como este, monta seu plano de noventa dias. No dia 30, ela descobre que dois dos números que levava à diretoria nunca passaram por verificação. No dia 60, ela certifica as três métricas que mais geravam briga e cancela dois relatórios redundantes. No dia 90, ela roda seu primeiro agente interno governado e escreve a Grande Ideia que abre a reunião de resultado.

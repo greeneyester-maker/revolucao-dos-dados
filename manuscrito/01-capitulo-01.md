@@ -21,7 +21,7 @@ Ao final destas páginas você terá três coisas: a prova de que o paradoxo é 
 
 Esta é uma cena composta — montada a partir do que vejo no mercado brasileiro, com nomes e números trocados. Em agosto de 2026, uma operação de varejo em São Paulo enxugou doze pessoas do time de relatórios. O comunicado interno trazia a justificativa da moda: "reestruturação orientada por inteligência artificial". Duas semanas depois, o mesmo departamento de RH publicou uma vaga de analista de dados sênior. O anúncio pedia SQL, modelagem dimensional, leitura de margem e — a gota de ironia — "experiência em auditoria de indicadores e construção de agentes de IA".
 
-A vaga ficou aberta noventa dias. Ninguém foi contratado. A resposta curta para a pergunta que abre o estudo: a vaga não ficou aberta por falta de candidatos — ficou aberta porque pedia, numa só linha, duas coisas que raramente vêm juntas. Quem sabe escrever a query e montar o modelo dimensional não necessariamente sabe auditar o número antes de ele virar decisão. E quem sabe auditar, em geral, não monta o modelo. A diretoria aprendeu a pedir os dois na mesma frase; o mercado de trabalho ainda não aprendeu a entregar os dois na mesma pessoa.
+A vaga ficou aberta noventa dias. Ninguém foi contratado. A resposta curta para a pergunta que abre o capítulo: a vaga não ficou aberta por falta de candidatos — ficou aberta porque pedia, numa só linha, duas coisas que raramente vêm juntas. Quem sabe escrever a query e montar o modelo dimensional não necessariamente sabe auditar o número antes de ele virar decisão. E quem sabe auditar, em geral, não monta o modelo. A diretoria aprendeu a pedir os dois na mesma frase; o mercado de trabalho ainda não aprendeu a entregar os dois na mesma pessoa.
 
 E é justamente por isso que começamos por aqui. Antes de falar de ferramenta, de agente, de prompt, de carreira, precisamos enxergar com clareza o que está acontecendo no mercado brasileiro em 2026. Não a versão dramaticamente resumida das redes sociais. A versão com números.
 
@@ -109,7 +109,7 @@ Este livro é o mapa dessas cinco linhas. A barra vertical — SQL, modelagem, d
 
 Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia tutorial em português, não existia ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Tudo na raça. Hoje, vejo gente que pede para a máquina escrever a query e entrega o resultado sem entender o que ela fez. O problema não é a máquina. É que ela não construiu em você o músculo que a raça construiu em mim: saber onde o número pode estar errado.
 
-**Conexão com o estudo:** velocidade sem fundação não é adaptação — é sorte com prazo de validade. A barra vertical vem antes da barra horizontal. Sempre.
+**Conexão com o capítulo:** velocidade sem fundação não é adaptação — é sorte com prazo de validade. A barra vertical vem antes da barra horizontal. Sempre.
 
 ---
 

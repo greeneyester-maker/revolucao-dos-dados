@@ -160,7 +160,7 @@ export function BoxCard({ block, glossary, checked, onToggleCheck, onOpenGlossar
                 isCompact ? "text-[0.85em] text-muted-foreground" : "",
               )}
             >
-              <RichText text={row} glossary={glossary} onOpenGlossary={onOpenGlossary} boldLead={!/^\d+\.\s/.test(row)} />
+              <RichText text={row} glossary={glossary} onOpenGlossary={onOpenGlossary} boldLead={!/^\d+\.\s/.test(row) && !isCompact} />
             </p>
           </div>
         ))}

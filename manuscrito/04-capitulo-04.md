@@ -13,7 +13,7 @@ Você vai sair daqui sabendo reconhecer uma fundação podre em cinco minutos, c
 ---
 ## A cena que se repete em toda empresa
 ### Quando você recebe um dashboard pronto, qual é a primeira pergunta que você faz sobre a base?
-A reunião de resultado começa com um dashboard impecável. Três cards, duas linhas de tendência, um número em destaque: faturamento do mês, 4% acima do plano. O painel é bonito, carrega rápido e foi montado por um agente em uma tarde. Ninguém discute o visual. Discutem o número — porque o diretor comercial tem outra planilha, e ela não bate. A resposta curta para a pergunta que abre o estudo: a primeira pergunta é sempre *"qual é o grão dessa tabela?"* — uma linha representa o quê? Quem não pergunta isso, pergunta pela cor do gráfico. A origem da divergência não é erro de cálculo. É a base: o painel lê uma tabela plana, sem grão definido, em que cada linha de pedido se repete para cada item da nota fiscal. Some uma vez, some três. O faturamento aparece inflado — e ninguém percebe, porque o número continua plausível e o dashboard continua bonito.
+A reunião de resultado começa com um dashboard impecável. Três cards, duas linhas de tendência, um número em destaque: faturamento do mês, 4% acima do plano. O painel é bonito, carrega rápido e foi montado por um agente em uma tarde. Ninguém discute o visual. Discutem o número — porque o diretor comercial tem outra planilha, e ela não bate. A resposta curta para a pergunta que abre o capítulo: a primeira pergunta é sempre *"qual é o grão dessa tabela?"* — uma linha representa o quê? Quem não pergunta isso, pergunta pela cor do gráfico. A origem da divergência não é erro de cálculo. É a base: o painel lê uma tabela plana, sem grão definido, em que cada linha de pedido se repete para cada item da nota fiscal. Some uma vez, some três. O faturamento aparece inflado — e ninguém percebe, porque o número continua plausível e o dashboard continua bonito.
 
 O júnior não foi preguiçoso. Ele foi moderno. O problema é que ele não tinha o que este capítulo inteiro defende: **músculo próprio.**
 ---
@@ -49,7 +49,7 @@ Existe um diagnóstico rápido, e ele cabe numa conversa de corredor. Pegue o n�
 
 O teste do grão é ainda mais rápido. Abra a tabela de fatos por trás do número e pergunte: uma linha representa o quê — um pedido, um item de pedido, um dia de loja, um cliente? Se a resposta for "depende", o problema já está diagnosticado: modelos com grão ambíguo somam silenciosamente, e é por isso que dois painéis mostram números diferentes para a mesma palavra. Tabela plana sem grão definido não é atalho: é empréstimo com juros de reunião.
 
-E quando o diagnóstico falha? O remédio não é refazer tudo: é escrever uma página de definição ‚mente, com dono, fórmula, exceções, fonte e arredondamento — e apontar um consumidor real para ela. Uma página, uma métrica, uma assinatura. É o início da camada semântica, e o passo a passo está no Capítulo 6.
+E quando o diagnóstico falha? O remédio não é refazer tudo: é escrever uma página de definição escrita, com dono, fórmula, exceções, fonte e arredondamento — e apontar um consumidor real para ela. Uma página, uma métrica, uma assinatura. É o início da camada semântica, e o passo a passo está no Capítulo 6.
 
 ## Como treinar o músculo sem voltar à faculdade
 ### Quais três hábitos de trinta minutos por dia reconstroem a sua barra vertical?
@@ -62,7 +62,7 @@ Os três hábitos têm algo em comum: nenhum exige ferramenta nova, curso caro o
 Power Query, Power Pivot, Access, tudo na unha — sem ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Foi nessa raça que construí o músculo que ainda uso hoje: a suspeita metódica. Sei onde um número costuma se esconder quando está errado. E é esse músculo, e não a velocidade, que a máquina pede emprestado.
 
 Anos depois, na Stanley Black & Decker, esse músculo foi testado em escala. Na migração para o SAP S/4HANA e o Snowflake, com times nos Estados Unidos, na Índia e na América Latina, a tentação era a de sempre: copiar a estrutura antiga e seguir. Fizemos o contrário — paramos para definir o grão de cada tabela de fatos e a regra de cada métrica antes de mover um único registro. A migração atrasou semanas. E evitou meses de discussão, porque o número que chegou do outro lado já chegou com dono, fórmula e exceção.
-**Conexão com o estudo:** eu não preciso desconfiar de tudo — preciso desconfiar com precisão. E essa precisão se constrói com fundamento, não com ferramenta.
+**Conexão com o capítulo:** eu não preciso desconfiar de tudo — preciso desconfiar com precisão. E essa precisão se constrói com fundamento, não com ferramenta.
 ---
 ## Caso Ilustrativo (Hipotético)
 **O problema:** Uma rede varejista criou um KPI chamado "ticket médio" e distribuiu para todas as lojas. Em três meses, três relatórios mostravam três valores diferentes para a mesma métrica, no mesmo mês.

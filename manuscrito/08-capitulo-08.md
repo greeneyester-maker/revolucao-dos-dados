@@ -21,7 +21,7 @@ Você vai sair daqui com quatro movimentos para filtrar antes de publicar, um te
 
 Considere um gestor de uma rede de supermercados — pessoas reais, cena montada. Ele recebe quarenta "insights automáticos" por dia. Quarenta. Gerados por agentes, com gráfico, com texto, com recomendação padronizada. Ele abre um ou dois — os que conhece o remetente. O resto vai direto para a pasta de arquivamento. Certo dia, um desses quarenta trazia a informação que salvou o trimestre: uma ruptura silenciosa em duas regiões, detectada com três dias de antecedência. Ninguém leu. O sinal estava lá — afogado em trinta e nove outros.
 
-A resposta curta para a pergunta que abre o estudo: o sinal não estava perdido, estava **enterrado**. Enterrar sinal em ruído deixou de ser descuido e virou rotina de produção. Em dezembro de 2025, o dicionário Merriam-Webster escolheu "slop" como a palavra do ano — definida como "conteúdo digital de baixa qualidade produzido geralmente em quantidade por meio de inteligência artificial". E sabe onde os próprios editores encontraram exemplo dessa praga? Nos relatos de trabalho: os "workslop reports" — relatórios gerados por IA que desperdiçam o tempo dos colegas. No nosso mundo, a praga merece nome próprio: **BI slop**. Lixo analítico. Volume com aparência de valor.
+A resposta curta para a pergunta que abre o capítulo: o sinal não estava perdido, estava **enterrado**. Enterrar sinal em ruído deixou de ser descuido e virou rotina de produção. Em dezembro de 2025, o dicionário Merriam-Webster escolheu "slop" como a palavra do ano — definida como "conteúdo digital de baixa qualidade produzido geralmente em quantidade por meio de inteligência artificial". E sabe onde os próprios editores encontraram exemplo dessa praga? Nos relatos de trabalho: os "workslop reports" — relatórios gerados por IA que desperdiçam o tempo dos colegas. No nosso mundo, a praga merece nome próprio: **BI slop**. Lixo analítico. Volume com aparência de valor.
 
 Ela não chega com cara de lixo. Chega com cara de relatório: gráfico limpo, título com verbo de ação, número na casa dos decimais, recomendação padronizada no fim. É exatamente por isso que passa. O lixo analítico não compete com a boa análise — ele a imita. E existe um motivo estrutural para a praga se espalhar tão rápido: produzir quarenta peças é mais fácil e mais visível do que decidir qual das quarenta importa. Gerar dá para medir, contabilizar e colocar no relatório de produtividade do time. Curar não aparece em lugar nenhum — até o dia em que a diretoria percebe que o time entrega tudo e ninguém lê nada. Até lá, a máquina de slop tem vento a favor: ela recompensa exatamente o comportamento que parece trabalho.
 
@@ -91,7 +91,7 @@ Existe ainda um portfólio a administrar, e quase ninguém administra. Suas peç
 
 E como se mede isso, afinal? Por uma métrica simples e cruel: **quantas peças suas mudaram uma decisão nos últimos noventa dias.** Não cliques, não aberturas, não elogios no corredor. Decisão. Se a sua resposta for "não sei", você está no terreno do slop — não por excesso de produção, mas por ausência de medida. E se a resposta for um número pequeno, o remédio não é publicar mais: é escolher melhor as três.
 
-Se você fizer apenas uma coisa depois deste estudo, faça esta: na próxima segunda-feira, liste as dez últimas peças que a sua equipe publicou e risque as que não mudaram nenhuma decisão. O que sobrar é o seu portfólio real — e ele é quase sempre menor, e melhor, do que você imagina.
+Se você fizer apenas uma coisa depois deste capítulo, faça esta: na próxima segunda-feira, liste as dez últimas peças que a sua equipe publicou e risque as que não mudaram nenhuma decisão. O que sobrar é o seu portfólio real — e ele é quase sempre menor, e melhor, do que você imagina.
 
 ## Da Minha Trajetória
 
@@ -101,7 +101,7 @@ Na Stanley Black & Decker, eu herdei uma paisagem de relatórios fragmentados: c
 
 A resposta que construímos foi o oposto do volume. Um relatório enxuto — o Daily Sales — com uma página, atualizado de hora em hora, lido pela operação inteira. Centralizamos as regras de negócio em uma arquitetura única e apontamos todos os consumidores para ela. O esforço devolveu cerca de cinquenta horas semanais à análise e ajudou a recuperar mais de 1.500 clientes por ano. Não era tecnologia. Era subtração. O que a diretoria passou a valorizar não foi a quantidade de telas — foi o fato de haver um número só, com horário em cima, que toda a empresa consultava. O padrão de atenção mudou da água para o vinho: ninguém mais perdia tempo comparando planilhas, porque havia uma só.
 
-**Conexão com o estudo:** eu não preciso competir com a máquina em volume. Preciso competir em utilidade — e utilidade, na maioria das vezes, é feita de subtração.
+**Conexão com o capítulo:** eu não preciso competir com a máquina em volume. Preciso competir em utilidade — e utilidade, na maioria das vezes, é feita de subtração.
 
 ---
 

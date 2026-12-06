@@ -60,7 +60,7 @@ E se a terceira resposta for "grande", o caminho é outro: dado anonimizado, amb
 **O QUE A EUROPA ME ENSINOU SOBRE DADO**
 No fim de 2025 eu saí da Stanley Black & Decker; em 2026, fiz uma pausa estratégica e fui passar três meses em Portugal, estudar e conhecer a terra do meu avô. Morei com gente de lá, fiz amigos, e convivi com a relação deles com privacidade no dia a dia — formulário de consentimento, cuidado com cookies, uma consciência que nós, no Brasil, ainda estamos construindo.
 Voltei enxergando a LGPD com outros olhos. Ela não é burocracia que atrasa a análise. É a régua que separa análise que sustenta decisão de análise que vira passivo.
-**Conexão com o estudo:** soberania não é risco para a carreira de dados. É o argumento definitivo contra o "a IA faz tudo sozinha" — porque a parte que envolve dado real, gente e consequência exige governo. E governo se faz com gente.
+**Conexão com o capítulo:** soberania não é risco para a carreira de dados. É o argumento definitivo contra o "a IA faz tudo sozinha" — porque a parte que envolve dado real, gente e consequência exige governo. E governo se faz com gente.
 ---
 ## Caso Ilustrativo (Hipotético)
 **O problema:** Um time de marketing colou uma base de 40 mil clientes — nome, e-mail, telefone, valor de compra — em uma ferramenta pública de IA para "encontrar padrões de churn". A análise foi excelente. O problema apareceu duas semanas depois, quando a política de segurança da empresa flagrou a operação.

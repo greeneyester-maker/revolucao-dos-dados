@@ -13,13 +13,13 @@ Você vai sair daqui com quatro sinais para reconhecer o erro plausível, quatro
 ---
 ## Duas telas, dois números
 ### Se dois sistemas dão dois números para a mesma pergunta, qual deles você levaria para a reunião?
-O diretor financeiro abre o painel gerado pelo novo assistente de IA. Está bonito: dois gráficos, uma conclusão em destaque, atualizado em tempo real. Ele olha o número da margem. Depois abre a planilha mestra dele, a mesma que usa há seis anos. O número é outro — 3,4 pontos de diferença. A resposta curta para a pergunta que abre o estudo: nenhum dos dois está provado, e provar qual deles sobrevive é o seu ofício. Ele faz a pergunta que toda diretoria vai fazer na era dos agentes: "qual dos dois está certo?" Ninguém na sala sabe responder na hora. E é exatamente esse o problema. Não a máquina errada — a **confiança** sem base.
+O diretor financeiro abre o painel gerado pelo novo assistente de IA. Está bonito: dois gráficos, uma conclusão em destaque, atualizado em tempo real. Ele olha o número da margem. Depois abre a planilha mestra dele, a mesma que usa há seis anos. O número é outro — 3,4 pontos de diferença. A resposta curta para a pergunta que abre o capítulo: nenhum dos dois está provado, e provar qual deles sobrevive é o seu ofício. Ele faz a pergunta que toda diretoria vai fazer na era dos agentes: "qual dos dois está certo?" Ninguém na sala sabe responder na hora. E é exatamente esse o problema. Não a máquina errada — a **confiança** sem base.
 ---
 ## O custo da confiança quebrada
 ### Se ninguém confia no número, quanto a empresa perde por isso?
 Confiança é um ativo com preço, e ele aparece na conta de três formas. A primeira é o tempo: cada vez que dois números discordam, alguém para de trabalhar para descobrir qual vale. Uma hora de reunião de seis pessoas custa o equivalente a um dia inteiro de trabalho de uma delas — e ela foi gasta comparando planilha, não decidindo nada. A segunda forma é a velocidade da decisão. Quando a diretoria desconfia do número, ela adia. E adiar tem preço: a campanha que não sai no mês, o estoque que não é reposicionado, o desconto que não é aprovado. O custo da desconfiança raramente aparece no relatório — aparece na oportunidade que passou.
 
-A terceira forma é a mais perigosa: a decisão tomada mesmo assim. Sem confiança no número, o diretor escolhe com o instinto e justifica depois com o dado que calhou de estar na tela. É assim que uma empresa entra num projeto de oito milhões convencida de que a análise apoiou. Some as três e você tem o argumento deste estudo: confiança não é luxo de purista. É infraestrutura de decisão — e é a parte que a IA não gera, só consome.
+A terceira forma é a mais perigosa: a decisão tomada mesmo assim. Sem confiança no número, o diretor escolhe com o instinto e justifica depois com o dado que calhou de estar na tela. É assim que uma empresa entra num projeto de oito milhões convencida de que a análise apoiou. Some as três e você tem o argumento deste capítulo: confiança não é luxo de purista. É infraestrutura de decisão — e é a parte que a IA não gera, só consome.
 
 ## A crise de confiança é anterior à IA
 ### A desconfiança nos números nasceu com a IA — ou só ficou mais rápida?
@@ -27,18 +27,28 @@ Antes que alguém culpe a tecnologia pela desconfiança, olhe os números. A edi
 ---
 ## A alucinação analítica tem assinatura
 ### Como reconhecer uma alucinação analítica antes que ela vire decisão?
-Diferente da alucinação de texto, que costuma ser absurda e fácil de detectar, a alucinação analítica é **plausível**. Ela chega bem-vestida, com número na casa dos decimais, gráfico limpo e conclusão confiante. Quatro sinais a denunciam: 1. **Precisão suspeita.** Número redondo demais, variação exata demais, sem explicar de onde veio. 2. **Resposta que muda.** A mesma pergunta, em dias diferentes, devolve valores diferentes — o sintoma clássico da definição não certificada (capítulo 6). 3. **Fonte e frescor ausentes.** Ninguém sabe dizer quando o dado foi carregado e por qual pipeline. 4. **Plausibilidade excessiva.** O número confirma exatamente o que todos queriam ouvir. Desconfie quando a realidade cooperar demais com a expectativa. O mais perigoso dos quatro é o último. Erro absurdo gera discussão. Erro plausível gera decisão — e decisão errada custa caro.
+Diferente da alucinação de texto, que costuma ser absurda e fácil de detectar, a alucinação analítica é **plausível**. Ela chega bem-vestida, com número na casa dos decimais, gráfico limpo e conclusão confiante. Quatro sinais a denunciam:
+
+- **Precisão suspeita.** Número redondo demais, variação exata demais, sem explicar de onde veio.
+- **Resposta que muda.** A mesma pergunta, em dias diferentes, devolve valores diferentes — o sintoma clássico da definição não certificada (capítulo 6).
+- **Fonte e frescor ausentes.** Ninguém sabe dizer quando o dado foi carregado e por qual pipeline.
+- **Plausibilidade excessiva.** O número confirma exatamente o que todos queriam ouvir. Desconfie quando a realidade cooperar demais com a expectativa. O mais perigoso dos quatro é o último. Erro absurdo gera discussão. Erro plausível gera decisão — e decisão errada custa caro.
 
 ---
 ## Os quatro sinais, com exemplo
 ### Como os quatro sinais da alucinação analítica aparecem no dia a dia?
-O sinal da **precisão suspeita** é o mais fácil de pegar. Um relatório diz que a ruptura subiu 23,7% — com uma casa decimal, numa métrica que nunca teve casa decimal na história da empresa. Número redondo demais e preciso demais ao mesmo tempo é assinatura de quem não sabe o que está medindo. O sinal da **resposta que muda** é o mais comum. A mesma pergunta sobre a margem, feita na segunda e na quinta, devolve 22,7% e 19,4%. A máquina não está mentindo: ela está escolhendo, a cada pergunta, uma entre várias definições possíveis — sem contar qual escolheu. Esse é o sintoma clássico da definição não certificada, que veremos em detalhes no Capítulo 6.
+O sinal da **precisão suspeita** é o mais fácil de pegar. Um relatório diz que a ruptura subiu 23,7% — com uma casa decimal, numa métrica que nunca teve casa decimal na história da empresa. Número redondo demais e preciso demais ao mesmo tempo é assinatura de quem não sabe o que está medindo. O sinal da **resposta que muda** é o mais comum. A mesma pergunta sobre a margem, feita na segunda e na quinta, devolve 22,7% e 19,4%. A máquina não está mentindo: ela está escolhendo, a cada pergunta, uma entre várias definições possíveis — sem contar qual escolheu. Esse é o sintoma clássico da definição não certificada, que já vimos no Capítulo 6.
 
-O sinal da **fonte e frescor ausentes** é o mais ignorado. Ninguém sabe dizer quando o dado foi carregado, por qual processo, nem de que sistema ele veio. Um número sem linhagem não é um número: é uma opinião com formatação. O quarto sinal é o mais perigoso: a **plausibilidade excessiva**. O número confirma exatamente o que todos queriam ouvir. Erro absurdo gera discussão; erro plausível gera decisão — e decisão errada custa caro.
+O sinal da **fonte e frescor ausentes** é o mais ignorado. Ninguém sabe dizer quando o dado foi carregado, por qual processo, nem de que sistema ele veio. Um número sem linhagem não é um número: é uma opinião com formatação. O quarto sinal é o mais perigoso: a **plausibilidade excessiva**. O número confirma exatamente o que todos queriam ouvir.
 
 ## O protocolo de verificação de dez minutos
 ### Qual é o protocolo de dez minutos que separa um número confiável de um chute bem-vestido?
-Não existe método que elimine o erro. Existe método que o encontra antes da reunião. Quatro checagens, dez minutos, na seguinte ordem: 1. **Fonte e frescor:** de onde veio o dado, quando foi carregado, por qual processo. Se ninguém sabe, o número não entra na reunião. 2. **Definição certificada:** a métrica bate com a definição oficial do capítulo 6? Se não bate, o problema é de governo, não de cálculo. 3. **Amostra manual:** pegue um pedaço pequeno e confira na ponta — contagem física, extrato, planilha de origem. A divergência aparece na amostra antes de aparecer no relatório. 4. **Cruzamento:** o número se sustenta em um segundo sistema independente? Se dois sistemas diferentes convergem, a confiança sobe de patamar.
+Não existe método que elimine o erro. Existe método que o encontra antes da reunião. Quatro checagens, dez minutos, na seguinte ordem:
+
+- **Fonte e frescor:** de onde veio o dado, quando foi carregado, por qual processo. Se ninguém sabe, o número não entra na reunião.
+- **Definição certificada:** a métrica bate com a definição oficial do capítulo 6? Se não bate, o problema é de governo, não de cálculo.
+- **Amostra manual:** pegue um pedaço pequeno e confira na ponta — contagem física, extrato, planilha de origem. A divergência aparece na amostra antes de aparecer no relatório.
+- **Cruzamento:** o número se sustenta em um segundo sistema independente? Se dois sistemas diferentes convergem, a confiança sobe de patamar.
 
 Um analista sênior que faz isso em dez minutos vale mais que dez que produzem em dez segundos — porque o custo do erro sempre foi maior que o custo da conferência.
 ---
@@ -50,7 +60,7 @@ Cole Nussbaumer Knaflic, fundadora do storytelling with data, mantém em 2026 um
 **OS TRÊS SLIDES E A PERGUNTA QUE SEMPRE VEM**
 Em 2022, na Stanley Black & Decker, apresentei ao board em três slides. Aprendi cedo que a pergunta que vem depois do número não é "esse número está bonito?". É "de onde veio esse número?".
 Por isso eu não levava um número sem a definição, a fonte e o limite escritos ao lado. Quando a pergunta vinha - e ela sempre vinha -, a resposta estava no próprio slide, e a reunião seguia para a decisão. Quando não estava, a reunião virava uma caça ao dado, e a confiança do grupo ia embora antes da conclusão.
-**Conexão com o estudo:** confiança não nasce do número certo. Nasce de quem consegue explicar o número - fonte, método e limite - em trinta segundos, sem pedir ajuda a ninguém. E isso a máquina não faz por você.
+**Conexão com o capítulo:** confiança não nasce do número certo. Nasce de quem consegue explicar o número - fonte, método e limite - em trinta segundos, sem pedir ajuda a ninguém. E isso a máquina não faz por você.
 ---
 ## Caso Ilustrativo (Hipotético)
 **O problema:** Uma rede de farmácias implementou um agente para gerar a previsão semanal de demanda por categoria. As previsões vinham impecáveis — gráficos, intervalo de confiança, recomendações de compra. O time de supply adotou.

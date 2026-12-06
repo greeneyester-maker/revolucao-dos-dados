@@ -15,7 +15,7 @@ Você sai daqui com um mapa de tarefas, um fluxo de quatro portas para orquestra
 ### Se a máquina aperta o botão melhor, o que aconteceu com o trabalho que havia por trás dele?
 Durante anos, existiu — e em muitas empresas ainda existe — um personagem silencioso na sala de reuniões. Não é o analista que decide. É o analista que **busca**: "me traz o dado de vendas do mês", "atualiza o relatório até amanhã", "junta essas três planilhas". Ele é competente, rápido, conhece os atalhos do Excel de cor. E, sem culpa nenhuma, virou o tirador de pedido do título — e, na mesa de reunião, um botão com crachá. A máquina aperta esse botão melhor. Mais rápido, sem reclamar, de madrugada, em qualquer país, a qualquer hora. E agora a parte que ninguém conta: quando o botão sai de cena, descobre-se algo constrangedor — o trabalho não desapareceu. Ele **mudou de endereço**. Alguém precisa conferir se o número está certo, se a métrica significa a mesma coisa, se a recomendação faz sentido. Esse alguém, em 2026, é você. Ou deveria ser.
 
-A resposta curta para a pergunta que abre o estudo: o trabalho de produzir foi para a máquina, e o trabalho de responder pelo que foi produzido ficou na sua mesa — normalmente sem ser convidado, e sem aumento de salário à altura. É aí que este capítulo entra.
+A resposta curta para a pergunta que abre o capítulo: o trabalho de produzir foi para a máquina, e o trabalho de responder pelo que foi produzido ficou na sua mesa — normalmente sem ser convidado, e sem aumento de salário à altura. É aí que este capítulo entra.
 ---
 ## O que a máquina absorveu (e vai absorver)
 ### Quais tarefas já foram entregues à automação — e o que elas têm em comum?
@@ -51,14 +51,18 @@ Um caso real de 2026 mostra o mecanismo com clareza cruel. A Klarna, empresa de 
 Um argumento costuma aparecer numa conversa de corredor: "se a IA faz, então não precisa mais de ninguém para isso". A realidade derruba essa tese de forma quase cômica. A Gartner, em 2026, projetou que até 2029, **30% dos funcionários demitidos por substituição por IA precisarão ser recontratados** — muitos a custo maior. E a mesma Gartner, em previsão de 2024, estimou que, até 2026, 20% das organizações usariam IA para achatar a estrutura organizacional — eliminando mais da metade das posições atuais de gerência média. A conta não fecha, e você sabe por quê. Quando a camada que traduz, confere e conecta é cortada, a empresa descobre — no primeiro resultado errado, na primeira reunião em que ninguém sabe explicar o número — que aquela camada não era overhead. Era o sistema de freios.
 
 O caso de abertura deste livro — aquela cena composta do Capítulo 1 — cabe aqui como luva: doze pessoas demitidas, uma vaga aberta por noventa dias. O mercado não está eliminando a função de julgar. Está **leiloando** ela. E leilão, diferente de demissão, tem a gentileza de avisar o preço antes.
----
-Se este capítulo descreveu o que a máquina faz, o próximo é sobre o que ela pressupõe: os fundamentos técnicos que nenhum prompt escreve por você. A resposta curta para a pergunta que você provavelmente está fazendo agora — *quais fundamentos?* — vem no Capítulo 4.
 
 ## O auto-teste do auditor
 
 ### Como saber, hoje, se você já é auditor — ou ainda é botão?
 
-Cinco perguntas, respondidas com honestidade, dizem em que degrau você está. Um: quando a máquina te devolve um número, qual é a primeira coisa que você confere? Dois: você consegue explicar, em duas frases, de onde veio o número que vai para a diretoria? Três: quem é o dono da métrica que você mais usa — e você já conversou com ele? Quatro: na última reunião em que dois números discordaram, quanto tempo levou para descobrir por quê? Cinco: se amanhã a sua equipe inteira perdesse acesso à ferramenta de IA, o que pararia de funcionar?
+Cinco perguntas, respondidas com honestidade, dizem em que degrau você está.
+
+- **Um:** quando a máquina te devolve um número, qual é a primeira coisa que você confere?
+- **Dois:** você consegue explicar, em duas frases, de onde veio o número que vai para a diretoria?
+- **Três:** quem é o dono da métrica que você mais usa — e você já conversou com ele?
+- **Quatro:** na última reunião em que dois números discordaram, quanto tempo levou para descobrir por quê?
+- **Cinco:** se amanhã a sua equipe inteira perdesse acesso à ferramenta de IA, o que pararia de funcionar?
 
 Se a resposta à primeira for "nada, confio", você é botão. Se for "a definição e a fonte", você é auditor. A boa notícia é que auditoria não é dom: é hábito, e hábito se instala em uma semana. A má notícia é que o mercado já está medindo isso — a vaga de noventa dias do Capítulo 1 pedia, nas entrelinhas, exatamente as respostas dessas cinco perguntas.
 
@@ -68,7 +72,7 @@ Se este capítulo descreveu o que a máquina faz, o próximo é sobre o que ela 
 **O DIA EM QUE EU VI A MÁQUINA ERRAR — E APRENDER COM ISSO**
 Já aconteceu comigo, e não faz muito tempo. Pedi a um assistente de IA que gerasse uma consulta SQL para cruzar duas tabelas do meu próprio projeto. Ele entregou em segundos, com uma elegância que me irritou. Rodei. Rodou errado.
 Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pela coluna errada de produto, e os números vieram plausíveis — o que é o tipo de erro mais perigoso que existe. Se eu não tivesse passado anos "na raça", montando consulta na unha em 2013, teria entregado aquele resultado sem checar. E ele teria ido parar numa reunião.
-**Conexão com o estudo:** a máquina erra bem. Erra de forma confiante, rápida e apresentável. O antídoto não é desconfiar dela sempre — é saber, com precisão, **onde ela errou.**
+**Conexão com o capítulo:** a máquina erra bem. Erra de forma confiante, rápida e apresentável. O antídoto não é desconfiar dela sempre — é saber, com precisão, **onde ela errou.**
 ---
 ## Caso Ilustrativo (Hipotético)
 **O problema:** Uma fabricante de bens de consumo implementou relatórios automáticos gerados por linguagem natural: o diretor digita "qual foi a margem do trimestre?" e recebe a resposta em segundos. A diretoria adora.

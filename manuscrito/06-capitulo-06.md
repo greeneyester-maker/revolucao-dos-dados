@@ -58,7 +58,16 @@ Os fabricantes de software correram atrás dessa demanda. A Microsoft passou a p
 
 ### Como se escreve, na prática, a primeira definição certificada?
 
-A resposta curta: uma página, seis campos, uma tarde de trabalho. A página de definição não é burocracia: é um documento de uma página, com seis campos, que qualquer pessoa da empresa consegue ler em dois minutos. Métrica: margem bruta. Dono: controladoria. Fórmula: receita líquida menos custo direto do produto, dividido pela receita líquida. Exceções: devoluções deduzem no mês do reembolso; descontos promocionais não deduzem. Fonte: tabela de vendas do warehouse. Arredondamento: uma casa decimal. Seis campos, e a briga acaba.
+A resposta curta: uma página, seis campos, uma tarde de trabalho. A página de definição não é burocracia: é um documento de uma página, com seis campos, que qualquer pessoa da empresa consegue ler em dois minutos.
+
+- **Métrica:** margem bruta.
+- **Dono:** controladoria.
+- **Fórmula:** receita líquida menos custo direto do produto, dividido pela receita líquida.
+- **Exceções:** devoluções deduzem no mês do reembolso; descontos promocionais não deduzem.
+- **Fonte:** tabela de vendas do warehouse.
+- **Arredondamento:** uma casa decimal.
+
+Seis campos, e a briga acaba.
 Esteja avisado: a primeira versão dessa página sempre está errada — e quase nunca na fórmula. Erra nas exceções. A devolução entra no mês do pedido ou do reembolso? O frete rateado entra no custo direto? A amostra grátis para o vendedor conta como receita? São essas perguntas, e não o cálculo, que consomem a reunião. A definição só fica pronta quando o dono responde a todas — e a resposta dele, não a sua, é a que vale. O teste de prontidão é simples e cruel: pegue a página e entregue a duas pessoas de áreas diferentes, sem explicar nada. Se as duas calcularem a mesma métrica na mesma semana e chegarem a números diferentes, a página não está pronta — e o problema é dela, não delas. Esse teste leva dez minutos e evita meses de discussão. Ele é a versão industrial da regra que a gente já conhece: se você não consegue explicar, não está pronto.
 
 ## O destino do dashboard
@@ -101,7 +110,7 @@ Na Stanley Black & Decker, eu vivi na pele a diferença entre ter muitos relató
 
 Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse acordo operacional — à prova de prompt, de agente e de planilha salvadorista.
 
-**Conexão com o estudo:** a fonte da verdade não é um sistema. É uma decisão de governança que um sistema operacionaliza.
+**Conexão com o capítulo:** a fonte da verdade não é um sistema. É uma decisão de governança que um sistema operacionaliza.
 
 ---
 

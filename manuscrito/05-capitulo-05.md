@@ -64,7 +64,7 @@ A barra horizontal tem um ingrediente que nenhum prompt tem: **a realidade da su
 **O BUSINESS REVIEW NASCEU DE CONVERSA, NÃO DE SISTEMA**
 Quando eu atuava na área de marketing, montei um relatório que ficou conhecido como Business Review — um painel 360 que abastecia a empresa inteira. A parte que ninguém vê é como ele nasceu: eu me reunia semanalmente com cada gerente de produto e categoria, coletava informação e estruturei a base de mais de 4 mil SKUs, em grande parte de forma manual. No fim, fazíamos uma sessão de alinhamento com a diretoria até deixar tudo redondo.
 A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa. Antes de existir gráfico bonito, existia pergunta certa, feita à pessoa certa, na hora certa.
-**Conexão com o estudo:** a barra horizontal não se constrói em curso. Constrói-se em conversa — uma reunião por semana, fora do seu time.
+**Conexão com o capítulo:** a barra horizontal não se constrói em curso. Constrói-se em conversa — uma reunião por semana, fora do seu time.
 ---
 ## Caso Ilustrativo (Hipotético)
 **O problema:** Uma analista prepara uma análise impecável de queda de vendas em uma região. Vinte slides, metodologia robusta, gráficos corretos. A apresentação à diretoria termina em seis minutos, com um "obrigado, vamos pensar".

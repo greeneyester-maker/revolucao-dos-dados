@@ -37,7 +37,11 @@ Leia isso como quem lê um mapa do mercado. Bengio não disse "aprenda a program
 
 ## Como escolher seus dentes sem se dispersar
 ### Como escolher os seus dentes sem virar um catálogo de cursos?
-Três critérios, nessa ordem: 1. **O que o seu mercado paga.** Olhe dez anúncios da sua região para a vaga que você quer em dois anos. O que aparece em todos? 2. **Onde você já tem tração.** O que as pessoas já te pedem ajuda? Dente nasce de tração, não de curso. 3. **O que compõe com o seu core.** O dente que substitui sua especialidade é distração; o que multiplica, é investimento.
+Três critérios, nessa ordem:
+
+- **O que o seu mercado paga.** Olhe dez anúncios da sua região para a vaga que você quer em dois anos. O que aparece em todos?
+- **Onde você já tem tração.** O que as pessoas já te pedem ajuda? Dente nasce de tração, não de curso.
+- **O que compõe com o seu core.** O dente que substitui sua especialidade é distração; o que multiplica, é investimento.
 
 E um aviso de quem caminha há mais de uma década: **cuidado com a dispersão.** Uma coleção de dez certificados e nenhuma profundidade não é pente — é sorte grande, e sorte grande não é estratégia. Melhor dois dentes fundos que quatro atrofiados. Hassabis, o CEO do Google DeepMind, deu o conselho mais direto do livro 2, na conversa que citamos no capítulo 2: *combine as ferramentas com outro domínio no qual você já é especialista.* A máquina é o fermento. O pão é o seu domínio.
 ---
@@ -50,7 +54,7 @@ O dente também se prova no tempo. Um dente de verdade aparece na sua conversa d
 **A PONTE**
 Durante boa parte da minha carreira, eu fui a ponte entre TI e negócio: traduzia necessidade comercial em requisito de informação.
 Anos antes da Stanley Black & Decker, ainda na Newell Brands, quando meu primeiro BI chamou a atenção do VP Latam e o convite para atuar em toda a América Latina veio, não foi porque eu tinha o melhor currículo da sala. Foi porque eu tinha feito, com fundamento, uma coisa que ninguém mais tinha feito. Já na SBD, na migração para o SAP S/4HANA, conduzi os requisitos de relatórios da área comercial junto a equipes globais de dados nos EUA, na Índia e na América Latina. Não era o mais técnico da sala. Era o que sabia traduzir os dois mundos.
-**Conexão com o estudo:** meu primeiro dente nasceu antes da palavra "pente" existir. O livro só está te dando o nome do que você talvez já seja — para você decidir os próximos.
+**Conexão com o capítulo:** meu primeiro dente nasceu antes da palavra "pente" existir. O livro só está te dando o nome do que você talvez já seja — para você decidir os próximos.
 ---
 ## Caso Ilustrativo (Hipotético)
 **O problema:** Dois analistas disputam a mesma vaga sênior de BI em uma empresa de bens de consumo. O primeiro é excelente tecnicamente: modela, otimiza, escreve SQL impecável — e entregou sempre o que pediram. O segundo também entrega, mas montou o dicionário de métricas da área, conversa toda semana com o comercial, roda dois agentes internos governados e escreve a Grande Ideia que abre a reunião de resultado.
