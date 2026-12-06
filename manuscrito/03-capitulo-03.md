@@ -66,8 +66,6 @@ Cinco perguntas, respondidas com honestidade, dizem em que degrau você está.
 
 Se a resposta à primeira for "nada, confio", você é botão. Se for "a definição e a fonte", você é auditor. A boa notícia é que auditoria não é dom: é hábito, e hábito se instala em uma semana. A má notícia é que o mercado já está medindo isso — a vaga de noventa dias do Capítulo 1 pedia, nas entrelinhas, exatamente as respostas dessas cinco perguntas.
 
-Se este capítulo descreveu o que a máquina faz, o próximo é sobre o que ela pressupõe: os fundamentos técnicos que nenhum prompt escreve por você. A resposta curta para a pergunta que você provavelmente está fazendo agora — *quais fundamentos?* — vem no Capítulo 4.
-
 ## Da Minha Trajetória
 **O DIA EM QUE EU VI A MÁQUINA ERRAR — E APRENDER COM ISSO**
 Já aconteceu comigo, e não faz muito tempo. Pedi a um assistente de IA que gerasse uma consulta SQL para cruzar duas tabelas do meu próprio projeto. Ele entregou em segundos, com uma elegância que me irritou. Rodei. Rodou errado.
@@ -101,7 +99,10 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 *Pergunta para você: Qual é a diferença entre a tarefa que a máquina absorveu e a tarefa que ela apenas pressupõe? (na seção "Quais tarefas já foram entregues à automação — e o que elas têm em comum?")*
 *Pergunta para você: Por que as vagas de auditoria e governança não preenchem o espaço das vagas de produção — e o que isso significa para quem está começando? (na seção "Se as vagas de auditoria crescem, por que elas não substituem as de produção?")*
 *Pergunta para você: Quais são as quatro portas do fluxo de orquestração — e qual delas você costuma deixar aberta? (na seção "Como mandar na máquina sem entregar a ela o seu julgamento?")*
+Se este capítulo descreveu o que a máquina faz, o próximo é sobre o que ela pressupõe: os fundamentos técnicos que nenhum prompt escreve por você. A resposta curta para a pergunta que você provavelmente está fazendo agora — *quais fundamentos?* — vem no Capítulo 4.
+
 ---
+
 ## Referências
 [1] Google / Sundar Pichai. "Google CEO says 75% of the company's code is AI-generated". Business Insider, 04/2026.
 [2] MIT (iniciativa NANDA). *The GenAI Divide: State of AI in Business 2025*. 08/2025. Cobertura: Fortune, 18/08/2025.

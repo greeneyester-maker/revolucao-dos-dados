@@ -33,7 +33,7 @@ E é justamente por isso que começamos por aqui. Antes de falar de ferramenta, 
 
 Comecemos pelo mundo, porque o Brasil não é uma ilha: o Fórum Econômico Mundial, no relatório *Future of Jobs 2025* — uma pesquisa com mais de mil empregadores globais, representando 14 milhões de trabalhadores —, projetou que até 2030 serão criados **170 milhões de empregos** e deslocados **92 milhões**, num saldo positivo de 78 milhões. Ao mesmo tempo, **39% das competências** existentes serão transformadas ou ficarão obsoletas. Ou seja: a roda não para — ela muda de eixo.
 
-Nos Estados Unidos, uma das trackers mais antigas do mercado de trabalho, a Challenger, Gray & Christmas, mostrou em novembro de 2026 um dado que a manchete não conta: os cortes anunciados no ano caíram 44% em relação ao ano anterior — mas o **setor de tecnologia lidera todos os cortes**, com 171.501 vagas eliminadas e um aumento de 21% sobre o mesmo período do ano passado. E a inteligência artificial? Foi citada formalmente em 121.401 comunicados de corte — cerca de um em cada cinco. Vale a verdade inteira: em 2026, as condições de mercado e da economia (130.531 cortes) passaram à frente da IA como principal motivo declarado.
+Nos Estados Unidos, uma das trackers mais antigas do mercado de trabalho, a Challenger, Gray & Christmas, mostrou em novembro de 2026 um dado que a manchete não conta: os cortes anunciados no ano caíram 44% em relação ao ano anterior — mas o **setor de tecnologia lidera todos os cortes**, com 171.501 vagas eliminadas e um aumento de 21% sobre o mesmo período do ano passado. E a inteligência artificial? Foi citada formalmente em 121.401 comunicados de corte — cerca de um em cada cinco. Vale, porém, a verdade inteira: em 2026, as condições de mercado e da economia (130.531 cortes) passaram à frente da IA como principal motivo declarado.
 
 Agora a evidência mais desconfortável. Pesquisadores do Laboratório de Economia Digital de Stanford — Erik Brynjolfsson, Bharat Chandar e Ruyu Chen — mostraram, no estudo *Canaries in the Coal Mine?* (2025, atualizado em 2026), que nas ocupações mais expostas à IA o emprego caiu 13% em termos relativos, já descontado o efeito de cada empresa. E o dado específico: o emprego de **desenvolvedores de 22 a 25 anos caiu quase 20%** desde o pico de final de 2022 — o lançamento do ChatGPT. Em ocupações pouco expostas, como auxiliares de saúde, os mais jovens estão crescendo.
 
@@ -161,6 +161,11 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 *Pergunta para você: O que o estudo do MIT sobre 95% dos pilotos sem retorno diz sobre o valor do seu trabalho — e o que ele não diz? (na seção "Se a IA faz o meu trabalho, o que exatamente sobra para mim?")*
 
 ---
+
+
+---
+
+Se o mapa do mercado está na mesa, a próxima pergunta é o que fazer com ele. O Capítulo 2 reúne as vozes que constroem essa tecnologia — o que elas profetizam e, mais importante, o que pedem a quem trabalha com dados.
 
 ## Referências
 

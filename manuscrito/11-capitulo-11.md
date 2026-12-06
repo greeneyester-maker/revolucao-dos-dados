@@ -20,6 +20,8 @@ Você fecha este livro — ou melhor, fecha a tela — e é segunda-feira, nove 
 Antes de marcar a primeira tarefa, três conferências. A primeira é o inventário honesto: o que a sua equipe entrega hoje, quem consome, e o que aconteceria se parasse. A maior parte das pessoas descobre, nessa hora, que metade do que produz não tem consumidor identificado — e essa metade é o primeiro lugar para cortar, antes de qualquer curso. A segunda conferência é a Medida de sucesso: qual número você vai olhar daqui a noventa dias para saber se funcionou? Sem medida, plano vira boa intenção com data. Com medida, plano vira projeto — e projeto tem dono, prazo e revisão.
 
 A terceira é a pergunta incômoda: se você fizesse apenas um dos três movimentos, qual seria? A resposta certa é quase sempre o Movimento 1 — diagnosticar. Não porque fundação e amplitude não importem, mas porque diagnosticar é o que evita construir o fundamento errado com esforço de herói.
+---
+
 ## Movimento 1 (dias 1 a 30): diagnosticar antes de remédio
 ### O que diagnosticar nos primeiros trinta dias — e por que diagnosticar antes de remediar?
 Sem diagnóstico, todo plano é ansiedade com cronograma. Quatro levantamentos, uma tarde cada:
@@ -56,6 +58,8 @@ Plano de noventa dias morre por três causas, e nenhuma é falta de vontade. A p
 
 A terceira causa é a métrica errada. Se você medir esforço ("fiz duas horas de curso"), vai colher esforço. Se medir resultado ("uma definição certificada e um consumidor apontado"), vai colher resultado. A proteção é escolher a medida antes de começar — e escrevê-la onde você veja todo dia. Nada disso é motivação. É proteção de projeto, que é o que separa um plano de uma promessa de ano novo.
 
+---
+
 ## Como medir se está funcionando
 ### Como medir se o plano está funcionando — sem enganar a si mesmo?
 Planos sem medida viram boa intenção com data. Quatro indicadores, todos contáveis:
@@ -84,6 +88,8 @@ Se esse é o seu caso, o plano acima precisa de uma camada extra. Três moviment
 - **Narre a pausa como capítulo, não como silêncio.** "Fiquei um ano estudando, escrevendo e construindo" é um currículo; "fiquei um ano desempregado" é um buraco. A mesma verdade, com enredo. Eu passei três meses em Portugal em 2026 estudando e conhecendo a terra do meu avô — e essa pausa virou combustível para dois livros. Pausa bem contada é ativo.
 - **Portfólio com consequência.** Duas ou três análises que viraram decisão, com número, antes e depois — ainda que de projeto próprio, estudo de caso público ou trabalho voluntário. Avaliador quer evidência, não saudade.
 - **Realinhamento salarial sem culpa.** O mercado reprecificou a função; reprecificar não é abaixar a cabeça, é recalibrar a entrada. Quem entra pelo valor que entrega hoje sobe mais rápido do que quem insiste no preço de 2024.
+---
+
 ## Da Minha Trajetória
 **O CONVITE QUE VEIO DO TRABALHO, NÃO DO CURRÍCULO**
 Em 2013, ninguém me convidou para nada. Eu estava montando meu primeiro BI na raça, sem tutorial em português, sem IA, sem ninguém para explicar. Quando o trabalho chamou a atenção do VP Latam e o convite para atuar em toda a América Latina veio, não foi por eu ter o melhor currículo da sala. Foi por eu ter feito, com fundamento, uma coisa que ninguém mais tinha feito.
@@ -119,6 +125,13 @@ Em 2013, ninguém me convidou para nada. Eu estava montando meu primeiro BI na r
 *Pergunta para você: O que fazer primeiro se você for substituído amanhã? (na seção "Como medir se o plano está funcionando — sem enganar a si mesmo?")*
 O plano terminou. O Capítulo Final fecha o livro com o compromisso — e com a resposta à pergunta que abriu o prefácio.
 ---
+
+---
+
+Se o plano de noventa dias é o mapa, o Capítulo Final é o compromisso — o que fazer na segunda-feira que vem para que o mapa não vire mais um arquivo na sua pasta de downloads.
+
+---
+
 ## Referências
 [1] World Economic Forum. *The Future of Jobs Report 2025* (170 milhões de empregos criados e 92 milhões deslocados até 2030; 39% das competências transformadas).
 [2] Pesquisa Ford/Datafolha (cobertura Forbes Brasil, 04/2026): 98% das médias e grandes empresas brasileiras com dificuldade de encontrar profissionais de tecnologia.

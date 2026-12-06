@@ -100,6 +100,11 @@ Depois reli com atenção. O texto não tinha a coisa que faz a história funcio
 *Pergunta para você: Se você lesse as doze vozes desta mesa, qual delas descreve melhor o seu trabalho — e qual delas você rejeitaria? (na seção "Se a mesa tinha seis, por que agora ela tem doze — e o que as cadeiras novas acrescentam?")*
 *Pergunta para você: O que fazer, na prática, quando o líder que você admira e o líder que você descrê dizem coisas opostas sobre o mesmo futuro? (na seção "Se os fundadores estiverem certos, qual é o seu papel num mundo onde pensar ficou barato?")*
 ---
+
+---
+
+Se ninguém lá dentro sabe ao certo o que vem pela frente, discutir profecia deixou de ser o melhor uso do seu tempo. O Capítulo 3 desce à sua mesa: o que a máquina já absorveu do seu trabalho — e o que ela apenas pressupõe.
+
 ## Referências
 [1] Amodei, Dario. *Machines of Loving Grace*. Anthropic, out/2024. darioamodei.com/essay/machines-of-loving-grace.
 [2] Amodei, Dario. *AI jobs danger: sleepwalking into a white-collar bloodbath*. Entrevista ao Axios, 28/05/2025. axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic.

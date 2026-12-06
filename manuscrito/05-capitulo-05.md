@@ -38,9 +38,9 @@ A moeda risco é a que compra a sua reputação. Dizer "este número tem 5% de c
 
 ## O vocabulário que abre portas
 ### Qual vocabulário separa quem é traduzido de quem traduz?
-Você não precisa ser especialista em cada área. Precisa ser fluente o suficiente para não ser tradutor de ninguém. Algumas palavras que fazem a diretoria parar e escutar:
+Você não precisa ser especialista em cada área. Precisa ser fluente o suficiente para não precisar de tradutor. Algumas palavras que fazem a diretoria parar e escutar:
 - **Comercial:** sell-in, sell-out, ruptura, mix, share, preço médio praticado.
-- **Financeiro:** margem bruta, margem líquida, payback, capex, despesa fixa versus variável.
+- **Financeiro:** margem bruta, margem líquida, payback, capex, despesa fixa e variável.
 - **Supply chain:** cobertura de estoque, lead time, giro, custo logístico por entrega.
 - **Gente e risco:** capacidade do time, risco regulatório, risco reputacional, custo da rotatividade.
 Uma dica que aprendi na prática: anote, por uma semana inteira, cada termo desses que você ouvir em reunião e não entender. No fim da semana, você terá uma lista de estudo sob medida para a sua empresa — muito melhor que qualquer curso genérico.
@@ -62,7 +62,7 @@ A barra horizontal tem um ingrediente que nenhum prompt tem: **a realidade da su
 ---
 ## Da Minha Trajetória
 **O BUSINESS REVIEW NASCEU DE CONVERSA, NÃO DE SISTEMA**
-Quando eu atuava na área de marketing, montei um relatório que ficou conhecido como Business Review — um painel 360 que abastecia a empresa inteira. A parte que ninguém vê é como ele nasceu: eu me reunia semanalmente com cada gerente de produto e categoria, coletava informação e estruturei a base de mais de 4 mil SKUs, em grande parte de forma manual. No fim, fazíamos uma sessão de alinhamento com a diretoria até deixar tudo redondo.
+Quando eu atuava na área de marketing, montei um relatório que ficou conhecido como Business Review — um painel 360 que abastecia a empresa inteira. A parte que ninguém vê é como ele nasceu: eu me reunia semanalmente com cada gerente de produto e categoria, coletava informação e estruturava a base de mais de 4 mil SKUs, em grande parte de forma manual. No fim, fazíamos uma sessão de alinhamento com a diretoria até deixar tudo redondo.
 A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa. Antes de existir gráfico bonito, existia pergunta certa, feita à pessoa certa, na hora certa.
 **Conexão com o capítulo:** a barra horizontal não se constrói em curso. Constrói-se em conversa — uma reunião por semana, fora do seu time.
 ---
@@ -94,7 +94,7 @@ A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa
 
 *Pergunta para você: O que a diretoria está comprando quando pede o seu número — e o que ela comprava antes? (na seção "O que a diretoria está comprando quando pede o seu número?")*
 
-*Pergunta para você: Quais são os três movimentos que transformam um achado em consequência? (na seção "Se a diretoria fala uma língua estrangeira, qual é o dicionário dela?")*
+*Pergunta para você: Quais são os três movimentos que transformam um achado em consequência? (na seção "O que a diretoria está comprando quando pede o seu número?")*
 
 *Pergunta para você: Onde a máquina ajuda a ponte com a diretoria — e onde ela cai? (na seção "O que a máquina pode fazer pela sua ponte com a diretoria — e onde ela cai?")*
 
