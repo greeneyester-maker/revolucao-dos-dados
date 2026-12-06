@@ -100,3 +100,12 @@ Boa leitura. E bom trabalho.
 José Cabral
 
 São Paulo, 2026
+
+---
+
+> **Direitos Autorais e Aviso Legal**
+> A Revolução dos Dados na Era da IA
+> © 2026 José Cabral. Todos os direitos reservados.
+> Nenhuma parte desta obra poderá ser reproduzida, armazenada em sistema de recuperação ou transmitida, por qualquer meio — eletrônico, mecânico, fotocópia, gravação ou outro —, sem autorização prévia e por escrito do autor, ressalvadas as citações breves permitidas por lei com a devida indicação da fonte e da autoria. São vedadas a tradução, adaptação, modificação ou criação de obras derivadas sem autorização expressa.
+> O autor reserva expressamente todos os direitos relativos à mineração de textos e dados sobre esta obra, inclusive para raspagem automatizada, treinamento, ajuste fino ou avaliação de modelos de Inteligência Artificial e aprendizado de máquina.
+> Os nomes de marcas, softwares, plataformas e empresas mencionados ao longo do livro pertencem a seus respectivos proprietários e aparecem unicamente para fins ilustrativos, didáticos ou de contextualização de mercado, sem vínculo de patrocínio ou endosso, salvo quando expressamente indicado.
