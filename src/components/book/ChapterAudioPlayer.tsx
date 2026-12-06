@@ -24,7 +24,60 @@ void BASE;
 
 // Livro 2: áudios ainda não produzidos. Sem entrada, a pílula do capítulo fica
 // desabilitada sozinha ("Áudio resumo em breve") — basta preencher quando existir.
-export const CHAPTER_AUDIO: Record<string, ChapterAudioEntry> = {};
+export const CHAPTER_AUDIO: Record<string, ChapterAudioEntry> = {
+  prefacio: {
+    resumo: `${BASE}audios/Revolucao dos Dados_00prefacio.m4a`,
+    podcast: `${BASE}audios/podcast_revolucao_dados_prefacio.m4a`,
+  },
+  "capitulo-1": {
+    resumo: `${BASE}audios/Revolucao dos Dados_cap01.m4a`,
+    podcast: `${BASE}audios/podcast_revolucao_dados_01.m4a`,
+  },
+  "capitulo-2": {
+    resumo: `${BASE}audios/Revolucao dos Dados_cap02.m4a`,
+    podcast: `${BASE}audios/podcast_revolucao_dados_02.m4a`,
+  },
+  "capitulo-3": {
+    resumo: `${BASE}audios/Revolucao dos Dados_cap03.m4a`,
+    podcast: `${BASE}audios/podcast_revolucao_dados_03.m4a`,
+  },
+  "capitulo-4": {
+    resumo: `${BASE}audios/Revolucao dos Dados_cap04.m4a`,
+    podcast: `${BASE}audios/podcast_revolucao_dados_04.m4a`,
+  },
+  "capitulo-5": {
+    resumo: `${BASE}audios/Revolucao dos Dados_cap05.m4a`,
+    podcast: `${BASE}audios/podcast_revolucao_dados_05.m4a`,
+  },
+  "capitulo-6": {
+    resumo: `${BASE}audios/Revolucao dos Dados_cap06.m4a`,
+    podcast: `${BASE}audios/podcast_revolucao_dados_06.m4a`,
+  },
+  "capitulo-7": {
+    resumo: `${BASE}audios/Revolucao dos Dados_cap07.m4a`,
+    podcast: `${BASE}audios/podcast_revolucao_dados_07.m4a`,
+  },
+  "capitulo-8": {
+    resumo: `${BASE}audios/Revolucao dos Dados_cap08.m4a`,
+    podcast: `${BASE}audios/podcast_revolucao_dados_08.m4a`,
+  },
+  "capitulo-9": {
+    resumo: `${BASE}audios/Revolucao dos Dados_cap09.m4a`,
+    podcast: `${BASE}audios/podcast_revolucao_dados_09.m4a`,
+  },
+  "capitulo-10": {
+    resumo: `${BASE}audios/Revolucao dos Dados_cap10.m4a`,
+    podcast: `${BASE}audios/podcast_revolucao_dados_10.m4a`,
+  },
+  "capitulo-11": {
+    resumo: `${BASE}audios/Revolucao dos Dados_cap11.m4a`,
+    podcast: `${BASE}audios/podcast_revolucao_dados_11.m4a`,
+  },
+  "aprenda-mais": {
+    resumo: `${BASE}audios/Revolucao dos Dados_final.m4a`,
+    podcast: `${BASE}audios/podcast_revolucao_dados_final.m4a`,
+  },
+};
 
 /** Legenda de apoio exibida abaixo do seletor de faixas. */
 const SUBTITULO: Record<Faixa, string> = {
