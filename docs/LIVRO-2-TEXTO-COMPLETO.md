@@ -21,7 +21,7 @@ Observações para o revisor:
 
 São 20h45 de uma quinta-feira de setembro de 2026. Sou um analista de BI de 41 anos chamado Ernesto e ainda estou no escritório. Não porque tenha trabalho atrasado, nem porque esteja empolgado com o próximo projeto. Mas porque, duas horas antes, li no celular uma notícia sobre demissões em massa na empresa onde trabalho — uma gigante de tecnologia. Olho para o dashboard aberto na tela. Levei três semanas para construí-lo; apresentei para a diretoria e eles adoraram. Ainda assim, pela primeira vez em dezesseis anos de carreira, uma pergunta atravessa a minha cabeça com uma clareza incômoda: e se eu for o próximo? O que mais me perturbou foi a justificativa oficial usada pela empresa. Pois é: se você pensou que a culpa caiu sobre a Inteligência Artificial, acertou.
 
-Ernesto não está sozinho nessa. Na verdade, há milhares de profissionais vivendo exatamente esse dilema e perdendo seus empregos pelo mesmo motivo: a Inteligência Artificial (IA). Não precisamos escolher um lado nessa história — o cenário vai mudar de qualquer maneira, e a forma como você enxerga essa transformação depende diretamente da cadeira em que está sentado. Se você está em um escritório confortável ou trabalhando em home office com estabilidade, talvez tudo isso soe menos ameaçador. Mas se você já foi atingido por um lay-off ou por um corte sem explicação clara, sabe exatamente o peso dessa sensação.
+Ernesto não está sozinho nessa. Na verdade, há milhares de profissionais vivendo exatamente esse dilema e perdendo seus empregos pelo mesmo motivo: a Inteligência Artificial (IA). Não precisamos escolher um lado nessa história — o cenário vai mudar de qualquer maneira, e a forma como você enxerga essa transformação depende diretamente da cadeira em que está sentado. Se você está em um escritório confortável ou trabalhando em home office com estabilidade, talvez tudo isso soe menos ameaçador. Mas se você já foi atingido por um lay-off* ou por um corte sem explicação clara, sabe exatamente o peso dessa sensação.
 
 A vida não para, e precisamos encarar o fato de que atravessamos uma virada histórica. Alguns de nós já presenciamos outras revoluções tecnológicas, mas esta chegou rápido demais e pegou quase todo mundo de surpresa. Ao longo desta leitura, vamos separar o que é ruído do que é fato — e o que é pura ficção.
 
@@ -33,7 +33,7 @@ Deixe-me contar o que aconteceu comigo há cerca de um ano, porque eu também se
 
 ## Por que o medo apareceu justo agora?
 
-Em duas décadas de carreira — mais de uma delas vivendo o dia a dia de BI e Analytics —, vi tecnologias nascerem e morrerem. No início, o Excel avançado era o rei, e quem dominava VBA era tratado como o grande especialista em dados. Depois vieram os suplementos: Power Query, Power Pivot, Power Maps e, mais adiante, o popular Power BI, queridinho das empresas. Hoje, vivemos o hype dos dashboards em HTML gerados por IA em poucos cliques. E o detalhe é que ela não veio sozinha: trouxe consigo seus agentes — os Agentes de IA.
+Em duas décadas de carreira — mais de uma delas vivendo o dia a dia de BI e Analytics —, vi tecnologias nascerem e morrerem. No início, o Excel avançado era o rei, e quem dominava VBA era tratado como o grande especialista em dados. Depois vieram os suplementos: Power Query, Power Pivot, Power Maps e, mais adiante, o popular Power BI*, queridinho das empresas. Hoje, vivemos o hype dos dashboards em HTML gerados por IA em poucos cliques. E o detalhe é que ela não veio sozinha: trouxe consigo seus agentes — os Agentes de IA.
 
 Nenhuma das ondas anteriores me assustou tanto quanto esta. E, parando para pensar, faz todo sentido. Antes, tínhamos tempo para absorver cada mudança. Agora, não: tudo se transforma em velocidade acelerada e, se você estiver lendo este livro em 2027 ou 2028, muita coisa já terá mudado novamente.
 
@@ -55,8 +55,8 @@ Vou direto ao ponto, porque você merece clareza antes de teoria.
 
 O que fazer para se adaptar, então? Quatro atitudes, que atravessam os capítulos 4 a 11:
 
-1. **Aprofunde o que a máquina não pode fazer por você** — modelagem dimensional, SQL analítico, definição rigorosa de KPI, qualidade de dados. A barra vertical do seu perfil em T.
-2. **Amplie o que a máquina não entende** — comercial, financeiro, cadeia de suprimentos (supply chain), margem, ruptura. A barra horizontal do seu perfil em T.
+1. **Aprofunde o que a máquina não pode fazer por você** — modelagem dimensional, SQL* analítico, definição rigorosa de KPI*, qualidade de dados. A barra vertical do seu perfil em T*.
+2. **Amplie o que a máquina não entende** — comercial, financeiro, cadeia de suprimentos (supply chain), margem, ruptura*. A barra horizontal do seu perfil em T.
 3. **Aprenda a orquestrar a máquina** — agentes de IA, copilotos, automação de protótipos. Não para terceirizar seu julgamento, mas para multiplicar suas mãos.
 4. **Reconte o que você faz** — narrativa executiva, síntese, recomendação clara. O mercado paga mais caro por quem decide o que merece atenção do que por quem produz volume.
 
@@ -68,7 +68,7 @@ Comecei aos dezesseis anos como office boy interno na Bristol-Myers, levando doc
 
 Em 2013, já na Newell Brands, descobri o Power Query, o Power Pivot, o Power Maps e o Access. Juntei tudo e montei o que considero meu primeiro BI de verdade, com milhões de registros. Não existia IA, não existia tutorial em português, não existia ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Era na raça. Esse trabalho chamou a atenção do VP Latam, e dali nasceu o Business Review — um relatório 360 graus que abastecia a empresa inteira. A estrutura era minha. A parte do insight, da pergunta e da resposta, também.
 
-Meu primeiro livro, Desvendando o Mundo da Análise de Dados, conta os cases da minha última jornada corporativa, na Stanley Black & Decker, onde atuei na implementação de projetos com arquitetura completa: Snowflake, SQL, Power BI, governança e modelo dimensional. Em 2025, saí de lá; em 2026, fiz uma pausa estratégica, passei três meses em Portugal estudando e conhecendo a terra do meu avô e depois disso, voltei ao Brasil. Nas horas vagas, trabalho como escritor independente e vou admitir... eu escrevo com um parceiro que não existia em 2013 — a inteligência artificial —, e a lição que tiro disso é a mesma de sempre: a ferramenta muda, a disciplina de quem usa é que decide o resultado.
+Meu primeiro livro, Desvendando o Mundo da Análise de Dados, conta os cases da minha última jornada corporativa, na Stanley Black & Decker, onde atuei na implementação de projetos com arquitetura completa: Snowflake*, SQL, Power BI, governança e modelo dimensional. Em 2025, saí de lá; em 2026, fiz uma pausa estratégica, passei três meses em Portugal estudando e conhecendo a terra do meu avô e depois disso, voltei ao Brasil. Nas horas vagas, trabalho como escritor independente e vou admitir... eu escrevo com um parceiro que não existia em 2013 — a inteligência artificial —, e a lição que tiro disso é a mesma de sempre: a ferramenta muda, a disciplina de quem usa é que decide o resultado.
 
 ---
 
@@ -80,7 +80,7 @@ O primeiro tempo é o diagnóstico. O Capítulo 1 mostra o que está acontecendo
 
 O segundo tempo é o ofício. O Capítulo 3 explica o que a máquina absorveu do seu trabalho e o que ela não faz; os Capítulos 4 e 5 são as duas barras do perfil — o fundamento técnico que ela pressupõe e a linguagem de negócio que ela não entende.
 
-O terceiro tempo é o chão de fábrica. O Capítulo 6 mostra por que a mesma pergunta dá três respostas e como a camada semântica acaba com a briga; o Capítulo 7 trata da confiança e da alucinação analítica; o Capítulo 8 é a economia da atenção — por que publicar mais pode diminuir a sua influência; o Capítulo 9 é a soberania dos dados.
+O terceiro tempo é o chão de fábrica. O Capítulo 6 mostra por que a mesma pergunta dá três respostas e como a camada semântica* acaba com a briga; o Capítulo 7 trata da confiança e da alucinação analítica*; o Capítulo 8 é a economia da atenção — por que publicar mais pode diminuir a sua influência; o Capítulo 9 é a soberania dos dados.
 
 O quarto tempo é você. O Capítulo 10 descreve o profissional que ninguém substitui; o Capítulo 11 é o mapa de ação, com o que fazer na segunda-feira. O Capítulo Final fecha com o compromisso.
 
@@ -139,7 +139,7 @@ Os nomes de marcas, softwares, plataformas e empresas mencionados ao longo do li
 
 Antes de qualquer ferramenta, um retrato. Empresas brasileiras enxugam o time de relatórios pela manhã e publicam uma vaga de analista sênior à tarde. A mesma frase aparece nos dois comunicados: inteligência artificial. Se você trabalha com dados, essa contradição chega à sua mesa por três caminhos — o RH da sua empresa, o grupo do seu time e a sua própria cabeça, às três da manhã.
 
-Este capítulo não vai falar de prompt nem de agente. Ele vai colocar os números na mesa: o que o Fórum Econômico Mundial projeta, o que a Challenger registrou sobre os cortes, o que a Stanford enxergou nos empregos de quem está começando. Nenhum desses números fala de você em particular — mas o desenho que eles formam juntos é o mapa onde a sua carreira vai acontecer.
+Este capítulo não vai falar de prompt nem de agente*. Ele vai colocar os números na mesa: o que o Fórum Econômico Mundial* projeta, o que a Challenger* registrou sobre os cortes, o que a Stanford* enxergou nos empregos de quem está começando. Nenhum desses números fala de você em particular — mas o desenho que eles formam juntos é o mapa onde a sua carreira vai acontecer.
 
 Ao final destas páginas você terá três coisas: a prova de que o paradoxo é real e não é impressão sua, a explicação de por que falta gente e sobra gente ao mesmo tempo, e a primeira pista do que fazer com isso — que o resto do livro desenvolve, um capítulo de cada vez.
 
@@ -151,7 +151,7 @@ Ao final destas páginas você terá três coisas: a prova de que o paradoxo é 
 
 ### Se falta gente, por que a vaga não é preenchida?
 
-Esta é uma cena composta — montada a partir do que vejo no mercado brasileiro, com nomes e números trocados. Em agosto de 2026, uma operação de varejo em São Paulo enxugou doze pessoas do time de relatórios. O comunicado interno trazia a justificativa da moda: "reestruturação orientada por inteligência artificial". Duas semanas depois, o mesmo departamento de RH publicou uma vaga de analista de dados sênior. O anúncio pedia SQL, modelagem dimensional, leitura de margem e — a gota de ironia — "experiência em auditoria de indicadores e construção de agentes de IA".
+Esta é uma cena composta — montada a partir do que vejo no mercado brasileiro, com nomes e números trocados. Em agosto de 2026, uma operação de varejo em São Paulo enxugou doze pessoas do time de relatórios. O comunicado interno trazia a justificativa da moda: "reestruturação orientada por inteligência artificial". Duas semanas depois, o mesmo departamento de RH publicou uma vaga de analista de dados sênior. O anúncio pedia SQL*, modelagem dimensional, leitura de margem e — a gota de ironia — "experiência em auditoria de indicadores e construção de agentes de IA".
 
 A vaga ficou aberta noventa dias. Ninguém foi contratado. A resposta curta para a pergunta que abre o capítulo: a vaga não ficou aberta por falta de candidatos — ficou aberta porque pedia, numa só linha, duas coisas que raramente vêm juntas. Quem sabe escrever a query e montar o modelo dimensional não necessariamente sabe auditar o número antes de ele virar decisão. E quem sabe auditar, em geral, não monta o modelo. A diretoria aprendeu a pedir os dois na mesma frase; o mercado de trabalho ainda não aprendeu a entregar os dois na mesma pessoa.
 
@@ -229,7 +229,7 @@ O resto deste livro é a aplicação dessas três regras à sua carreira. Se dep
 
 ### O que a diretoria está pedindo quando exige "as duas coisas"?
 
-Volte ao anúncio do nosso caso de abertura e leia cada linha como um pedido de socorro. "SQL" é pedido de músculo: alguém que escreva a consulta sem pedir ajuda a cada join. "Modelagem dimensional" é pedido de estrutura: alguém que organize os dados antes de eles virarem gráfico. "Leitura de margem" é pedido de negócio: alguém que saiba o que o número significa no caixa da empresa. "Auditoria de indicadores" é pedido de julgamento: alguém que confira antes de o número virar decisão. E "agentes de IA" é pedido de orquestração: alguém que mande na máquina sem ser mandado por ela.
+Volte ao anúncio do nosso caso de abertura e leia cada linha como um pedido de socorro. "SQL" é pedido de músculo: alguém que escreva a consulta sem pedir ajuda a cada join. "Modelagem dimensional" é pedido de estrutura: alguém que organize os dados antes de eles virarem gráfico. "Leitura de margem" é pedido de negócio: alguém que saiba o que o número significa no caixa da empresa. "Auditoria de indicadores" é pedido de julgamento: alguém que confira antes de o número virar decisão. E "agentes de IA" é pedido de orquestração*: alguém que mande na máquina sem ser mandado por ela.
 
 As cinco linhas não são exageros de RH. São o retrato exato do profissional que sobrou quando a produção ficou de graça — e é por isso que a vaga fica aberta. Cada uma dessas habilidades existe no mercado; o que não existe é gente que as quatro primeiras tenha e a quinta esteja aprendendo. O mercado foi treinado durante anos para formar gente que só entrega tela. A diretoria agora pede gente que entregue o número certificado por trás da tela.
 
@@ -247,7 +247,7 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 
 ## Caso Ilustrativo (Hipotético)
 
-**O problema:** Uma rede de supermercados implementou um assistente de IA para gerar relatórios automáticos de ruptura de estoque. Em seis semanas, a produção de relatório dobrou. A satisfação da diretoria subiu.
+**O problema:** Uma rede de supermercados implementou um assistente de IA para gerar relatórios automáticos de ruptura* de estoque. Em seis semanas, a produção de relatório dobrou. A satisfação da diretoria subiu.
 
 **O erro:** Ninguém auditou. O assistente media "ruptura" por um critério diferente do critério usado pelo time comercial — itens com menos de 2 unidades na prateleira contavam como "em falta" em um sistema e não em outro. Os relatórios duplicaram em volume e erraram em qualidade.
 
@@ -338,7 +338,7 @@ Em agosto de 2025, Altman ainda disse algo inesperado num mercado eufórico: adm
 ---
 ## "Estamos nas encostas" — Demis Hassabis, Google DeepMind
 ### O que o CEO de um dos maiores laboratórios do mundo recomenda que você faça com a máquina?
-Em junho de 2026, numa conversa pública na Stanford Graduate School of Business, Demis Hassabis, CEO do Google DeepMind, disse que "daqui a dez anos, vamos perceber que estávamos nas encostas da singularidade". Ele estima a AGI para algo próximo de 2030, mais ou menos um ano, e quantifica o impacto como "dez vezes o da Revolução Industrial, dez vezes mais rápido". Mas a parte que interessa a você não é a profecia. É o resto da conversa. Hassabis observou que as ferramentas de hoje são muito mais capazes do que a maioria extrai delas — um excedente de capacidade que ele chama de *capability overhang*. E deu um conselho direto ao público: **combine as ferramentas com outro domínio no qual você já é especialista.**
+Em junho de 2026, numa conversa pública na Stanford* Graduate School of Business, Demis Hassabis, CEO do Google DeepMind, disse que "daqui a dez anos, vamos perceber que estávamos nas encostas da singularidade". Ele estima a AGI* para algo próximo de 2030, mais ou menos um ano, e quantifica o impacto como "dez vezes o da Revolução Industrial, dez vezes mais rápido". Mas a parte que interessa a você não é a profecia. É o resto da conversa. Hassabis observou que as ferramentas de hoje são muito mais capazes do que a maioria extrai delas — um excedente de capacidade que ele chama de *capability overhang**. E deu um conselho direto ao público: **combine as ferramentas com outro domínio no qual você já é especialista.**
 
 Leia de novo essa frase. O CEO de um dos maiores laboratórios de IA do mundo não disse "aprenda a programar agentes". Disse: junte a máquina com o que você já domina. É a receita do profissional deste livro, assinada por quem entende do riscado.
 ---
@@ -380,14 +380,14 @@ Depois reli com atenção. O texto não tinha a coisa que faz a história funcio
 **Conexão com o capítulo:** os líderes desta mesa não estão falando de ferramentas. Estão falando de julgamento, auditoria, velocidade e contexto. É o mesmo ofício. Só mudou o tamanho da aposta.
 ---
 ## Caso Ilustrativo (Hipotético)
-**O problema:** Uma diretora comercial decide adotar um agente de IA para gerar semanalmente o relatório de performance dos vendedores. Em um mês, o tempo de produção cai de dois dias para duas horas.
+**O problema:** Uma diretora comercial decide adotar um agente* de IA para gerar semanalmente o relatório de performance dos vendedores. Em um mês, o tempo de produção cai de dois dias para duas horas.
 **O erro:** O agente foi treinado com o histórico de relatórios — que continha uma definição errada de "venda comissionável", acumulada havia três anos. A produção acelerou; o erro foi escalado. A campanha de incentivo do trimestre foi calculada sobre um número inflado.
 **A virada:** Um analista sênior comparou o número do relatório automático com o pagamento real das comissões. A divergência apareceu na primeira semana. O relatório foi suspenso, a métrica corrigida e o incentivo recalculado — com menos dinheiro perdido do que se a divergência tivesse sido descoberta no fechamento.
 **A lição:** velocidade sem auditoria é risco em escala — o erro também ganha velocidade. Quem aprova o número é o profissional. Quem assina embaixo também.
 ---
 ## IA em Ação — como a máquina acelera esta etapa
 - Leitura das fontes originais: peça ao modelo o resumo dos ensaios e entrevistas citados neste capítulo — e depois confira uma frase diretamente na fonte. O hábito de verificar é o que você está treinando.
-- Painel de fontes vivas: monte um agente para monitorar publicações de instituições como WEF, Gartner, Challenger, PwC e avisar quando sair relatório novo na sua área.
+- Painel de fontes vivas: monte um agente para monitorar publicações de instituições como WEF, Gartner, Challenger*, PwC e avisar quando sair relatório novo na sua área.
 - Mapa de discordâncias: peça ao modelo uma tabela comparando o que cada líder defende. O objetivo não é ter razão — é ver que o debate é aberto e que ninguém deve ser seguido cegamente.
 - Limite crítico: declaração de fundador é opinião de fundador — inclusive quando ele tem razão. Trate como insumo, não como verdade. Número você confere; opinião você avalia.
 ---
@@ -460,7 +460,7 @@ A resposta curta para a pergunta que abre o capítulo: o trabalho de produzir fo
 ---
 ## O que a máquina absorveu (e vai absorver)
 ### Quais tarefas já foram entregues à automação — e o que elas têm em comum?
-Sejamos honestos, sem drama. Montar relatório estático é tarefa entregue: painel fixo, dados atualizados, distribuição por e-mail — a máquina faz melhor e não esquece. Limpar e consolidar na mão também: juntar cinco planilhas em uma, tirar duplicata, ajustar formato. O Power Query já fazia isso; o agente faz por comando de voz. Responder pedido repetitivo — puxar o número que todo mundo sabe onde está, mas ninguém quer ir buscar — é a terceira. E descrever o que aconteceu ("vendas caíram 12% no trimestre") é a quarta: isso é leitura de dado, não análise. Repare no padrão: tudo o que é previsível, repetitivo e sem julgamento. É justamente a zona de conforto de muitos currículos — inclusive, durante muitos anos, a minha.
+Sejamos honestos, sem drama. Montar relatório estático é tarefa entregue: painel fixo, dados atualizados, distribuição por e-mail — a máquina faz melhor e não esquece. Limpar e consolidar na mão também: juntar cinco planilhas em uma, tirar duplicata, ajustar formato. O Power Query já fazia isso; o agente* faz por comando de voz. Responder pedido repetitivo — puxar o número que todo mundo sabe onde está, mas ninguém quer ir buscar — é a terceira. E descrever o que aconteceu ("vendas caíram 12% no trimestre") é a quarta: isso é leitura de dado, não análise. Repare no padrão: tudo o que é previsível, repetitivo e sem julgamento. É justamente a zona de conforto de muitos currículos — inclusive, durante muitos anos, a minha.
 
 E o padrão tem uma consequência prática. Se essas quatro tarefas são a maior parte da sua semana, você não está em risco por ser ruim no que faz: está em risco por ser **bom no que a máquina faz de graça.** A pergunta honesta não é "a IA vai me substituir?" — é "quanto da minha semana eu entregaria para um agente hoje, e o que faria com o tempo que sobraria?"
 ---
@@ -478,7 +478,7 @@ Orquestrar não é "delegar e torcer".
 - **Delegar com clareza:** a máquina recebe a tarefa, não a decisão. "Cruze estas duas tabelas, compare com o critério X e me devolva as divergências" — não "analisa isso para mim".
 - **Entrada verificada:** tudo que a máquina usa como base passa pelo seu crivo — calendário promocional, definição da métrica, regra de exclusão. Base errada escala o erro.
 - **Trava de segurança:** a máquina não publica, não envia, não decide sozinha; ela propõe, você aprova. É o que a ThoughtSpot chama de "retornar o mesmo número toda vez".
-- **Checagem de saída:** o protocolo de verificação de dez minutos (Capítulo 7) roda antes de qualquer número entrar em reunião. Sem exceção para o que veio da máquina.
+- **Checagem de saída:** o protocolo de verificação* de dez minutos (Capítulo 7) roda antes de qualquer número entrar em reunião. Sem exceção para o que veio da máquina.
 
 O que separa quem orquestra de quem é orquestrado é a quarta porta. Qualquer um delega; quase ninguém confere a saída. E é justamente a saída que a diretoria vê.
 ---
@@ -510,20 +510,20 @@ Se a resposta à primeira for "nada, confio", você é botão. Se for "a defini�
 
 ## Da Minha Trajetória
 **O DIA EM QUE EU VI A MÁQUINA ERRAR — E APRENDER COM ISSO**
-Já aconteceu comigo, e não faz muito tempo. Pedi a um assistente de IA que gerasse uma consulta SQL para cruzar duas tabelas do meu próprio projeto. Ele entregou em segundos, com uma elegância que me irritou. Rodei. Rodou errado.
+Já aconteceu comigo, e não faz muito tempo. Pedi a um assistente de IA que gerasse uma consulta SQL* para cruzar duas tabelas do meu próprio projeto. Ele entregou em segundos, com uma elegância que me irritou. Rodei. Rodou errado.
 Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pela coluna errada de produto, e os números vieram plausíveis — o que é o tipo de erro mais perigoso que existe. Se eu não tivesse passado anos "na raça", montando consulta na unha em 2013, teria entregado aquele resultado sem checar. E ele teria ido parar numa reunião.
 **Conexão com o capítulo:** a máquina erra bem. Erra de forma confiante, rápida e apresentável. O antídoto não é desconfiar dela sempre — é saber, com precisão, **onde ela errou.**
 ---
 ## Caso Ilustrativo (Hipotético)
 **O problema:** Uma fabricante de bens de consumo implementou relatórios automáticos gerados por linguagem natural: o diretor digita "qual foi a margem do trimestre?" e recebe a resposta em segundos. A diretoria adora.
 **O erro:** A mesma pergunta, feita em dias diferentes, gerou números diferentes. Ninguém sabia por quê. O sistema escolhia, a cada pergunta, uma entre três definições de margem possíveis — bruta, líquida e com rateio. A reunião de resultado virou um debate sobre qual porcentagem era a "certa".
-**A virada:** O time de dados criou uma camada semântica com uma única definição certificada de margem, aprovada pelo financeiro, e a conectou ao gerador de relatórios. A partir daí, a mesma pergunta passou a devolver o mesmo número — sempre, com a mesma regra, auditável.
+**A virada:** O time de dados criou uma camada semântica* com uma única definição certificada de margem, aprovada pelo financeiro, e a conectou ao gerador de relatórios. A partir daí, a mesma pergunta passou a devolver o mesmo número — sempre, com a mesma regra, auditável.
 **A lição:** quando qualquer um pergunta, alguém precisa ter definido o que a resposta significa. Esse alguém é o profissional de BI. Esse trabalho tem nome: camada semântica. E ele é o assunto de um capítulo inteiro deste livro.
 ---
 ## IA em Ação — como a máquina acelera esta etapa
 - Agentes de BI: plataformas como ThoughtSpot e Microsoft Fabric já oferecem agentes que consultam modelos semânticos e respondem em linguagem natural. A ThoughtSpot vende seu analista de IA, o Spotter, com uma promessa de fornecedor: responde sobre dados governados e "retorna o mesmo número toda vez" — mostrando cada passo do raciocínio. É marketing, sim — mas é o marketing que o mercado está comprando.
-- Agentes que constroem: o Power BI de 2025/2026 permite que agentes de IA construam e refinem modelos semânticos e relatórios por prompt. A modelagem continua sendo sua; a digitação, não.
-- Protocolos de contexto: o MCP (Model Context Protocol) permite que agentes consultem suas métricas governadas fora da plataforma de BI — dentro do ChatGPT, do Claude, do ambiente de trabalho. A camada semântica sai do servidor e vai para a boca do agente.
+- Agentes que constroem: o Power BI* de 2025/2026 permite que agentes de IA construam e refinem modelos semânticos e relatórios por prompt. A modelagem continua sendo sua; a digitação, não.
+- Protocolos de contexto: o MCP* (Model Context Protocol) permite que agentes consultem suas métricas governadas fora da plataforma de BI — dentro do ChatGPT, do Claude, do ambiente de trabalho. A camada semântica sai do servidor e vai para a boca do agente.
 - Limite crítico: toda essa automação pressupõe uma coisa que a máquina não cria: **definições corretas e certificadas.** Sem isso, você automatizou o erro.
 ---
 ## Na prática
@@ -540,7 +540,7 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 ## Como responderia?
 *Pergunta para você: Qual é a diferença entre a tarefa que a máquina absorveu e a tarefa que ela apenas pressupõe? (na seção "Quais tarefas já foram entregues à automação — e o que elas têm em comum?")*
 *Pergunta para você: Por que as vagas de auditoria e governança não preenchem o espaço das vagas de produção — e o que isso significa para quem está começando? (na seção "Se as vagas de auditoria crescem, por que elas não substituem as de produção?")*
-*Pergunta para você: Quais são as quatro portas do fluxo de orquestração — e qual delas você costuma deixar aberta? (na seção "Como mandar na máquina sem entregar a ela o seu julgamento?")*
+*Pergunta para você: Quais são as quatro portas do fluxo de orquestração* — e qual delas você costuma deixar aberta? (na seção "Como mandar na máquina sem entregar a ela o seu julgamento?")*
 Se este capítulo descreveu o que a máquina faz, o próximo é sobre o que ela pressupõe: os fundamentos técnicos que nenhum prompt escreve por você. A resposta curta para a pergunta que você provavelmente está fazendo agora — *quais fundamentos?* — vem no Capítulo 4.
 
 ---
@@ -558,7 +558,7 @@ Se este capítulo descreveu o que a máquina faz, o próximo é sobre o que ela 
 
 # Capítulo 4 — A barra vertical: fundamentos que nenhum prompt escreve por você
 **O que continua valendo dinheiro quando a produção fica de graça?**
-**OBJETIVO:** entender por que modelagem dimensional, SQL analítico, definição de KPI e qualidade de dados ficaram mais valiosos — e não menos — na era dos agentes, e voltar a treinar esses quatro músculos sem sair da sua rotina.
+**OBJETIVO:** entender por que modelagem dimensional, SQL* analítico, definição de KPI* e qualidade de dados ficaram mais valiosos — e não menos — na era dos agentes, e voltar a treinar esses quatro músculos sem sair da sua rotina.
 
 ---
 
@@ -566,22 +566,22 @@ Toda análise começa por uma fundação que ninguém vê: a forma como o dado e
 
 Este capítulo trata dos quatro fundamentos que nenhum prompt escreve por você: modelagem dimensional, SQL analítico, definição rigorosa de KPI e qualidade de dados. Nenhum deles saiu de moda; todos ficaram mais valiosos, porque a máquina os pressupõe em vez de substituí-los.
 
-Você vai sair daqui sabendo reconhecer uma fundação podre em cinco minutos, com um teste de bolso para o grão da sua tabela, e com três hábitos de trinta minutos por dia para reconstruir essa base sem voltar à faculdade.
+Você vai sair daqui sabendo reconhecer uma fundação podre em cinco minutos, com um teste de bolso para o grão* da sua tabela, e com três hábitos de trinta minutos por dia para reconstruir essa base sem voltar à faculdade.
 
 ---
 
 ---
 ## A cena que se repete em toda empresa
 ### Quando você recebe um dashboard pronto, qual é a primeira pergunta que você faz sobre a base?
-A reunião de resultado começa com um dashboard impecável. Três cards, duas linhas de tendência, um número em destaque: faturamento do mês, 4% acima do plano. O painel é bonito, carrega rápido e foi montado por um agente em uma tarde. Ninguém discute o visual. Discutem o número — porque o diretor comercial tem outra planilha, e ela não bate. A resposta curta para a pergunta que abre o capítulo: a primeira pergunta é sempre *"qual é o grão dessa tabela?"* — uma linha representa o quê? Quem não pergunta isso, pergunta pela cor do gráfico. A origem da divergência não é erro de cálculo. É a base: o painel lê uma tabela plana, sem grão definido, em que cada linha de pedido se repete para cada item da nota fiscal. Some uma vez, some três. O faturamento aparece inflado — e ninguém percebe, porque o número continua plausível e o dashboard continua bonito.
+A reunião de resultado começa com um dashboard impecável. Três cards, duas linhas de tendência, um número em destaque: faturamento do mês, 4% acima do plano. O painel é bonito, carrega rápido e foi montado por um agente* em uma tarde. Ninguém discute o visual. Discutem o número — porque o diretor comercial tem outra planilha, e ela não bate. A resposta curta para a pergunta que abre o capítulo: a primeira pergunta é sempre *"qual é o grão dessa tabela?"* — uma linha representa o quê? Quem não pergunta isso, pergunta pela cor do gráfico. A origem da divergência não é erro de cálculo. É a base: o painel lê uma tabela plana, sem grão definido, em que cada linha de pedido se repete para cada item da nota fiscal. Some uma vez, some três. O faturamento aparece inflado — e ninguém percebe, porque o número continua plausível e o dashboard continua bonito.
 
 O júnior não foi preguiçoso. Ele foi moderno. O problema é que ele não tinha o que este capítulo inteiro defende: **músculo próprio.**
 ---
 ## Os quatro fundamentos que continuaram
 ### Quais fundamentos a máquina pressupõe — e por que nenhum prompt escreve por você?
-Nenhuma tecnologia nova aposentou estes quatro. Eles só ficaram mais valiosos, porque a máquina os pressupõe. O primeiro é a **modelagem dimensional**, o star schema: antes de existir gráfico, existe forma de organizar o dado. Tabela de fatos no centro — o que aconteceu: vendas, pedidos, cliques — e tabelas de dimensão em volta: quem, quando, onde, qual produto. Quando o modelo é limpo, qualquer ferramenta, inclusive a máquina, acerta. Quando o modelo é uma sopa de tabelas, nem a máquina acerta. E ela acerta com uma confiança que assusta. O teste de bolso é simples: se você não consegue dizer qual é o grão da sua tabela de fatos, você não tem um modelo — tem um amontoado com nome de modelo.
+Nenhuma tecnologia nova aposentou estes quatro. Eles só ficaram mais valiosos, porque a máquina os pressupõe. O primeiro é a **modelagem dimensional**, o star schema*: antes de existir gráfico, existe forma de organizar o dado. Tabela de fatos* no centro — o que aconteceu: vendas, pedidos, cliques — e tabelas de dimensão* em volta: quem, quando, onde, qual produto. Quando o modelo é limpo, qualquer ferramenta, inclusive a máquina, acerta. Quando o modelo é uma sopa de tabelas, nem a máquina acerta. E ela acerta com uma confiança que assusta. O teste de bolso é simples: se você não consegue dizer qual é o grão da sua tabela de fatos, você não tem um modelo — tem um amontoado com nome de modelo.
 
-O segundo é o **SQL analítico**. SQL não morreu. Em 2026, uma varredura de milhares de vagas sênior de dados nos Estados Unidos mostrou SQL em 64% dos anúncios e machine learning em 69% — com menções a GenAI e LLM em 31%. A habilidade mais citada continua sendo a de consultar e estruturar dados. A IA escreve SQL; quem revisa SQL precisa saber ler SQL. O terceiro é a **definição rigorosa de KPI**. "Receita" é uma palavra, não um número. Bruta ou líquida? Com ou sem imposto? Antes ou depois de devolução? Uma empresa onde "receita" significa três coisas em três salas não tem indicador — tem torcida. Definir KPI é trabalho de arquiteto de significado, e é exatamente o que um prompt não faz por você: ele não sabe qual definição o seu CFO aprova.
+O segundo é o **SQL analítico**. SQL não morreu. Em 2026, uma varredura de milhares de vagas sênior de dados nos Estados Unidos mostrou SQL em 64% dos anúncios e machine learning em 69% — com menções a GenAI e LLM* em 31%. A habilidade mais citada continua sendo a de consultar e estruturar dados. A IA escreve SQL; quem revisa SQL precisa saber ler SQL. O terceiro é a **definição rigorosa de KPI**. "Receita" é uma palavra, não um número. Bruta ou líquida? Com ou sem imposto? Antes ou depois de devolução? Uma empresa onde "receita" significa três coisas em três salas não tem indicador — tem torcida. Definir KPI é trabalho de arquiteto de significado, e é exatamente o que um prompt não faz por você: ele não sabe qual definição o seu CFO aprova.
 
 O quarto é **qualidade de dados e auditoria**: o hábito de desconfiar antes de crer. Conferir o número contra uma amostra manual, contra outro sistema, contra a realidade física. Como vimos no Capítulo 1, o estudo do MIT (2025) concluiu que cerca de 95% dos pilotos corporativos de IA não entregam retorno mensurável — e a causa principal não é o modelo. É dado, integração e fluxo. Onde a qualidade falta, a máquina falha mais caro, porque falha mais rápido.
 ---
@@ -597,7 +597,7 @@ Por isso a barra vertical não é sobre saber escrever SQL. É sobre saber onde 
 
 ## Por que a máquina pressupõe — e não substitui — esses fundamentos
 ### Se você multiplicasse a sua arquitetura atual por mil agentes amanhã, o que viria de volta?
-A dbt Labs, uma das empresas que definiram a engenharia de analytics moderna, publicou em 2025 um texto com um título que deveria estar na parede de todo time de dados: *Why your AI will fail without a semantic layer* — "por que sua IA vai falhar sem uma camada semântica". O argumento: os agentes acertam mais quando as entidades e relações já estão definidas, em vez de inferidas de tabelas brutas. Em outras palavras: a qualidade do que a máquina entrega é limitada pela qualidade do que você construiu antes. Ela multiplica a sua arquitetura — inclusive os seus erros. Uma fundação de 5 multiplicada por mil agentes devolve 5.000; uma fundação de 90 devolve 90.000. O agente é alavanca, não fonte.
+A dbt Labs, uma das empresas que definiram a engenharia de analytics moderna, publicou em 2025 um texto com um título que deveria estar na parede de todo time de dados: *Why your AI will fail without a semantic layer* — "por que sua IA vai falhar sem uma camada semântica*". O argumento: os agentes acertam mais quando as entidades e relações já estão definidas, em vez de inferidas de tabelas brutas. Em outras palavras: a qualidade do que a máquina entrega é limitada pela qualidade do que você construiu antes. Ela multiplica a sua arquitetura — inclusive os seus erros. Uma fundação de 5 multiplicada por mil agentes devolve 5.000; uma fundação de 90 devolve 90.000. O agente é alavanca, não fonte.
 
 E a Gartner, em suas previsões para 2026, foi na mesma linha: desenvolver uma camada semântica deixou de ser opção e passou a ser pré-requisito para quem lidera ou apoia IA. A fundação não é técnica obsoleta. É a nova força.
 ---
@@ -613,7 +613,7 @@ E quando o diagnóstico falha? O remédio não é refazer tudo: é escrever uma 
 
 ## Como treinar o músculo sem voltar à faculdade
 ### Quais três hábitos de trinta minutos por dia reconstroem a sua barra vertical?
-Ninguém está pedindo que você viva em 2013 de novo. Estou pedindo três hábitos, de trinta minutos por dia. O primeiro é **ler antes de rodar**: quando a máquina entrega uma consulta, leia como quem revisa um contrato — quais tabelas, qual chave de junção, qual filtro de data. Um dia disso por semana já muda tudo. O segundo é **refazer à mão, de vez em quando**: uma vez por mês, pegue um número que você consome automático e construa você mesmo, do zero, com SQL. Não para provar que a máquina erra — para provar que você sabe onde ela erra. O terceiro é **aprender uma coisa de negócio por semana**: margem, ruptura, cobertura, payback, mix. Um termo novo por semana, e em um ano você fala a língua da diretoria sem dicionário.
+Ninguém está pedindo que você viva em 2013 de novo. Estou pedindo três hábitos, de trinta minutos por dia. O primeiro é **ler antes de rodar**: quando a máquina entrega uma consulta, leia como quem revisa um contrato — quais tabelas, qual chave de junção, qual filtro de data. Um dia disso por semana já muda tudo. O segundo é **refazer à mão, de vez em quando**: uma vez por mês, pegue um número que você consome automático e construa você mesmo, do zero, com SQL. Não para provar que a máquina erra — para provar que você sabe onde ela erra. O terceiro é **aprender uma coisa de negócio por semana**: margem, ruptura*, cobertura, payback*, mix. Um termo novo por semana, e em um ano você fala a língua da diretoria sem dicionário.
 
 Os três hábitos têm algo em comum: nenhum exige ferramenta nova, curso caro ou permissão do chefe. Existem trinta minutos e a decisão de usá-los. E o retorno é medível: em um mês, você começa a perceber que as perguntas que faz a um dashboard mudaram — de "onde clico?" para "de onde veio esse número?".
 ---
@@ -621,11 +621,11 @@ Os três hábitos têm algo em comum: nenhum exige ferramenta nova, curso caro o
 **O QUE A RAÇA CONSTRUIU**
 Power Query, Power Pivot, Access, tudo na unha — sem ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Foi nessa raça que construí o músculo que ainda uso hoje: a suspeita metódica. Sei onde um número costuma se esconder quando está errado. E é esse músculo, e não a velocidade, que a máquina pede emprestado.
 
-Anos depois, na Stanley Black & Decker, esse músculo foi testado em escala. Na migração para o SAP S/4HANA e o Snowflake, com times nos Estados Unidos, na Índia e na América Latina, a tentação era a de sempre: copiar a estrutura antiga e seguir. Fizemos o contrário — paramos para definir o grão de cada tabela de fatos e a regra de cada métrica antes de mover um único registro. A migração atrasou semanas. E evitou meses de discussão, porque o número que chegou do outro lado já chegou com dono, fórmula e exceção.
+Anos depois, na Stanley Black & Decker, esse músculo foi testado em escala. Na migração para o SAP S/4HANA e o Snowflake*, com times nos Estados Unidos, na Índia e na América Latina, a tentação era a de sempre: copiar a estrutura antiga e seguir. Fizemos o contrário — paramos para definir o grão de cada tabela de fatos e a regra de cada métrica antes de mover um único registro. A migração atrasou semanas. E evitou meses de discussão, porque o número que chegou do outro lado já chegou com dono, fórmula e exceção.
 **Conexão com o capítulo:** eu não preciso desconfiar de tudo — preciso desconfiar com precisão. E essa precisão se constrói com fundamento, não com ferramenta.
 ---
 ## Caso Ilustrativo (Hipotético)
-**O problema:** Uma rede varejista criou um KPI chamado "ticket médio" e distribuiu para todas as lojas. Em três meses, três relatórios mostravam três valores diferentes para a mesma métrica, no mesmo mês.
+**O problema:** Uma rede varejista criou um KPI chamado "ticket médio*" e distribuiu para todas as lojas. Em três meses, três relatórios mostravam três valores diferentes para a mesma métrica, no mesmo mês.
 **O erro:** cada relatório calculava de um jeito: um dividia pelo número de clientes, outro pelo número de vendas, o terceiro excluía devoluções — e ninguém sabia disso. A reunião de resultado gastou quarenta minutos discutindo qual número era "o certo".
 **A virada:** o time escreveu uma única definição, com dono, fórmula e exceções documentadas ("devoluções deduzem; descontos promocionais não"). Conectou os três relatórios a essa definição. O tópico saiu da pauta para sempre.
 **A lição:** KPI sem definição certificada não é indicador — é opinião com casa decimal. A barra vertical começa no dicionário.
@@ -685,11 +685,11 @@ Um analista apresenta seu trabalho. Vinte minutos de método, dez slides, quatro
 ---
 ## A diretoria não decide em dados — decide em consequência
 ### O que a diretoria está comprando quando pede o seu número?
-Quem decide pensa em dinheiro, risco e tempo. Pensa em margem que some, em ruptura que esvazia a prateleira, em caixa que aperta, em concorrente que rouba o cliente. A sua análise entra na mesa dela como **insumo para uma decisão**, não como espetáculo de método. Existe uma lei prática que atravessa este capítulo: quanto mais alto o cargo, menor o tempo e maior a consequência. Um diretor não tem quarenta minutos. Tem três. E a pergunta dele nunca é "como você calculou?" — é "quanto custa agir, e quanto custa não agir?". Os mestres do storytelling com dados convergem nesse ponto. Cole Nussbaumer Knaflic ensina que o contexto vem antes do gráfico; Brent Dykes mostra que um insight de verdade desafia o que a pessoa já acreditava; Nancy Duarte estrutura a apresentação para criar ressonância, não para despejar informação. A frase vem antes do gráfico — sempre.
+Quem decide pensa em dinheiro, risco e tempo. Pensa em margem que some, em ruptura* que esvazia a prateleira, em caixa que aperta, em concorrente que rouba o cliente. A sua análise entra na mesa dela como **insumo para uma decisão**, não como espetáculo de método. Existe uma lei prática que atravessa este capítulo: quanto mais alto o cargo, menor o tempo e maior a consequência. Um diretor não tem quarenta minutos. Tem três. E a pergunta dele nunca é "como você calculou?" — é "quanto custa agir, e quanto custa não agir?". Os mestres do storytelling com dados convergem nesse ponto. Cole Nussbaumer Knaflic ensina que o contexto vem antes do gráfico; Brent Dykes mostra que um insight de verdade desafia o que a pessoa já acreditava; Nancy Duarte estrutura a apresentação para criar ressonância, não para despejar informação. A frase vem antes do gráfico — sempre.
 
 Por isso a barra horizontal começa com uma tradução.
 
-- **Comece pela Grande Ideia em uma frase:** afirmativa, com ponto de vista, o que está em jogo e chamada à ação. Não "Análise de Vendas do T3" — algo como "as vendas do canal B2B caíram 18% por uma mudança na política de crédito, e precisamos reverter antes do fechamento do ano".
+- **Comece pela Grande Ideia* em uma frase:** afirmativa, com ponto de vista, o que está em jogo e chamada à ação. Não "Análise de Vendas do T3" — algo como "as vendas do canal B2B caíram 18% por uma mudança na política de crédito, e precisamos reverter antes do fechamento do ano".
 - **Diga o que está em jogo em dinheiro:** converta o achado em reais, pontos de margem ou clientes. Sem número exato, traga a ordem de grandeza com a premissa declarada.
 - **Proponha uma ação com dono e prazo:** quem faz o quê, até quando. Uma análise sem proposta de ação é um mapa sem destino.
 ---
@@ -707,8 +707,8 @@ A moeda risco é a que compra a sua reputação. Dizer "este número tem 5% de c
 ### Qual vocabulário separa quem é traduzido de quem traduz?
 Você não precisa ser especialista em cada área. Precisa ser fluente o suficiente para não precisar de tradutor. Algumas palavras que fazem a diretoria parar e escutar:
 - **Comercial:** sell-in, sell-out, ruptura, mix, share, preço médio praticado.
-- **Financeiro:** margem bruta, margem líquida, payback, capex, despesa fixa e variável.
-- **Supply chain:** cobertura de estoque, lead time, giro, custo logístico por entrega.
+- **Financeiro:** margem bruta, margem líquida, payback*, capex*, despesa fixa e variável.
+- **Supply chain:** cobertura de estoque*, lead time*, giro*, custo logístico por entrega.
 - **Gente e risco:** capacidade do time, risco regulatório, risco reputacional, custo da rotatividade.
 Uma dica que aprendi na prática: anote, por uma semana inteira, cada termo desses que você ouvir em reunião e não entender. No fim da semana, você terá uma lista de estudo sob medida para a sua empresa — muito melhor que qualquer curso genérico.
 ---
@@ -767,7 +767,7 @@ A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa
 
 ---
 
-Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próximo capítulo desce ao chão onde esse abismo é escavado: a fonte da verdade. O Capítulo 6 explica por que a mesma pergunta dá três respostas diferentes — e como a camada semântica acaba com a briga antes de ela chegar à diretoria.
+Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próximo capítulo desce ao chão onde esse abismo é escavado: a fonte da verdade. O Capítulo 6 explica por que a mesma pergunta dá três respostas diferentes — e como a camada semântica* acaba com a briga antes de ela chegar à diretoria.
 
 ## Referências
 [1] Knaflic, Cole Nussbaumer. *Storytelling with Data: A Data Visualization Guide for Business Professionals*. Wiley, 2015.
@@ -777,7 +777,7 @@ Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próxi
 
 ---
 
-# Capítulo 6 — A camada semântica: a fonte da verdade na era dos agentes
+# Capítulo 6 — A camada semântica*: a fonte da verdade na era dos agentes
 
 **Por que a mesma pergunta dá duas respostas diferentes?**
 
@@ -785,7 +785,7 @@ Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próxi
 
 ---
 
-A mesma pergunta, feita na mesma empresa, no mesmo dia, devolve números diferentes. Não é bug: é ausência de acordo. Cada área, cada sistema e cada agente escolhe uma regra e responde com confiança — e a reunião morre discutindo qual porcentagem é a verdadeira.
+A mesma pergunta, feita na mesma empresa, no mesmo dia, devolve números diferentes. Não é bug: é ausência de acordo. Cada área, cada sistema e cada agente* escolhe uma regra e responde com confiança — e a reunião morre discutindo qual porcentagem é a verdadeira.
 
 Este capítulo explica o que é a camada semântica, por que ela não é ferramenta nem documentação, e por que os agentes a tornaram mais urgente do que qualquer dashboard jamais foi. Ele mostra ainda como se escreve, na prática, a primeira definição certificada que acaba com a briga.
 
@@ -807,7 +807,7 @@ Se você já viveu essa cena, conhece o problema. E se ainda não viveu, vai viv
 
 Esqueça o nome técnico por um minuto e pense no que a camada semântica é de verdade: **um dicionário certificado dos significados da sua empresa.** Não é um sistema, não é uma ferramenta, não é um projeto de TI — é um acordo. Um acordo que diz: nesta empresa, quando alguém escreve "receita", quer dizer exatamente isto, com estas regras, e quem garante isso é esta pessoa, com nome e sobrenome.
 
-Nesse dicionário, cada métrica da empresa — receita, margem, ruptura, ticket — tem uma definição única, com dono, fórmula, exceções e regra de arredondamento. Cada dimensão — cliente, produto, período, região — tem um significado estável. Quando qualquer pessoa, ferramenta, dashboard ou agente pergunta "qual foi a margem?", a resposta sai do mesmo lugar, com a mesma regra, sempre. A discussão para de ser sobre o número e passa a ser sobre a decisão — que é onde ela deveria ter começado.
+Nesse dicionário, cada métrica da empresa — receita, margem, ruptura*, ticket — tem uma definição única, com dono, fórmula, exceções e regra de arredondamento. Cada dimensão* — cliente, produto, período, região — tem um significado estável. Quando qualquer pessoa, ferramenta, dashboard ou agente pergunta "qual foi a margem?", a resposta sai do mesmo lugar, com a mesma regra, sempre. A discussão para de ser sobre o número e passa a ser sobre a decisão — que é onde ela deveria ter começado.
 
 Três peças desse quebra-cabeça merecem nota mental. A primeira é a **métrica com dono**: cada número tem uma pessoa responsável por mantê-lo correto — sem dono, definição envelhece, e ninguém percebe quando ela apodrece. A segunda é a **linhagem**: você consegue responder, em dois cliques, de onde veio cada número que está na tela, e quais transformações ele sofreu pelo caminho. A terceira é o **acesso às mesmas definições**: dashboards, planilhas, aplicações e agentes de IA leem a mesma fonte — não existem cinco "receitas", existe uma, servida para todos.
 
@@ -819,7 +819,7 @@ Porque quase todo mundo confunde a camada semântica com outras três coisas —
 
 A consequência das três confusões é o mesmo sintoma, em empresas de todos os tamanhos: a camada semântica entra no plano estratégico, ganha um patrocinador executivo, atravessa três reformulações de escopo e termina como uma planilha esquecida no drive. Não é problema de tecnologia nem de orçamento — é problema de autoridade. Quem assina a definição de margem nesta empresa? Se a resposta é "o time de dados", a camada já nasce morta, porque quem usa a margem não é o time de dados. A boa notícia é que a barreira de entrada é baixa e o retorno é rápido: uma única métrica certificada, com dono e assinatura, já muda o tom da reunião em que ela é usada — e o efeito é visível na semana seguinte, não no ano seguinte. A camada semântica não começa grande: começa com uma página, uma métrica e uma assinatura. O resto é repetição — e a convicção de que, desta vez, ninguém vai deixar a planilha morrer no drive.
 
-A mesma decepção já foi vivida com o self-service BI: a promessa de deixar cada área montar a própria análise fracassou em boa parte das empresas por falta de letramento de dados — e, mais fundo, pela mesma falta que este capítulo ataca. Sem definição certificada, cada pessoa construía o seu próprio número, e ninguém sabia dizer qual era o número da empresa. Toda empresa grande que tem um idioma corporativo começou com alguém que resolveu uma única briga de número e mostrou o resultado na reunião seguinte.
+A mesma decepção já foi vivida com o self-service BI*: a promessa de deixar cada área montar a própria análise fracassou em boa parte das empresas por falta de letramento de dados — e, mais fundo, pela mesma falta que este capítulo ataca. Sem definição certificada, cada pessoa construía o seu próprio número, e ninguém sabia dizer qual era o número da empresa. Toda empresa grande que tem um idioma corporativo começou com alguém que resolveu uma única briga de número e mostrou o resultado na reunião seguinte.
 
 ## Por que os agentes precisam dela mais do que você?
 
@@ -827,11 +827,11 @@ A mesma decepção já foi vivida com o self-service BI: a promessa de deixar ca
 
 Porque o agente tem uma característica que o humano não tem: ele nunca pede esclarecimento. O humano sem definição para e pergunta; a máquina sem definição segue — e entrega o número com a mesma segurança com que entrega o certo. Na era do dashboard, uma definição errada gerava uma tela errada, que alguém eventualmente conferia. Na era do agente, a mesma definição errada é consultada mil vezes por dia, em três idiomas, sem que ninguém pare para perguntar.
 
-Foi exatamente por isso que a dbt Labs — a empresa que criou um dos padrões mais usados no mundo para organizar e testar código SQL de projetos de dados — publicou em 2025 um alerta direto: *Why your AI will fail without a semantic layer* ("por que sua IA vai falhar sem uma camada semântica"). O ponto dela é simples: agentes acertam muito mais quando leem entidades e cálculos já definidos por humanos, em vez de tentar adivinhar relações no meio de tabelas brutas. A camada semântica transforma um palpite estatístico em uma consulta governada. Não é teoria de fornecedor: a dbt chegou a abrir o motor da sua camada semântica, o MetricFlow, em código aberto — um sinal de que a indústria decidiu que isso é infraestrutura, não produto.
+Foi exatamente por isso que a dbt Labs — a empresa que criou um dos padrões mais usados no mundo para organizar e testar código SQL* de projetos de dados — publicou em 2025 um alerta direto: *Why your AI will fail without a semantic layer* ("por que sua IA vai falhar sem uma camada semântica"). O ponto dela é simples: agentes acertam muito mais quando leem entidades e cálculos já definidos por humanos, em vez de tentar adivinhar relações no meio de tabelas brutas. A camada semântica transforma um palpite estatístico em uma consulta governada. Não é teoria de fornecedor: a dbt chegou a abrir o motor da sua camada semântica, o MetricFlow, em código aberto — um sinal de que a indústria decidiu que isso é infraestrutura, não produto.
 
 As principais consultorias de tecnologia confirmaram essa virada de chave. A Gartner, nas previsões de dados e analytics para 2026, cravou que construir uma camada semântica universal deixou de ser projeto opcional e virou obrigação para quem lidera iniciativas de IA — e projetou que, até 2030, essa estrutura será tratada como infraestrutura crítica da empresa, no mesmo patamar de energia ou rede. Já a Forrester, em junho de 2026, definiu a camada semântica de próxima geração como um verdadeiro plano de controle: definições, fórmulas e regras de acesso centralizadas em um único ponto, para alimentar tanto o BI tradicional quanto os novos agentes.
 
-Os fabricantes de software correram atrás dessa demanda. A Microsoft passou a permitir que agentes construam e ajustem modelos semânticos no Power BI por comando de texto, e abriu um padrão técnico chamado MCP (Model Context Protocol) para que assistentes externos consultem suas métricas governadas com segurança. Na mesma linha, a ThoughtSpot lançou seu analista virtual, o Spotter, vendendo uma promessa que resume a dor de todo diretor financeiro: ele responde perguntas sobre dados governados, mostra cada passo do cálculo e "retorna o mesmo número toda vez". É discurso comercial de fornecedor, claro — mas mostra exatamente onde está o dinheiro do mercado.
+Os fabricantes de software correram atrás dessa demanda. A Microsoft passou a permitir que agentes construam e ajustem modelos semânticos no Power BI* por comando de texto, e abriu um padrão técnico chamado MCP* (Model Context Protocol) para que assistentes externos consultem suas métricas governadas com segurança. Na mesma linha, a ThoughtSpot lançou seu analista virtual, o Spotter, vendendo uma promessa que resume a dor de todo diretor financeiro: ele responde perguntas sobre dados governados, mostra cada passo do cálculo e "retorna o mesmo número toda vez". É discurso comercial de fornecedor, claro — mas mostra exatamente onde está o dinheiro do mercado.
 
 **A verdade inteira, para não pintar mais fácil do que é:** a camada única e universal ainda não existe. A própria Gartner registra que ela continua elusiva — a tendência de 2026 é a *camada semântica composta*, com várias camadas interoperando. O que não existe é consenso; o que existe é arquitetura. E arquitetura se constrói com método, não com promessa. Quem espera a ferramenta mágica que resolve tudo de uma vez vai esperar sentado — e a concorrência vai passar.
 
@@ -948,7 +948,7 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 
 ---
 
-Se o acordo sobre o número é o alicerce, o próximo capítulo é sobre o que acontece quando ele racha. O Capítulo 7 trata da confiança — e da alucinação analítica, o erro que chega bem-vestido.
+Se o acordo sobre o número é o alicerce, o próximo capítulo é sobre o que acontece quando ele racha. O Capítulo 7 trata da confiança — e da alucinação analítica*, o erro que chega bem-vestido.
 
 ## Referências
 
@@ -966,9 +966,9 @@ Se o acordo sobre o número é o alicerce, o próximo capítulo é sobre o que a
 
 ---
 
-# Capítulo 7 — Confiança e alucinação analítica
+# Capítulo 7 — Confiança e alucinação analítica*
 **Quanto você confia no número que a máquina te deu?**
-**OBJETIVO:** entender por que a confiança no número sempre foi frágil — e como a IA apenas aumentou a velocidade do estrago — e aplicar o protocolo de verificação de dez minutos antes de qualquer número entrar em reunião.
+**OBJETIVO:** entender por que a confiança no número sempre foi frágil — e como a IA apenas aumentou a velocidade do estrago — e aplicar o protocolo de verificação* de dez minutos antes de qualquer número entrar em reunião.
 
 ---
 
@@ -993,7 +993,7 @@ A terceira forma é a mais perigosa: a decisão tomada mesmo assim. Sem confian�
 
 ## A crise de confiança é anterior à IA
 ### A desconfiança nos números nasceu com a IA — ou só ficou mais rápida?
-Antes que alguém culpe a tecnologia pela desconfiança, olhe os números. A edição de 2025 do relatório da Precisely com a Drexel University — pesquisa anual publicada em setembro de 2024, com mais de 550 profissionais de dados e analytics — mostrou que **67% não confiam completamente** nos dados que usam para decidir — um salto em relação aos 55% do ano anterior. E apenas **12%** dizem que seus dados estão prontos para iniciativas de IA. Ou seja: a desconfiança já existia. O que a IA fez foi **aumentar a temperatura** — porque a produção ficou rápida, e erro rápido é erro em escala. Um relatório errado feito à mão demora; um relatório errado feito por agente se multiplica por cinquenta telas antes do café da manhã.
+Antes que alguém culpe a tecnologia pela desconfiança, olhe os números. A edição de 2025 do relatório da Precisely com a Drexel University — pesquisa anual publicada em setembro de 2024, com mais de 550 profissionais de dados e analytics — mostrou que **67% não confiam completamente** nos dados que usam para decidir — um salto em relação aos 55% do ano anterior. E apenas **12%** dizem que seus dados estão prontos para iniciativas de IA. Ou seja: a desconfiança já existia. O que a IA fez foi **aumentar a temperatura** — porque a produção ficou rápida, e erro rápido é erro em escala. Um relatório errado feito à mão demora; um relatório errado feito por agente* se multiplica por cinquenta telas antes do café da manhã.
 ---
 ## A alucinação analítica tem assinatura
 ### Como reconhecer uma alucinação analítica antes que ela vire decisão?
@@ -1007,7 +1007,7 @@ Diferente da alucinação de texto, que costuma ser absurda e fácil de detectar
 ---
 ## Os quatro sinais, com exemplo
 ### Como os quatro sinais da alucinação analítica aparecem no dia a dia?
-O sinal da **precisão suspeita** é o mais fácil de pegar. Um relatório diz que a ruptura subiu 23,7% — com uma casa decimal, numa métrica que nunca teve casa decimal na história da empresa. Número redondo demais e preciso demais ao mesmo tempo é assinatura de quem não sabe o que está medindo. O sinal da **resposta que muda** é o mais comum. A mesma pergunta sobre a margem, feita na segunda e na quinta, devolve 22,7% e 19,4%. A máquina não está mentindo: ela está escolhendo, a cada pergunta, uma entre várias definições possíveis — sem contar qual escolheu. Esse é o sintoma clássico da definição não certificada, que já vimos no Capítulo 6.
+O sinal da **precisão suspeita** é o mais fácil de pegar. Um relatório diz que a ruptura* subiu 23,7% — com uma casa decimal, numa métrica que nunca teve casa decimal na história da empresa. Número redondo demais e preciso demais ao mesmo tempo é assinatura de quem não sabe o que está medindo. O sinal da **resposta que muda** é o mais comum. A mesma pergunta sobre a margem, feita na segunda e na quinta, devolve 22,7% e 19,4%. A máquina não está mentindo: ela está escolhendo, a cada pergunta, uma entre várias definições possíveis — sem contar qual escolheu. Esse é o sintoma clássico da definição não certificada, que já vimos no Capítulo 6.
 
 O sinal da **fonte e frescor ausentes** é o mais ignorado. Ninguém sabe dizer quando o dado foi carregado, por qual processo, nem de que sistema ele veio. Um número sem linhagem não é um número: é uma opinião com formatação. O quarto sinal é o mais perigoso: a **plausibilidade excessiva**. O número confirma exatamente o que todos queriam ouvir.
 
@@ -1060,7 +1060,7 @@ Por isso eu não levava um número sem a definição, a fonte e o limite escrito
 *Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo? (na seção "A desconfiança nos números nasceu com a IA — ou só ficou mais rápida?")*
 *Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos? (na seção "Como os quatro sinais da alucinação analítica aparecem no dia a dia?")*
 *Pergunta para você: Por que "máquina não assina, você assina" muda a sua rotina de trabalho? (na seção "Se a máquina erra com confiança, o que continua sendo só seu?")*
-Se a confiança é o ativo, o próximo capítulo mostra o que a destrói em escala: o BI slop e a economia da atenção executiva. Confiança sem leitor é confiança guardada em gaveta.
+Se a confiança é o ativo, o próximo capítulo mostra o que a destrói em escala: o BI slop* e a economia da atenção executiva. Confiança sem leitor é confiança guardada em gaveta.
 ---
 ## Referências
 [1] Precisely + Drexel University LeBow College of Business. *Data Integrity Trends and Insights — 2025 Outlook*. 09/2024. precisely.com.
@@ -1070,7 +1070,7 @@ Se a confiança é o ativo, o próximo capítulo mostra o que a destrói em esca
 
 ---
 
-# Capítulo 8 — BI slop e a economia da atenção executiva
+# Capítulo 8 — BI slop* e a economia da atenção executiva
 
 **Quem vai ler o relatório que ninguém pediu?**
 
@@ -1092,7 +1092,7 @@ Você vai sair daqui com quatro movimentos para filtrar antes de publicar, um te
 
 ### Se o sinal está lá, por que ninguém o vê?
 
-Considere um gestor de uma rede de supermercados — pessoas reais, cena montada. Ele recebe quarenta "insights automáticos" por dia. Quarenta. Gerados por agentes, com gráfico, com texto, com recomendação padronizada. Ele abre um ou dois — os que conhece o remetente. O resto vai direto para a pasta de arquivamento. Certo dia, um desses quarenta trazia a informação que salvou o trimestre: uma ruptura silenciosa em duas regiões, detectada com três dias de antecedência. Ninguém leu. O sinal estava lá — afogado em trinta e nove outros.
+Considere um gestor de uma rede de supermercados — pessoas reais, cena montada. Ele recebe quarenta "insights automáticos" por dia. Quarenta. Gerados por agentes, com gráfico, com texto, com recomendação padronizada. Ele abre um ou dois — os que conhece o remetente. O resto vai direto para a pasta de arquivamento. Certo dia, um desses quarenta trazia a informação que salvou o trimestre: uma ruptura* silenciosa em duas regiões, detectada com três dias de antecedência. Ninguém leu. O sinal estava lá — afogado em trinta e nove outros.
 
 A resposta curta para a pergunta que abre o capítulo: o sinal não estava perdido, estava **enterrado**. Enterrar sinal em ruído deixou de ser descuido e virou rotina de produção. Em dezembro de 2025, o dicionário Merriam-Webster escolheu "slop" como a palavra do ano — definida como "conteúdo digital de baixa qualidade produzido geralmente em quantidade por meio de inteligência artificial". E sabe onde os próprios editores encontraram exemplo dessa praga? Nos relatos de trabalho: os "workslop reports" — relatórios gerados por IA que desperdiçam o tempo dos colegas. No nosso mundo, a praga merece nome próprio: **BI slop**. Lixo analítico. Volume com aparência de valor.
 
@@ -1152,7 +1152,7 @@ O primeiro é **filtrar antes de publicar**. Nem todo achado merece uma peça. P
 
 O segundo é **uma recomendação por peça**. Um relatório, uma ação. Se você precisa listar cinco recomendações, provavelmente não decidiu qual importa — e quem lê percebe.
 
-O terceiro é **começar pela Grande Ideia**. O leitor precisa ver a conclusão antes do método. Se o seu insight principal está no slide catorze, ele não existe: ninguém chega lá.
+O terceiro é **começar pela Grande Ideia***. O leitor precisa ver a conclusão antes do método. Se o seu insight principal está no slide catorze, ele não existe: ninguém chega lá.
 
 O quarto é o princípio do designer Dieter Rams, que deveria reger todo dashboard que você assina: "menos, mas melhor". Cada elemento na tela precisa justificar o espaço que ocupa — senão é decoração, e decoração rouba atenção do dado.
 
@@ -1235,7 +1235,7 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 
 ---
 
-Se a curadoria define o que merece atenção, a soberania define o que você pode publicar. O Capítulo 9 trata da regra do jogo — LGPD, GDPR e AI Act — e de por que ela protege a sua carreira em vez de atrapalhar.
+Se a curadoria define o que merece atenção, a soberania define o que você pode publicar. O Capítulo 9 trata da regra do jogo — LGPD*, GDPR* e AI Act* — e de por que ela protege a sua carreira em vez de atrapalhar.
 
 ---
 
@@ -1255,7 +1255,7 @@ Se a curadoria define o que merece atenção, a soberania define o que você pod
 
 ---
 
-# Capítulo 9 — Soberania de dados: LGPD, GDPR e AI Act
+# Capítulo 9 — Soberania de dados: LGPD*, GDPR* e AI Act*
 **O que pode subir na nuvem — e o que não pode sair da sua mesa?**
 **OBJETIVO:** saber o que a LGPD, a GDPR e o AI Act exigem de você no dia a dia — especialmente ao usar ferramentas de IA com dados da empresa — e transformar conformidade em vantagem profissional.
 
@@ -1277,16 +1277,16 @@ A cena é comum. Um analista precisa "só dar uma olhada rápida" numa base de c
 ---
 ## O que a lei brasileira diz, em português claro
 ### O que a LGPD exige, em português claro, de quem trata dados pessoais?
-A Lei Geral de Proteção de Dados (Lei 13.709/2018) funciona com três palavras que você deve decorar: **finalidade, adequação e necessidade.** Isso significa, na prática: você só trata um dado pessoal para uma finalidade específica e declarada, de forma adequada ao objetivo, e usando o mínimo necessário. Não existe "vamos subir tudo e ver o que aparece". Cada tratamento precisa de uma base legal — consentimento, execução de contrato, obrigação legal, legítimo interesse, entre outras — e a empresa precisa ser capaz de provar por que tratou aquele dado daquele jeito. Para operações de risco — como tratamento de dados em larga escala, que inclui boa parte das nossas bases comerciais — a lei prevê um **relatório de impacto à proteção de dados (RIPD)**, documentado pelo controlador e que a autoridade nacional (a ANPD) pode exigir a qualquer momento. O descumprimento tem consequência real: advertência, multa de até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração, publicidade da infração e até bloqueio da operação.
+A Lei Geral de Proteção de Dados (Lei 13.709/2018) funciona com três palavras que você deve decorar: **finalidade, adequação e necessidade.** Isso significa, na prática: você só trata um dado pessoal para uma finalidade específica e declarada, de forma adequada ao objetivo, e usando o mínimo necessário. Não existe "vamos subir tudo e ver o que aparece". Cada tratamento precisa de uma base legal — consentimento, execução de contrato, obrigação legal, legítimo interesse, entre outras — e a empresa precisa ser capaz de provar por que tratou aquele dado daquele jeito. Para operações de risco — como tratamento de dados em larga escala, que inclui boa parte das nossas bases comerciais — a lei prevê um **relatório de impacto à proteção de dados (RIPD*)**, documentado pelo controlador e que a autoridade nacional (a ANPD) pode exigir a qualquer momento. O descumprimento tem consequência real: advertência, multa de até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração, publicidade da infração e até bloqueio da operação.
 
 A regra de ouro, para o nosso dia a dia, é mais simples que qualquer jargão jurídico: **base comercial confidencial não sobe em ferramenta pública.** Ponto. Um aviso honesto, porque o livro trata de lei: o que você leu aqui é o mapa do terreno, não aconselhamento jurídico. Sanção, interpretação e exceção são decisões do jurídico e do encarregado de dados (DPO) da sua empresa — com a lei na mão, não com este livro.
 
 ---
 ## O AI Act mudou o calendário — e o RH está no meio
 ### O que mudou no calendário europeu — e por que o RH está no meio da história?
-Quem trabalha com dados precisa saber o que acontece na Europa, porque a lei de lá alcança quem processa dados de europeus — e porque ela define o padrão que o resto do mundo copia. O Regulamento Europeu de Inteligência Artificial (AI Act, 2024/1689) funciona por risco. As proibições — como reconhecimento emocional no trabalho — valem desde fevereiro de 2025. As **obrigações de transparência para conteúdo gerado por IA entraram em vigor em 2 de agosto de 2026**, sem adiamento. E as obrigações para sistemas de **alto risco** — entre eles, ferramentas de RH, recrutamento e avaliação de pessoas — foram adiadas pelo "Digital Omnibus" de 2026 para **2 de dezembro de 2027**.
+Quem trabalha com dados precisa saber o que acontece na Europa, porque a lei de lá alcança quem processa dados de europeus — e porque ela define o padrão que o resto do mundo copia. O Regulamento Europeu de Inteligência Artificial (AI Act, 2024/1689) funciona por risco. As proibições — como reconhecimento emocional no trabalho — valem desde fevereiro de 2025. As **obrigações de transparência para conteúdo gerado por IA entraram em vigor em 2 de agosto de 2026**, sem adiamento. E as obrigações para sistemas de **alto risco** — entre eles, ferramentas de RH, recrutamento e avaliação de pessoas — foram adiadas pelo "Digital Omnibus*" de 2026 para **2 de dezembro de 2027**.
 
-Por que isso importa para você, que trabalha com BI? Porque o BI corporativo está entrando justamente nessa zona de risco: painel que ranqueia pessoas, modelo que prevê desempenho, agente que triaga currículo. O profissional que entende a fronteira entre "análise de indicadores" e "decisão sobre pessoas" vai ser cada vez mais necessário — e cada vez mais protegido de substituição. E tem um detalhe que eu aprendo com quem vive lá: passar três meses em Portugal em 2026 me fez ver a GDPR "vivida" — não como texto, mas como comportamento. Páginas de consentimento, cuidado com cookies, conscientização das pessoas. A Europa não é mais rigorosa por gosto. É por experiência: ela já viu o custo de não ser.
+Por que isso importa para você, que trabalha com BI? Porque o BI corporativo está entrando justamente nessa zona de risco: painel que ranqueia pessoas, modelo que prevê desempenho, agente* que triaga currículo. O profissional que entende a fronteira entre "análise de indicadores" e "decisão sobre pessoas" vai ser cada vez mais necessário — e cada vez mais protegido de substituição. E tem um detalhe que eu aprendo com quem vive lá: passar três meses em Portugal em 2026 me fez ver a GDPR "vivida" — não como texto, mas como comportamento. Páginas de consentimento, cuidado com cookies, conscientização das pessoas. A Europa não é mais rigorosa por gosto. É por experiência: ela já viu o custo de não ser.
 
 ---
 ## O que a lei não proíbe — e o que ela exige
@@ -1301,9 +1301,9 @@ E há um detalhe que pega muita gente no dia a dia: reutilizar dado para outra f
 
 ## A soberania protege a sua carreira — e aqui está a prova
 ### Como a soberania de dados protege a sua carreira, e não só a empresa?
-Existe uma hipocrisia grande no mercado. As empresas proíbem subir dado confidencial em IA pública — e ao mesmo tempo mais de 90% delas convivem com "shadow AI": gente resolvendo trabalho real em ferramentas públicas, por conta própria. Um estudo do MIT encontrou exatamente isso. A Thomson Reuters, em seu relatório de 2026 sobre serviços profissionais, mostrou a outra face da mesma moeda: o uso organizacional de IA quase dobrou em um ano — mas apenas 18% das organizações medem o retorno, e 40% das firmas receberam de clientes ordens contraditórias sobre onde a IA pode ser usada. Uso sem medição é o sintoma; o profissional de BI é o remédio.
+Existe uma hipocrisia grande no mercado. As empresas proíbem subir dado confidencial em IA pública — e ao mesmo tempo mais de 90% delas convivem com "shadow AI*": gente resolvendo trabalho real em ferramentas públicas, por conta própria. Um estudo do MIT encontrou exatamente isso. A Thomson Reuters, em seu relatório de 2026 sobre serviços profissionais, mostrou a outra face da mesma moeda: o uso organizacional de IA quase dobrou em um ano — mas apenas 18% das organizações medem o retorno, e 40% das firmas receberam de clientes ordens contraditórias sobre onde a IA pode ser usada. Uso sem medição é o sintoma; o profissional de BI é o remédio.
 
-Onde a proibição existe e a alternativa governada não, a solução caseira vence. Onde existe alternativa governada — ambiente interno, dados sob controle, métricas certificadas —, o trabalho volta para casa. Esse ambiente tem um nome que você já conhece: **BI governado, com camada semântica, linhagem e qualidade (capítulos 6 e 7).** A lei não está apenas te restringindo. Ela está criando demanda por exatamente o que você sabe fazer: construir o caminho interno, seguro e auditável para a IA.
+Onde a proibição existe e a alternativa governada não, a solução caseira vence. Onde existe alternativa governada — ambiente interno, dados sob controle, métricas certificadas —, o trabalho volta para casa. Esse ambiente tem um nome que você já conhece: **BI governado, com camada semântica*, linhagem e qualidade (capítulos 6 e 7).** A lei não está apenas te restringindo. Ela está criando demanda por exatamente o que você sabe fazer: construir o caminho interno, seguro e auditável para a IA.
 
 ---
 ## O teste de trinta segundos antes de colar
@@ -1353,7 +1353,7 @@ Voltei enxergando a LGPD com outros olhos. Ela não é burocracia que atrasa a a
 
 *Pergunta para você: Que dados nunca devem ser colados em uma ferramenta pública de IA? (na seção "Qual é o teste de trinta segundos antes de colar um dado numa ferramenta de IA?")*
 
-Se a soberania é a regra do jogo, o próximo capítulo é sobre o jogador: o profissional que ninguém substitui barato. O Capítulo 10 desenha o seu perfil — do T ao Pente.
+Se a soberania é a regra do jogo, o próximo capítulo é sobre o jogador: o profissional que ninguém substitui barato. O Capítulo 10 desenha o seu perfil — do T ao Pente*.
 
 ---
 
@@ -1366,7 +1366,7 @@ Se a soberania é a regra do jogo, o próximo capítulo é sobre o jogador: o pr
 
 ---
 
-# Capítulo 10 — Do T ao Pente: o profissional que ninguém substitui barato
+# Capítulo 10 — Do T ao Pente*: o profissional que ninguém substitui barato
 **Quantas competências você precisa para ser insubstituível?**
 **OBJETIVO:** desenhar o seu perfil em pente — uma especialidade profunda e dentes complementares — e escolher os dentes certos sem se dispersar, sabendo o que o mercado está disposto a pagar por eles.
 
@@ -1384,7 +1384,7 @@ Você vai sair daqui sabendo como um dente se prova no pedido de um colega, e co
 ## O anúncio de vaga que resume o livro
 ### O que um anúncio de vaga revela sobre o profissional que o mercado procura?
 Leia comigo um anúncio de vaga — montado a partir de dezenas reais que circulam em 2026, com os nomes trocados:
-*"Analista de BI Sênior. Requisitos: SQL e modelagem dimensional; domínio do ciclo comercial (sell-in, sell-out, ruptura); experiência com agentes de IA aplicados a analytics; capacidade de comunicar recomendações à diretoria."*
+*"Analista de BI Sênior. Requisitos: SQL* e modelagem dimensional; domínio do ciclo comercial (sell-in, sell-out, ruptura*); experiência com agentes de IA aplicados a analytics; capacidade de comunicar recomendações à diretoria."*
 Repare na soma: técnica + negócio + máquina + narrativa. Não é uma vaga. É um **pente.** E é exatamente esse o profissional que este livro inteiro preparou. O conceito é antigo e você já o conhece do livro 1: o profissional em **T** — uma barra vertical de profundidade técnica e uma barra horizontal de conhecimento de negócio e comunicação. A ideia vem de longe (a referência mais antiga é de David Guest, em 1991, popularizada por Tim Brown, da IDEO) e funcionou por trinta anos. O problema é que, em 2026, a barra horizontal deixou de ser diferencial. Todo mundo tem alguma amplitude. O diferencial passou a ser o **pente:** uma especialidade principal profunda, com dois ou três dentes longos e complementares — imagem que o debate de carreira vem usando desde 2025 (o perfil "comb-shaped", em inglês) e que aqui eu adapto ao nosso contexto de BI.
 
 Uma ressalva para não parecer contradição com o capítulo 1: escassa e suficiente não são a mesma coisa. A barra horizontal continua sendo a mais escassa do mercado — o que mudou é que ela deixou de ser suficiente sozinha. Todo mundo tem um pouco; quase ninguém tem o bastante.
@@ -1397,8 +1397,8 @@ E tem uma evidência bonita de como a coisa funciona na prática. O Índice Econ
 ---
 ## Os três dentes que estão faltando na maioria dos pentes
 ### Quais são os três dentes que faltam na maioria dos perfis?
-**Dente 1 — inteligência comercial.** Não é "gostar de reunião". É falar a língua que a diretoria fala: margem, ruptura, cobertura, payback, mix (capítulo 5). Esse dente é o que transforma você de produtor de número em influenciador de decisão — e é o mais raro no mercado técnico.
-**Dente 2 — orquestração de agentes.** Não é "saber usar o ChatGPT". É montar fluxo: qual tarefa delega, com qual entrada verificada, com qual trava de segurança, com qual checagem de saída. É o capítulo 3 aplicado à sua rotina. E cada vez mais aparece em vaga.
+**Dente 1 — inteligência comercial.** Não é "gostar de reunião". É falar a língua que a diretoria fala: margem, ruptura, cobertura, payback*, mix (capítulo 5). Esse dente é o que transforma você de produtor de número em influenciador de decisão — e é o mais raro no mercado técnico.
+**Dente 2 — orquestração* de agentes.** Não é "saber usar o ChatGPT". É montar fluxo: qual tarefa delega, com qual entrada verificada, com qual trava de segurança, com qual checagem de saída. É o capítulo 3 aplicado à sua rotina. E cada vez mais aparece em vaga.
 **Dente 3 — narrativa executiva.** Uma frase que carrega ponto de vista, consequência e ação. O relatório pode ter cinquenta páginas; a decisão acontece na frase. Quem escreve a frase, pauta a reunião.
 A soma dos três com a sua barra vertical (modelagem, SQL, qualidade) é um perfil que a máquina não copia — porque máquina não tem domínio vivido, não responde por decisão e não senta na reunião.
 ---
@@ -1430,7 +1430,7 @@ Anos antes da Stanley Black & Decker, ainda na Newell Brands, quando meu primeir
 **Conexão com o capítulo:** meu primeiro dente nasceu antes da palavra "pente" existir. O livro só está te dando o nome do que você talvez já seja — para você decidir os próximos.
 ---
 ## Caso Ilustrativo (Hipotético)
-**O problema:** Dois analistas disputam a mesma vaga sênior de BI em uma empresa de bens de consumo. O primeiro é excelente tecnicamente: modela, otimiza, escreve SQL impecável — e entregou sempre o que pediram. O segundo também entrega, mas montou o dicionário de métricas da área, conversa toda semana com o comercial, roda dois agentes internos governados e escreve a Grande Ideia que abre a reunião de resultado.
+**O problema:** Dois analistas disputam a mesma vaga sênior de BI em uma empresa de bens de consumo. O primeiro é excelente tecnicamente: modela, otimiza, escreve SQL impecável — e entregou sempre o que pediram. O segundo também entrega, mas montou o dicionário de métricas da área, conversa toda semana com o comercial, roda dois agentes internos governados e escreve a Grande Ideia* que abre a reunião de resultado.
 **O erro:** o primeiro acha que a vaga se ganha no teste técnico. E ganha o teste técnico.
 **A virada:** a entrevista final é com o diretor comercial. A pergunta é: "quanto estamos perdendo de margem com ruptura na região Nordeste?" O primeiro analista promete um relatório em dois dias. O segundo responde em uma frase, com o número, a causa provável e a ação sugerida — porque aquele número já é certificado, ele já conversou com o regional e ele sabe onde o dado pode estar errado.
 **A lição:** o teste técnico comprova o primeiro dente. A decisão de contratação acontece nos outros três.
@@ -1454,7 +1454,7 @@ Anos antes da Stanley Black & Decker, ainda na Newell Brands, quando meu primeir
 - Eu escolhi no máximo dois dentes novos (sem dispersão)?
 ---
 ## Como responderia?
-*Pergunta para você: Qual é a diferença entre o perfil em T e o perfil em pente? (na seção "O que um anúncio de vaga revela sobre o profissional que o mercado procura?")*
+*Pergunta para você: Qual é a diferença entre o perfil em T* e o perfil em pente? (na seção "O que um anúncio de vaga revela sobre o profissional que o mercado procura?")*
 *Pergunta para você: Quais são os três dentes que o mercado está pagando para ter? (na seção "Quais são os três dentes que faltam na maioria dos perfis?")*
 *Pergunta para você: Como escolher um dente sem se dispersar — e como saber que ele está funcionando? (na seção "Como escolher os seus dentes sem virar um catálogo de cursos?")*
 Se o Capítulo 10 desenhou o profissional, o Capítulo 11 é o plano de noventa dias para chegar lá — começando na segunda-feira, com o que você já tem.
@@ -1466,7 +1466,7 @@ Se o Capítulo 10 desenhou o profissional, o Capítulo 11 é o plano de noventa 
 [4] Anthropic. *The Anthropic Economic Index* (57% de usos aumentativos; ~4% das ocupações com 75%+ das tarefas em IA; entrada por tarefas). 2025.
 [5] LinkedIn. *Skills on the Rise 2025* (letramento em IA no topo das habilidades em ascensão).
 [6] DataCamp. *The State of Data & AI Literacy 2025*.
-[7] Hassabis, Demis. Stanford GSB, 18/06/2026 ("combine as ferramentas com outro domínio no qual você já é especialista").
+[7] Hassabis, Demis. Stanford* GSB, 18/06/2026 ("combine as ferramentas com outro domínio no qual você já é especialista").
 [8] Relato do autor: atuação como ponte entre TI e negócio na SBD (descrito em *Desvendando o Mundo da Análise de Dados*, 2026).
 
 ---
@@ -1502,8 +1502,8 @@ A terceira é a pergunta incômoda: se você fizesse apenas um dos três movimen
 Sem diagnóstico, todo plano é ansiedade com cronograma. Quatro levantamentos, uma tarde cada:
 
 - **Inventário de tarefas.** Liste o que você faz na semana. Classifique cada item: "a máquina já absorve", "absorve com supervisão", "só humano faz". (Capítulo 3.)
-- **Teste de confiança.** Pegue três números que você consome ou produz e submeta ao protocolo de verificação de dez minutos. O que falhar é a sua fila de trabalho. (Capítulo 7.)
-- **Mapa de definições.** Para as três métricas que mais geram discussão, verifique se existe definição única, com dono, escrita. Onde não existir, você encontrou o primeiro tijolo da camada semântica. (Capítulo 6.)
+- **Teste de confiança.** Pegue três números que você consome ou produz e submeta ao protocolo de verificação* de dez minutos. O que falhar é a sua fila de trabalho. (Capítulo 7.)
+- **Mapa de definições.** Para as três métricas que mais geram discussão, verifique se existe definição única, com dono, escrita. Onde não existir, você encontrou o primeiro tijolo da camada semântica*. (Capítulo 6.)
 - **Raio-X de perfil.** Compare o seu currículo com dez anúncios da vaga que você quer em dois anos. Anote os dentes que faltam. (Capítulo 10.)
 
 No fim do mês, você tem algo que a maioria dos profissionais não tem: **um retrato honesto da sua posição no novo jogo.**
@@ -1519,12 +1519,12 @@ Agora a obra. Três entregas concretas:
 Nenhuma dessas entregas pede orçamento, ferramenta nova ou aprovação de comitê. Todas pedem a coisa mais rara do mercado: **critério.**
 
 ---
-## Movimento 3 (dias 61 a 90): construir amplitude e orquestração
+## Movimento 3 (dias 61 a 90): construir amplitude e orquestração*
 ### O que construir nos últimos trinta dias do ciclo?
 - **Uma conversa por semana com outra área.** Comercial, financeiro, supply, gente. Não para pedir dado — para entender o que os mantém acordados. Foi assim que nasceu o Business Review na minha carreira: de conversa, não de sistema.
 - **Um termo de negócio novo por semana**, anotado, usado em reunião até soar natural. Em um trimestre, você fala outra língua.
-- **Um agente interno governado:** escolha UMA tarefa repetitiva sua e monte um fluxo com entrada verificada, saída auditada e trava de segurança. Dentro do perímetro aprovado pela sua empresa. (Capítulo 9.)
-- **Uma Grande Ideia por análise:** a partir de agora, nenhuma entrega sua sai sem a frase que carrega ponto de vista, consequência e ação. (Capítulo 5.)
+- **Um agente* interno governado:** escolha UMA tarefa repetitiva sua e monte um fluxo com entrada verificada, saída auditada e trava de segurança. Dentro do perímetro aprovado pela sua empresa. (Capítulo 9.)
+- **Uma Grande Ideia* por análise:** a partir de agora, nenhuma entrega sua sai sem a frase que carrega ponto de vista, consequência e ação. (Capítulo 5.)
 
 ---
 ## O plano não sobrevive ao primeiro mês sem proteção
@@ -1542,7 +1542,7 @@ Planos sem medida viram boa intenção com data. Quatro indicadores, todos cont�
 - **Definições certificadas vivas** (meta: as 3 que mais geram briga).
 - **Ações geradas:** quantas recomendações suas viraram decisão com dono e prazo no trimestre.
 - **Tempo de "me traz":** quando o pedido repetitivo deixar de existir, você recuperou horas — invista essas horas em análise, não em mais relatório.
-E um indicador de mercado, que você acompanha por fora: vagas na sua região exigindo o seu novo perfil. Quando o anúncio de vaga descrever o seu pente, o jogo virou a seu favor.
+E um indicador de mercado, que você acompanha por fora: vagas na sua região exigindo o seu novo perfil. Quando o anúncio de vaga descrever o seu pente*, o jogo virou a seu favor.
 ---
 ## E se, apesar de tudo, você for substituído?
 ### E se, apesar de tudo, você for substituído amanhã?
@@ -1615,7 +1615,7 @@ Se o plano de noventa dias é o mapa, o Capítulo Final é o compromisso — o q
 [5] Anthropic. *The Anthropic Economic Index* (a IA entra por tarefas, não por cargos).
 [6] dbt Labs. *Why your AI will fail without a semantic layer*. 2025.
 [7] Precisely + Drexel University LeBow. *Data Integrity Trends and Insights — 2025 Outlook*. 2024.
-[8] Hassabis, Demis. Stanford GSB, 18/06/2026.
+[8] Hassabis, Demis. Stanford* GSB, 18/06/2026.
 [9] Relato do autor: convite para atuar na América Latina após o primeiro BI, em 2013.
 
 ---
@@ -1643,7 +1643,7 @@ Vou ser direto, porque você merece: este livro não pode tornar você insubstit
 ## Os quatro passos da prática
 ### Quais são os quatro passos que transformam leitura em prática?
 - **Revise com o próprio trabalho.** Não releia o livro de cabo a rabo. Pegue um relatório real seu e passe cada capítulo por ele: onde está o contexto (5), a definição (6), a verificação (7), a curadoria (8), a frase (10). O livro não é conteúdo — é um checklist disfarçado de leitura.
-- **Aplique uma vez, pequeno.** Uma métrica certificada. Um protocolo de dez minutos. Uma conversa fora do seu time. Uma Grande Ideia. Pequeno é a palavra: o que é pequeno sobrevive à rotina; o que é grande morre na terceira semana.
+- **Aplique uma vez, pequeno.** Uma métrica certificada. Um protocolo de dez minutos. Uma conversa fora do seu time. Uma Grande Ideia*. Pequeno é a palavra: o que é pequeno sobrevive à rotina; o que é grande morre na terceira semana.
 - **Ensine alguém.** A melhor forma de saber se você entendeu é tentar explicar para um colega em cinco minutos. Se você não consegue, o conceito não é seu ainda — é do livro. Ensinar também é o atalho mais rápido para a barra horizontal: quem ensina, conversa.
 - **Meça e repita.** Os quatro indicadores do capítulo 11 — números auditados, definições vivas, ações geradas, tempo de "me traz". Meça por noventa dias. O que não é medido volta ao estado anterior sem avisar.
 ---
@@ -1656,7 +1656,7 @@ Existe uma diferença entre ler e praticar, e ela tem data de validade. O que vo
 A regra que torna isso concreto: nada entra na sua rotina sem um consumidor.
 
 - **Uma definição de métrica** sem painel apontando para ela é documento.
-- **Um protocolo de verificação** sem reunião onde ele roda é teoria.
+- **Um protocolo de verificação*** sem reunião onde ele roda é teoria.
 - **Uma conversa com outra área** sem pergunta preparada é café.
 
 E a prática tem um inimigo específico, que mora na sua própria cabeça: a sensação de que poderia estar fazendo algo mais avançado. Não podia. O avançado sem fundamento é o que este livro inteiro tentou desesperadamente evitar. A prática do básico bem-feito é o que sobra quando a euforia passa.
@@ -1674,8 +1674,8 @@ Se você quer ler além deste livro, comece pelos clássicos que sobreviveram a 
 - Rams, Dieter. *Less but Better*. Gestalten, 2020.
 - Duarte, Nancy. *Resonate*. Wiley, 2010.
 **O mercado se movendo (leia em seguida, e assine os boletins):**
-- Fórum Econômico Mundial. *The Future of Jobs Report* (anual).
-- Challenger, Gray & Christmas. Relatório mensal de cortes de emprego.
+- Fórum Econômico Mundial*. *The Future of Jobs Report* (anual).
+- Challenger*, Gray & Christmas. Relatório mensal de cortes de emprego.
 - Precisely + Drexel LeBow. *Data Integrity Trends and Insights* (anual).
 - MIT (NANDA). *The GenAI Divide: State of AI in Business* (2025).
 - PwC. *Barômetro de Empregos de IA* (anual, com edição Brasil).
@@ -1690,7 +1690,7 @@ Uma hora por semana basta. Sugestão de rotina: segunda-feira, trinta minutos �
 
 A rotina tem três paradas fixas, e a primeira é a fonte primária: um relatório, um ensaio, uma declaração na origem, lida com a pergunta "o que isso muda na minha mesa?" no lugar de "o que isso significa para o mundo?". Resumo de rede social não é fonte — é eco. A segunda parada é a sua própria empresa: o que a sua diretoria está pedindo, o que o RH está contratando, o que o time ao lado está resolvendo. O único mercado que paga o seu salário é o que você frequenta, e ele emite sinais muito antes de qualquer relatório.
 
-A terceira parada é a conversa fora do seu time: uma por semana, meia hora, com alguém de outra área. É de lá que sai o vocabulário que abre porta, o problema que você não sabia que existia e, de vez em quando, o próximo dente do seu pente. Meia hora de leitura por semana, uma conversa por semana, e você está mais informado que a maioria do mercado — sem ter virado refém de notícia.
+A terceira parada é a conversa fora do seu time: uma por semana, meia hora, com alguém de outra área. É de lá que sai o vocabulário que abre porta, o problema que você não sabia que existia e, de vez em quando, o próximo dente do seu pente*. Meia hora de leitura por semana, uma conversa por semana, e você está mais informado que a maioria do mercado — sem ter virado refém de notícia.
 ---
 ## Da Minha Trajetória
 **O MANUAL QUE EU GOSTARIA DE TER LIDO**
@@ -1872,4 +1872,4 @@ Termos marcados com asterisco (*) ao longo do livro, explicados em português cl
 
 # Sobre o Autor
 
-José Cabral é coordenador de Inteligência Comercial, com mais de dez anos dedicados a BI e Analytics e uma trajetória que começou nas operações comerciais — Bristol-Myers Squibb (2005-2006) e Kimberly-Clark (2006-2012), analisando sell-in e sell-out em vendas B2B. Na Newell Brands (2012-2017), foi analista de BI LATAM e de marketing de canal; na Stanley Black & Decker (2017-2025), percorreu três funções — analista de BI sênior/pleno, coordenador de BI e inteligência de mercado e coordenador de BI, Analytics e Data Delivery —, implementando o Power BI corporativo, criando o Daily Sales, conduzindo a migração para o SAP S/4HANA e desenvolvendo o Sales Cockpit para mais de 400 representantes, sempre conectado a equipes globais nos EUA, na Índia e na América Latina. Seu trabalho devolveu cerca de 50 horas semanais à análise e ajudou a recuperar mais de 1.500 clientes por ano. É graduado em Gestão de Marketing (UNIP), tem extensão executiva em Big Data e Information Technology (FIA), cursa pós-graduação em Marketing Digital e E-commerce (Master D, Coimbra) e é autor de *Desvendando o Mundo da Análise de Dados* (2026).
+José Cabral é coordenador de Inteligência Comercial, com mais de dez anos dedicados a BI e Analytics e uma trajetória que começou nas operações comerciais — Bristol-Myers Squibb (2005-2006) e Kimberly-Clark (2006-2012), analisando sell-in e sell-out em vendas B2B. Na Newell Brands (2012-2017), foi analista de BI LATAM e de marketing de canal; na Stanley Black & Decker (2017-2025), percorreu três funções — analista de BI sênior/pleno, coordenador de BI e inteligência de mercado e coordenador de BI, Analytics e Data Delivery —, implementando o Power BI* corporativo, criando o Daily Sales, conduzindo a migração para o SAP S/4HANA e desenvolvendo o Sales Cockpit para mais de 400 representantes, sempre conectado a equipes globais nos EUA, na Índia e na América Latina. Seu trabalho devolveu cerca de 50 horas semanais à análise e ajudou a recuperar mais de 1.500 clientes por ano. É graduado em Gestão de Marketing (UNIP), tem extensão executiva em Big Data e Information Technology (FIA), cursa pós-graduação em Marketing Digital e E-commerce (Master D, Coimbra) e é autor de *Desvendando o Mundo da Análise de Dados* (2026).
