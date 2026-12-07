@@ -12,6 +12,8 @@ import {
   Target,
   type LucideIcon,
 } from "lucide-react";
+import { useState } from "react";
+import { ChevronDown, ChevronRight } from "lucide-react";
 import type { BoxCategory, BookBlock, GlossaryEntry } from "@/data/types";
 import { cn } from "@/lib/utils";
 import { RichText } from "./RichText";
@@ -114,6 +116,10 @@ export function BoxCard({ block, glossary, checked, onToggleCheck, onOpenGlossar
   const isCompact = block.category === "referencias";
   const isQuote = block.category === "citacao";
 
+  const isRefs = isCompact;
+  const [refsAberto, setRefsAberto] = useState(false);
+  const numFontes = block.rows.filter((r) => /^\s*\[\d+\]/.test(r)).length || block.rows.length;
+
   if (isQuote) {
     return (
       <blockquote
@@ -135,20 +141,70 @@ export function BoxCard({ block, glossary, checked, onToggleCheck, onOpenGlossar
         cat.accent,
       )}
     >
-      <header className="flex items-start gap-3 border-b border-border/70 px-5 py-3.5">
-        <span className={cn("mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-md", cat.chip)}>
-          <Icon className="h-4 w-4" />
-        </span>
-        <div className="min-w-0">
-          <h4 className="text-sm font-bold uppercase tracking-wide" style={{ color: "var(--card-foreground)" }}>
-            {block.title}
-          </h4>
-          {block.subtitle && (
-            <p className={cn("text-xs font-medium", cat.ring)}>{block.subtitle}</p>
+      <header
+          className={cn(
+            "flex items-start gap-3 px-5 py-3.5",
+            !isRefs && "border-b border-border/70",
+            isRefs && "cursor-pointer select-none transition-colors duration-300 ease-out hover:bg-accent/40",
           )}
-        </div>
-      </header>
-      <div className={cn("px-5 py-4", isCompact ? "space-y-1.5" : "space-y-3")}>
+          onClick={isRefs ? () => setRefsAberto((v) => !v) : undefined}
+          onKeyDown={
+            isRefs
+              ? (e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    setRefsAberto((v) => !v);
+                  }
+                }
+              : undefined
+          }
+          role={isRefs ? "button" : undefined}
+          tabIndex={isRefs ? 0 : undefined}
+          aria-expanded={isRefs ? refsAberto : undefined}
+        >
+          <span className={cn("mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-md", cat.chip)}>
+            <Icon className="h-4 w-4" />
+          </span>
+          <div className="min-w-0 flex-1">
+            <h4
+              className={cn(
+                "text-sm font-bold uppercase tracking-wide",
+                isRefs && "flex items-center gap-1.5",
+              )}
+              style={{ color: "var(--card-foreground)" }}
+            >
+              {isRefs ? (
+                <>
+                  {refsAberto ? (
+                    <ChevronDown className="h-4 w-4 shrink-0 text-muted-foreground" />
+                  ) : (
+                    <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" />
+                  )}
+                  <span>
+                    {block.title} ({numFontes} {numFontes === 1 ? "fonte" : "fontes"})
+                  </span>
+                </>
+              ) : (
+                block.title
+              )}
+            </h4>
+            {block.subtitle && (
+              <p className={cn("text-xs font-medium", cat.ring)}>{block.subtitle}</p>
+            )}
+            {isRefs && !refsAberto && (
+              <p className="mt-0.5 text-xs text-muted-foreground">
+                Toque para expandir ou recolher as fontes deste capítulo
+              </p>
+            )}
+          </div>
+        </header>
+      <div
+          className={cn(
+            "grid transition-all duration-300 ease-out",
+            isRefs && !refsAberto && "hidden",
+            isCompact ? "space-y-1.5" : "space-y-3",
+          )}
+        >
         {block.rows.map((row, i) => (
           <div key={i} className={cn("flex gap-2.5", isCompact && "items-start")}>
             {!isCompact && (

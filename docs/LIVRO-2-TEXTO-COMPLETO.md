@@ -1470,7 +1470,7 @@ O plano sem prática vira mais um PDF na sua pasta. O Capítulo Final fecha com 
 [6] dbt Labs. *Why your AI will fail without a semantic layer*. 2025.
 [7] Precisely + Drexel University LeBow. *Data Integrity Trends and Insights — 2025 Outlook*. 2024.
 [8] Hassabis, Demis. Stanford GSB, 18/06/2026.
-[9] Relato do autor: convite para atuar na América Latina após o primeiro BI, em 2013.
+[9] Relato do autor: planilha de amostras de produto na Kimberly-Clark, quando ainda era assistente (descrito em *Desvendando o Mundo da Análise de Dados*, 2026).
 
 ---
 
