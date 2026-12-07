@@ -19,13 +19,15 @@ Observações para o revisor:
 
 **E se eu for o próximo?**
 
-São 20h45 de uma quinta-feira de setembro de 2026. Você é um analista de BI de 41 anos chamado Ernesto e ainda está no escritório. Não porque tem trabalho atrasado, nem porque está empolgado com o seu próximo projeto. Mas porque, duas horas antes, leu no celular uma notícia sobre demissões em massa na empresa onde trabalha — uma gigante de tecnologia. Você olha para o dashboard aberto na tela. Levou três semanas para construí-lo; apresentou para a diretoria e eles adoraram. Ainda assim, pela primeira vez em dezesseis anos de carreira, uma pergunta atravessa a sua cabeça com uma clareza incômoda: e se você for o próximo? O que mais o perturbou foi a justificativa oficial usada pela empresa. Pois é: se você pensou que a culpa caiu sobre a Inteligência Artificial, acertou.
+São 20h45 de uma quinta-feira de setembro de 2026. Você é um analista de BI de 41 anos chamado Ernesto e ainda está no escritório. Não porque tem trabalho atrasado, nem porque está empolgado com o seu próximo projeto. Mas porque, duas horas antes, leu no celular uma notícia sobre demissões em massa na empresa onde trabalha — uma gigante de tecnologia. Você olha para o dashboard aberto na tela. Levou três semanas para construí-lo; apresentou para a diretoria e eles adoraram. Ainda assim, pela primeira vez em dezesseis anos de carreira, uma pergunta atravessa a sua cabeça com uma clareza incômoda: *e se você for o próximo?* O que mais o perturbou foi a justificativa oficial usada pela empresa. Pois é: se você pensou que a culpa caiu sobre a Inteligência Artificial, acertou. **O Ernesto é um personagem, mas o frio na barriga dele é real.**
 
-Você não está sozinho nessa. Na verdade, há milhares de profissionais vivendo exatamente esse dilema e perdendo seus empregos pelo mesmo motivo: a Inteligência Artificial (IA). Não precisamos escolher um lado nessa história — o cenário vai mudar de qualquer maneira, e a forma como você enxerga essa transformação depende diretamente da cadeira em que está sentado. Se você está em um escritório confortável ou trabalhando em home office com estabilidade, talvez tudo isso soe menos ameaçador. Mas se você já foi atingido por um lay-off ou por um corte sem explicação clara, sabe exatamente o peso dessa sensação.
+Você não está sozinho nessa. Na verdade, há milhares de profissionais vivendo exatamente esse dilema e perdendo seus empregos pelo mesmo motivo: a Inteligência Artificial (IA).
+
+E não precisamos escolher um lado nessa história — o cenário vai mudar de qualquer maneira, e a forma como você enxerga essa transformação depende diretamente da cadeira em que está sentado. Se você está em um escritório confortável ou trabalhando em home office com estabilidade, talvez tudo isso soe menos ameaçador. Mas se já foi atingido por um lay-off ou por um corte sem explicação clara, sabe exatamente o peso dessa sensação.
 
 A vida não para, e você precisa encarar o fato de que está atravessando uma virada histórica. Você já presenciou outras revoluções tecnológicas, mas esta chegou rápido demais e pegou quase todo mundo de surpresa. Ao longo desta leitura, vamos separar o que é ruído do que é fato — e o que é pura ficção.
 
-Uma pergunta, porém, fica no ar: por que esse medo apareceu justo agora?
+Uma pergunta, porém, fica no ar: **por que esse medo apareceu justo agora?**
 
 Deixe-me contar o que aconteceu comigo há cerca de um ano, porque eu também senti na pele essa instabilidade, esse medo e a incerteza sobre o dia de amanhã.
 
