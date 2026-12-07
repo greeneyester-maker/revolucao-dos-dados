@@ -94,12 +94,12 @@ Ordem fixa dos componentes, do início ao fim:
 6. **Parágrafos** — texto corrido, sem numeração na margem (removida em 05/12/2026 — as recapitulações citam seções)
 7. **Resposta curta** no primeiro parágrafo de cada bloco ("A resposta curta para a pergunta que abre…")
 8. **Da Minha Trajetória** — memória real e inédita + `Conexão com o capítulo:`
-9. **Caso Ilustrativo (Hipotético)** — O problema / O erro / A virada / A lição
-10. **IA em Ação** — 3 aplicações + 1 `Limite crítico`
-11. **Na prática** — Cenário / O que fazer (3 passos em bullet) / Checagem rápida (2 perguntas de Sim/Não)
-12. **Como responderia?** — 3 recapitulações em lista, cada uma citando a seção onde a resposta está
-13. **Ponte** — seção `## O que vamos ver no próximo capítulo?` com o resumo do que vem (menos no Capítulo Final)
-14. **Referências** — fontes numeradas com data e link
+9. **IA em Ação** — 4 itens (rótulo em negrito + aplicação prática), sempre com `Limite crítico`
+10. **Como responderia?** — 3 recapitulações em lista, cada uma citando a seção onde a resposta está
+11. **Ponte** — seção `## O que vamos ver no próximo capítulo?` com 3–4 linhas (menos no Capítulo Final)
+12. **Referências** — fontes numeradas com data e link
+
+**Quadros extintos em 07/12/2026:** `Na prática` e `Caso Ilustrativo (Hipotético)` foram removidos de todos os capítulos. As notas de rodapé saíram (`notes: []`) e o asterisco de glossário não é mais exibido — o termo fica sublinhado em verde com tooltip.
 
 ### Regras editoriais fixas (não quebrar)
 
@@ -246,7 +246,7 @@ livro 2 e uma cópia vai em `site-livro-2/docs/` (versionada no GitHub).*
 
 ---
 
-## 10. O QUE MUDOU NA ÚLTIMA RODADA (07/12/2026, commit `472070a`)
+## 10. O QUE MUDOU NA ÚLTIMA RODADA (07/12/2026, commit `869742f` e seguintes)
 
 - **Prefácio reescrito pelo autor** e revisão de voz: a cena de abertura agora é em **2ª
   pessoa** — o leitor *é* o Ernesto ("Você é um analista de BI de 41 anos chamado Ernesto...").

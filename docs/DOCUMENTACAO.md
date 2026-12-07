@@ -63,20 +63,21 @@ Cada capítulo segue esta anatomia, nesta ordem:
 | 6 | **Parágrafos** | texto corrido, sem numeração na margem (removida em 06/12/2026) |
 | 7 | **Resposta curta** | o primeiro parágrafo de cada bloco começa com "A resposta curta para a pergunta que abre..." |
 | 8 | **Da Minha Trajetória** | memória real e inédita + `Conexão com o capítulo:` |
-| 9 | **Caso Ilustrativo (Hipotético)** | O problema / O erro / A virada / A lição |
-| 10 | **IA em Ação** | 3 aplicações + 1 `Limite crítico` |
-| 11 | **Na prática** | Cenário / O que fazer (3 passos) / Checagem rápida (2 perguntas) |
-| 12 | **Como responderia?** | 3 perguntas de recapitulação, cada uma citando a seção onde a resposta está |
-| 13 | **Referências** | fontes numeradas + data |
+| 9 | **IA em Ação** | 4 itens (rótulo em negrito + aplicação prática concreta), sempre fechando com `Limite crítico` |
+| 10 | **Como responderia?** | 3 perguntas de recapitulação, cada uma citando a seção onde a resposta está |
+| 11 | **O que vamos ver no próximo capítulo?** | seção `## ` com 3–4 linhas ligando a dor resolvida ao gancho do próximo |
+| 12 | **Referências** | fontes numeradas + data |
 
 **Regras editoriais fixas:**
 - Parágrafos densos e completos (unidade de pensamento, sem picotar frases soltas).
-- Só leva asterisco o termo que **um leitor de fora da área** teria dificuldade de entender. Lista em `termos.py`; verbetes em `13-glossario.md`.
+- Quadros removidos em 07/12/2026 (decisão do autor): **"Na prática"** e **"Caso Ilustrativo (Hipotético)"** não existem mais. As explicações conceituais e os relatos reais permanecem no corpo do texto.
+- **Sem asteriscos de glossário no texto:** os termos ficam sublinhados em verde com tooltip (a marcação `*` continua no `bookData` apenas para o componente; a exibição omite o asterisco). Notas de rodapé foram removidas (`notes: []`).
 - Empresas levam etiqueta (tooltip) via `empresas.py`.
-- Nenhum fato sem fonte no dossiê. Casos ilustrativos são ficção marcada. Relatos do autor são reais.
+- Nenhum fato sem fonte no dossiê. Relatos do autor são reais; casos hipotéticos, quando aparecem no corpo, estão marcados no texto.
 - Ernesto aparece no prefácio e no fechamento do Capítulo Final. No prefácio, a cena de abertura é escrita na **2ª pessoa** — o leitor *é* o Ernesto.
-- Gancho de transição: cada capítulo fecha com "O que vamos ver no próximo capítulo?" (seção `## `) ou frase-ponte antes das Referências.
-- Nomenclatura: sempre **"capítulo"** (nunca "estudo"). O Capítulo Final é "Aprenda Mais: Da leitura à prática".
+- Gancho de transição: cada capítulo fecha com a seção "O que vamos ver no próximo capítulo?" (resumo de 3–4 linhas).
+- Nomenclatura: sempre **"capítulo"** (nunca "estudo"). O último é **"Capítulo Final — Aprenda mais: da leitura à prática"**, e fecha com o convite ao podcast e aoapoio voluntário.
+- Botões têm micro-animação: `transition-all duration-300 ease-out hover:scale-[1.02] active:scale-[0.98]` (`src/components/ui/button.tsx`).
 
 ---
 
