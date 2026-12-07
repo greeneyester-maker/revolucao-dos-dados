@@ -73,10 +73,7 @@ export const CHAPTER_AUDIO: Record<string, ChapterAudioEntry> = {
     resumo: `${BASE}audios/resumo_revolucao_dados_cap11.m4a`,
     podcast: `${BASE}audios/podcast_revolucao_dados_cap11.m4a`,
   },
-  "aprenda-mais": {
-    resumo: `${BASE}audios/resumo_revolucao_dados_cap12_final.m4a`,
-    podcast: `${BASE}audios/podcast_revolucao_dados_cap12_final.m4a`,
-  },
+  // Capítulo Final (Aprenda Mais): sem áudio — decisão do autor.
 };
 
 /** Legenda de apoio exibida abaixo do seletor de faixas. */
