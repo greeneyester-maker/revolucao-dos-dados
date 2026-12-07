@@ -171,8 +171,13 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 
 ---
 
-Se o acordo sobre o número é o alicerce, o próximo capítulo é sobre o que acontece quando ele racha. O Capítulo 7 trata da confiança — e da alucinação analítica, o erro que chega bem-vestido.
 
+
+---
+
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 7 trata da confiança: a alucinação analítica — o erro que chega bem-vestido — e o protocolo de verificação que separa número de chute.
 ## Referências
 
 [1] dbt Labs. *Why your AI will fail without a semantic layer*; *Announcing open source MetricFlow*. 2025. getdbt.com/blog.

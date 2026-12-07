@@ -20,7 +20,9 @@ A cena é comum. Um analista precisa "só dar uma olhada rápida" numa base de c
 ---
 ## O que a lei brasileira diz, em português claro
 ### O que a LGPD exige, em português claro, de quem trata dados pessoais?
-A Lei Geral de Proteção de Dados (Lei 13.709/2018) funciona com três palavras que você deve decorar: **finalidade, adequação e necessidade.** Isso significa, na prática: você só trata um dado pessoal para uma finalidade específica e declarada, de forma adequada ao objetivo, e usando o mínimo necessário. Não existe "vamos subir tudo e ver o que aparece". Cada tratamento precisa de uma base legal — consentimento, execução de contrato, obrigação legal, legítimo interesse, entre outras — e a empresa precisa ser capaz de provar por que tratou aquele dado daquele jeito. Para operações de risco — como tratamento de dados em larga escala, que inclui boa parte das nossas bases comerciais — a lei prevê um **relatório de impacto à proteção de dados (RIPD)**, documentado pelo controlador e que a autoridade nacional (a ANPD) pode exigir a qualquer momento. O descumprimento tem consequência real: advertência, multa de até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração, publicidade da infração e até bloqueio da operação.
+A Lei Geral de Proteção de Dados (Lei 13.709/2018) funciona com três palavras que você deve decorar: **finalidade, adequação e necessidade.** Isso significa, na prática: você só trata um dado pessoal para uma finalidade específica e declarada, de forma adequada ao objetivo, e usando o mínimo necessário. Não existe "vamos subir tudo e ver o que aparece". Cada tratamento precisa de uma base legal — consentimento, execução de contrato, obrigação legal, legítimo interesse, entre outras — e a empresa precisa ser capaz de provar por que tratou aquele dado daquele jeito. Para operações de risco — como tratamento de dados em larga escala, que inclui boa parte das nossas bases comerciais — a lei prevê um **relatório de impacto à proteção de dados (RIPD)**, documentado pelo controlador e que a autoridade nacional (a ANPD) pode exigir a qualquer momento.
+
+O descumprimento tem consequência real: advertência, multa de até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração, publicidade da infração e até bloqueio da operação.
 
 A regra de ouro, para o nosso dia a dia, é mais simples que qualquer jargão jurídico: **base comercial confidencial não sobe em ferramenta pública.** Ponto. Um aviso honesto, porque o livro trata de lei: o que você leu aqui é o mapa do terreno, não aconselhamento jurídico. Sanção, interpretação e exceção são decisões do jurídico e do encarregado de dados (DPO) da sua empresa — com a lei na mão, não com este livro.
 
@@ -96,10 +98,15 @@ Voltei enxergando a LGPD com outros olhos. Ela não é burocracia que atrasa a a
 
 *Pergunta para você: Que dados nunca devem ser colados em uma ferramenta pública de IA? (na seção "Qual é o teste de trinta segundos antes de colar um dado numa ferramenta de IA?")*
 
-Se a soberania é a regra do jogo, o próximo capítulo é sobre o jogador: o profissional que ninguém substitui barato. O Capítulo 10 desenha o seu perfil — do T ao Pente.
 
 ---
 
+
+---
+
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 10 desenha o profissional que ninguém substitui barato: do perfil em T ao perfil em pente.
 ## Referências
 [1] Brasil. Lei 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados). planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm.
 [2] União Europeia. Regulation (EU) 2024/1689 (AI Act); Regulation (EU) 2026/1744 (Digital Omnibus on AI — adia as obrigações de alto risco de 02/08/2026 para 02/12/2027; transparência do Artigo 50 em vigor desde 02/08/2026). artificialintelligenceact.eu; whitecase.com.

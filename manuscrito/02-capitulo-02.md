@@ -56,15 +56,22 @@ Por que isso importa para você? Porque desmonta a pressa. Se um dos maiores cie
 ---
 ## A mesa cresceu
 ### Se a mesa tinha seis, por que agora ela tem doze — e o que as cadeiras novas acrescentam?
-A mesa dos seis é de 2025. Desde então, outras vozes entraram na conversa — e algumas delas dizem coisas que nenhum dos seis disse.
+A mesa dos seis é de 2025. Desde então, novas vozes puxaram cadeira para essa conversa — e algumas delas dizem em voz alta o que nenhum dos seis primeiros teve coragem de dizer.
+De um lado sentaram os pesquisadores de risco, trazendo a conta do que pode dar errado quando a velocidade passa à frente do controle:
+Jaan Tallinn, investidor que financiou a Anthropic e o Google DeepMind mas alerta que ambos podem nos destruir, estima a chance de catástrofe em quase 70% e define a corrida atual como uma roleta russa com o planeta.
+Stuart Russell, de Berkeley e coautor do principal livro-texto de IA, é ainda mais seco: não vê futuro para seres humanos ao lado de uma superinteligência insegura.
+Nate Soares, do MIRI, trouxe um fato concreto sobre opacidade: uma empresa de avaliação independente escreveu sessenta páginas sobre a Anthropic — e a própria Anthropic impediu a publicação.
+Roman Yampolskiy, cientista que cunhou o termo AI safety em 2010, projeta um cenário extremo: em cinco anos, o desemprego pode chegar a 99%, e 60% das funções já poderiam ser substituídas hoje com os modelos existentes.
+Do outro lado da mesa está a conta econômica — menos sobre fim do mundo e mais sobre o que acontece com o seu salário e com o caixa das empresas:
+Shane Legg, cofundador do DeepMind e criador do termo AGI, revisou em novembro de 2026 uma previsão que mantinha desde 2009: agora vê mais de 50% de chance de surgir uma "AGI mínima" — capaz de fazer o que uma pessoa típica faz — antes de 2028. O ensaio econômico do instituto que ele dirige resume a tese deste livro: quem tiver suas habilidades igualadas pela IA terá o salário puxado para baixo, em direção ao custo do computador; já especialistas e coordenadores humanos poderão exigir mais.
+Mustafa Suleyman, CEO de IA da Microsoft, previu que a maioria das tarefas de escritório no computador estará totalmente automatizada em doze a dezoito meses — embora admita que os modelos atuais ainda são "motores de completamento de sequência, internamente vazados".
+Alex Hormozi, empresário e autor da série US$ 100M, mostra o custo real fora das manchetes: documentou o caso de uma empresa que trocou onze assistentes virtuais de US$ 11 mil por mês por um sistema de IA de US$ 350 mil — o equivalente a três anos de folha para resolver um problema que nem era o gargalo do negócio.
+Ed Zitron, crítico de tecnologia e CEO da EZPR, traz o contraponto que esfria a euforia: segundo ele, um estudo da própria OpenAI não encontrou correlação entre gastar mais com tokens de IA e aumentar a receita por funcionário.
+O que essas vozes novas provam juntas? Que quanto mais a mesa cresce, menor é o consenso sobre o prazo da revolução — e maior é a certeza sobre o papel de quem audita, coordena e responde pelo resultado.
 
-Os pesquisadores de risco chegaram com a conta do que pode dar errado. Jaan Tallinn, investidor que financiou a Anthropic e o Google DeepMind e, ao mesmo tempo, passa o ano dizendo que eles podem acabar com a gente, estima hoje a chance de catástrofe em algo que não chega a 70%, e descreve a situação como uma roleta russa com o planeta. Shane Legg, co-fundador do DeepMind e o cientista que cunhou o termo "AGI", revisou em novembro de 2026 a previsão que mantinha desde 2009: agora são **mais de 50%** as chances de uma "AGI mínima" — IA capaz de fazer o que uma pessoa típica faz — antes de 2028, e o instituto que ele dirige publicou um ensaio de economia com a frase que resume este livro: profissionais cujas habilidades forem igualadas pela IA terão os salários puxados para baixo, **em direção ao custo do computador**, enquanto especialistas e coordenadores humanos poderão exigir mais. Stuart Russell, de Berkeley e co-autor do livro-texto de IA, é mais seco: não vê futuro para seres humanos ao lado de uma superinteligência insegura. Nate Soares, do MIRI, trouxe um fato concreto: uma empresa de avaliação independente escreveu 60 páginas sobre a Anthropic — e a Anthropic **impediu a publicação**. E Roman Yampolskiy, cientista que cunhou o termo "AI safety" em 2010, afirma que em cinco anos o desemprego chegará a 99% e que **60% dos empregos poderiam ser substituídos hoje**, com os modelos existentes.
+E há uma prova recente de que essa disposição de reconsiderar não é fraqueza — é grandeza. Em dezembro de 2026, Donald Knuth, uma das maiores referências da história da computação, dedicou sua tradicional Christmas Lecture anual à relação entre a inteligência artificial e sua obra monumental, The Art of Computer Programming. Segundo o relato publicado após a palestra, ferramentas de IA passaram a auxiliar pesquisadores na descoberta de uma quantidade impressionante de erros na obra dele. Aos 88 anos, em vez de tratar a capacidade da máquina como ameaça ao seu legado, Knuth a tratou como chance de revisitar problemas, aprofundar o entendimento e continuar exercendo o ofício. Como escreveu o engenheiro Fabio Galuppo sobre o episódio: a verdadeira grandeza intelectual não está em nunca estar errado, mas na disposição permanente de aprender, reconsiderar e evoluir.
 
-Do lado do negócio, a conversa é menos sobre profecia e mais sobre conta. Mustafa Suleyman, CEO de IA da Microsoft, previu que a maioria das tarefas de colarinho branco em computador estará totalmente automatizada em 12 a 18 meses — e, ao mesmo tempo, classificou os modelos atuais como motores de completamento de sequência, internamente vazados. Alex Hormozi, empresário e autor da série $100M, documenta o outro lado: uma empresa trocou 11 assistentes virtuais de US$ 11 mil por mês por um sistema de IA que custou US$ 350 mil — três anos de custo, para resolver algo que não era a restrição do negócio. E Ed Zitron, crítico de tecnologia e CEO da EZPR, é o contraponto honesto: um estudo da própria OpenAI, segundo ele, **não encontrou correlação entre gastar com tokens e aumentar a receita por funcionário**.
-
-O que as doze cadeiras dizem juntas: ninguém concorda, e as pessoas que mais sabem são as que menos prometem. A única unanimidade é a de Amodei — parem de adoçar. Para você, a leitura é a mesma nos dois extremos: **quem audita, define e responde pelo número não depende de qual profecia vai se cumprir.**
-
-E há uma prova recente de que essa disposição de reconsiderar não é fraqueza — é grandeza. Em dezembro de 2026, Donald Knuth, uma das maiores referências da história da computação, dedicou sua tradicional Christmas Lecture anual à relação entre a inteligência artificial e sua obra monumental, The Art of Computer Programming. Segundo o relato publicado após a palestra, ferramentas de IA passaram a auxiliar pesquisadores na descoberta de uma quantidade impressionante de erros na obra dele. Aos 88 anos, em vez de tratar a capacidade da máquina como ameaça ao seu legado, Knuth a tratou como chance de revisitar problemas, aprofundar o entendimento e continuar exercendo o ofício. Como escreveu o engenheiro Fabio Galuppo sobre o episódio: a verdadeira grandeza intelectual não está em nunca estar errado, mas na disposição permanente de aprender, reconsiderar e evoluir. Se o homem que escreveu a bíblia da programação revisa as próprias convicções sem drama, você pode rever a sua opinião sobre a máquina sem medo de parecer perdido.
+Se o homem que escreveu a bíblia da programação revisa as próprias convicções sem drama, você pode rever a sua opinião sobre a máquina sem medo de parecer perdido.
 ---
 ## E se eles estiverem certos?
 ### Se os fundadores estiverem certos, qual é o seu papel num mundo onde pensar ficou barato?
@@ -109,8 +116,13 @@ Depois reli com atenção. O texto não tinha a coisa que faz a história funcio
 
 ---
 
-Se ninguém lá dentro sabe ao certo o que vem pela frente, discutir profecia deixou de ser o melhor uso do seu tempo. O Capítulo 3 desce à sua mesa: o que a máquina já absorveu do seu trabalho — e o que ela apenas pressupõe.
 
+
+---
+
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 3 desce à sua mesa: o que a máquina já absorveu do seu trabalho — e o que ela apenas pressupõe.
 ## Referências
 [1] Amodei, Dario. *Machines of Loving Grace*. Anthropic, out/2024. darioamodei.com/essay/machines-of-loving-grace.
 [2] Amodei, Dario. *AI jobs danger: sleepwalking into a white-collar bloodbath*. Entrevista ao Axios, 28/05/2025. axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic.

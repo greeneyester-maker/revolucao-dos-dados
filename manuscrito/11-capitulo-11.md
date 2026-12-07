@@ -125,15 +125,19 @@ Em 2013, ninguém me convidou para nada. Eu estava montando meu primeiro BI na r
 *Pergunta para você: Quais são os três movimentos do plano de noventa dias? (na seção "O que diagnosticar nos primeiros trinta dias — e por que diagnosticar antes de remediar?")*
 *Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa? (na seção "Se o plano não sobrevive ao primeiro mês, o que protege ele?")*
 *Pergunta para você: O que fazer primeiro se você for substituído amanhã? (na seção "Como medir se o plano está funcionando — sem enganar a si mesmo?")*
-O plano terminou. O Capítulo Final fecha o livro com o compromisso — e com a resposta à pergunta que abriu o prefácio.
 ---
 
 ---
 
-Se o plano de noventa dias é o mapa, o Capítulo Final é o compromisso — o que fazer na segunda-feira que vem para que o mapa não vire mais um arquivo na sua pasta de downloads.
 
 ---
 
+
+---
+
+## O que vamos ver no próximo capítulo?
+
+O Capítulo Final fecha com o compromisso: quatro passos para tirar o conhecimento do papel e a linha que você assina.
 ## Referências
 [1] World Economic Forum. *The Future of Jobs Report 2025* (170 milhões de empregos criados e 92 milhões deslocados até 2030; 39% das competências transformadas).
 [2] Pesquisa Ford/Datafolha (cobertura Forbes Brasil, 04/2026): 98% das médias e grandes empresas brasileiras com dificuldade de encontrar profissionais de tecnologia.

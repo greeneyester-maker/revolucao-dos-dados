@@ -133,7 +133,7 @@ Os nomes de marcas, softwares, plataformas e empresas mencionados ao longo do li
 
 **Como pode faltar gente, se tanta gente está saindo?**
 
-**OBJETIVO:** entender, com números, o paradoxo do mercado brasileiro de dados em 2026 — empresas cortando de um lado e vagas abertas de outro — e saber separar o que é ruído do que é perfil mudando de lugar.
+**OBJETIVO:** entender, com números, o paradoxo do mercado brasileiro — empresas cortando de um lado e vagas abertas de outro — e saber separar o que é ruído do que é perfil mudando de lugar.
 
 ---
 
@@ -239,7 +239,7 @@ Este livro é o mapa dessas cinco linhas. A barra vertical — SQL, modelagem, d
 
 **O QUE A "RAÇA" CONSTRUIU**
 
-Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia tutorial em português, não existia ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Tudo na raça. Hoje, vejo gente que pede para a máquina escrever a query e entrega o resultado sem entender o que ela fez. O problema não é a máquina. É que ela não construiu em você o músculo que a raça construiu em mim: saber onde o número pode estar errado.
+Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia tutorial em português, não existia ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Tudo na raça. Hoje, a máquina escreve a query em segundos — e a tentação de entregar o resultado sem olhar o que ela fez é real, para mim e para qualquer um. O atalho é cômodo, mas não exercita o músculo que a raça exercitava: saber onde o número pode estar errado. Esse músculo não se terceiriza.
 
 **Conexão com o capítulo:** velocidade sem fundação não é adaptação — é sorte com prazo de validade. A barra vertical vem antes da barra horizontal. Sempre.
 
@@ -360,15 +360,22 @@ Por que isso importa para você? Porque desmonta a pressa. Se um dos maiores cie
 ---
 ## A mesa cresceu
 ### Se a mesa tinha seis, por que agora ela tem doze — e o que as cadeiras novas acrescentam?
-A mesa dos seis é de 2025. Desde então, outras vozes entraram na conversa — e algumas delas dizem coisas que nenhum dos seis disse.
+A mesa dos seis é de 2025. Desde então, novas vozes puxaram cadeira para essa conversa — e algumas delas dizem em voz alta o que nenhum dos seis primeiros teve coragem de dizer.
+De um lado sentaram os pesquisadores de risco, trazendo a conta do que pode dar errado quando a velocidade passa à frente do controle:
+Jaan Tallinn, investidor que financiou a Anthropic e o Google DeepMind mas alerta que ambos podem nos destruir, estima a chance de catástrofe em quase 70% e define a corrida atual como uma roleta russa com o planeta.
+Stuart Russell, de Berkeley e coautor do principal livro-texto de IA, é ainda mais seco: não vê futuro para seres humanos ao lado de uma superinteligência insegura.
+Nate Soares, do MIRI, trouxe um fato concreto sobre opacidade: uma empresa de avaliação independente escreveu sessenta páginas sobre a Anthropic — e a própria Anthropic impediu a publicação.
+Roman Yampolskiy, cientista que cunhou o termo AI safety em 2010, projeta um cenário extremo: em cinco anos, o desemprego pode chegar a 99%, e 60% das funções já poderiam ser substituídas hoje com os modelos existentes.
+Do outro lado da mesa está a conta econômica — menos sobre fim do mundo e mais sobre o que acontece com o seu salário e com o caixa das empresas:
+Shane Legg, cofundador do DeepMind e criador do termo AGI, revisou em novembro de 2026 uma previsão que mantinha desde 2009: agora vê mais de 50% de chance de surgir uma "AGI mínima" — capaz de fazer o que uma pessoa típica faz — antes de 2028. O ensaio econômico do instituto que ele dirige resume a tese deste livro: quem tiver suas habilidades igualadas pela IA terá o salário puxado para baixo, em direção ao custo do computador; já especialistas e coordenadores humanos poderão exigir mais.
+Mustafa Suleyman, CEO de IA da Microsoft, previu que a maioria das tarefas de escritório no computador estará totalmente automatizada em doze a dezoito meses — embora admita que os modelos atuais ainda são "motores de completamento de sequência, internamente vazados".
+Alex Hormozi, empresário e autor da série US$ 100M, mostra o custo real fora das manchetes: documentou o caso de uma empresa que trocou onze assistentes virtuais de US$ 11 mil por mês por um sistema de IA de US$ 350 mil — o equivalente a três anos de folha para resolver um problema que nem era o gargalo do negócio.
+Ed Zitron, crítico de tecnologia e CEO da EZPR, traz o contraponto que esfria a euforia: segundo ele, um estudo da própria OpenAI não encontrou correlação entre gastar mais com tokens de IA e aumentar a receita por funcionário.
+O que essas vozes novas provam juntas? Que quanto mais a mesa cresce, menor é o consenso sobre o prazo da revolução — e maior é a certeza sobre o papel de quem audita, coordena e responde pelo resultado.
 
-Os pesquisadores de risco chegaram com a conta do que pode dar errado. Jaan Tallinn, investidor que financiou a Anthropic e o Google DeepMind e, ao mesmo tempo, passa o ano dizendo que eles podem acabar com a gente, estima hoje a chance de catástrofe em algo que não chega a 70%, e descreve a situação como uma roleta russa com o planeta. Shane Legg, co-fundador do DeepMind e o cientista que cunhou o termo "AGI", revisou em novembro de 2026 a previsão que mantinha desde 2009: agora são **mais de 50%** as chances de uma "AGI mínima" — IA capaz de fazer o que uma pessoa típica faz — antes de 2028, e o instituto que ele dirige publicou um ensaio de economia com a frase que resume este livro: profissionais cujas habilidades forem igualadas pela IA terão os salários puxados para baixo, **em direção ao custo do computador**, enquanto especialistas e coordenadores humanos poderão exigir mais. Stuart Russell, de Berkeley e co-autor do livro-texto de IA, é mais seco: não vê futuro para seres humanos ao lado de uma superinteligência insegura. Nate Soares, do MIRI, trouxe um fato concreto: uma empresa de avaliação independente escreveu 60 páginas sobre a Anthropic — e a Anthropic **impediu a publicação**. E Roman Yampolskiy, cientista que cunhou o termo "AI safety" em 2010, afirma que em cinco anos o desemprego chegará a 99% e que **60% dos empregos poderiam ser substituídos hoje**, com os modelos existentes.
+E há uma prova recente de que essa disposição de reconsiderar não é fraqueza — é grandeza. Em dezembro de 2026, Donald Knuth, uma das maiores referências da história da computação, dedicou sua tradicional Christmas Lecture anual à relação entre a inteligência artificial e sua obra monumental, The Art of Computer Programming. Segundo o relato publicado após a palestra, ferramentas de IA passaram a auxiliar pesquisadores na descoberta de uma quantidade impressionante de erros na obra dele. Aos 88 anos, em vez de tratar a capacidade da máquina como ameaça ao seu legado, Knuth a tratou como chance de revisitar problemas, aprofundar o entendimento e continuar exercendo o ofício. Como escreveu o engenheiro Fabio Galuppo sobre o episódio: a verdadeira grandeza intelectual não está em nunca estar errado, mas na disposição permanente de aprender, reconsiderar e evoluir.
 
-Do lado do negócio, a conversa é menos sobre profecia e mais sobre conta. Mustafa Suleyman, CEO de IA da Microsoft, previu que a maioria das tarefas de colarinho branco em computador estará totalmente automatizada em 12 a 18 meses — e, ao mesmo tempo, classificou os modelos atuais como motores de completamento de sequência, internamente vazados. Alex Hormozi, empresário e autor da série $100M, documenta o outro lado: uma empresa trocou 11 assistentes virtuais de US$ 11 mil por mês por um sistema de IA que custou US$ 350 mil — três anos de custo, para resolver algo que não era a restrição do negócio. E Ed Zitron, crítico de tecnologia e CEO da EZPR, é o contraponto honesto: um estudo da própria OpenAI, segundo ele, **não encontrou correlação entre gastar com tokens e aumentar a receita por funcionário**.
-
-O que as doze cadeiras dizem juntas: ninguém concorda, e as pessoas que mais sabem são as que menos prometem. A única unanimidade é a de Amodei — parem de adoçar. Para você, a leitura é a mesma nos dois extremos: **quem audita, define e responde pelo número não depende de qual profecia vai se cumprir.**
-
-E há uma prova recente de que essa disposição de reconsiderar não é fraqueza — é grandeza. Em dezembro de 2026, Donald Knuth, uma das maiores referências da história da computação, dedicou sua tradicional Christmas Lecture anual à relação entre a inteligência artificial e sua obra monumental, The Art of Computer Programming. Segundo o relato publicado após a palestra, ferramentas de IA passaram a auxiliar pesquisadores na descoberta de uma quantidade impressionante de erros na obra dele. Aos 88 anos, em vez de tratar a capacidade da máquina como ameaça ao seu legado, Knuth a tratou como chance de revisitar problemas, aprofundar o entendimento e continuar exercendo o ofício. Como escreveu o engenheiro Fabio Galuppo sobre o episódio: a verdadeira grandeza intelectual não está em nunca estar errado, mas na disposição permanente de aprender, reconsiderar e evoluir. Se o homem que escreveu a bíblia da programação revisa as próprias convicções sem drama, você pode rever a sua opinião sobre a máquina sem medo de parecer perdido.
+Se o homem que escreveu a bíblia da programação revisa as próprias convicções sem drama, você pode rever a sua opinião sobre a máquina sem medo de parecer perdido.
 ---
 ## E se eles estiverem certos?
 ### Se os fundadores estiverem certos, qual é o seu papel num mundo onde pensar ficou barato?
@@ -413,8 +420,11 @@ Depois reli com atenção. O texto não tinha a coisa que faz a história funcio
 
 ---
 
-Se ninguém lá dentro sabe ao certo o que vem pela frente, discutir profecia deixou de ser o melhor uso do seu tempo. O Capítulo 3 desce à sua mesa: o que a máquina já absorveu do seu trabalho — e o que ela apenas pressupõe.
+---
 
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 3 desce à sua mesa: o que a máquina já absorveu do seu trabalho — e o que ela apenas pressupõe.
 ## Referências
 [1] Amodei, Dario. *Machines of Loving Grace*. Anthropic, out/2024. darioamodei.com/essay/machines-of-loving-grace.
 [2] Amodei, Dario. *AI jobs danger: sleepwalking into a white-collar bloodbath*. Entrevista ao Axios, 28/05/2025. axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic.
@@ -494,7 +504,9 @@ O que separa quem orquestra de quem é orquestrado é a quarta porta. Qualquer u
 ### Se as vagas de auditoria crescem, por que elas não substituem as de produção?
 Aqui a honestidade precisa ser completa. Se a produção encolhe, as vagas de auditoria e governança crescem — **mas são menos vagas do que as de produção.** A máquina produz em escala; aprovar exige gente, e gente custa. O jogo, portanto, não é "continuar produzindo": é subir na escada — de produtor a revisor, de revisor a governante, de governante a tradutor. E a base da escada pede atenção. O júnior que aprendia produzindo — montando relatório, errando, conferindo — perdeu o degrau mais baixo. A automação começa exatamente por ali. Quem está começando precisa saber disso cedo: o atalho agora é entrar pela **auditoria** (conferir o que a máquina fez) e pela **tradução** (explicar o que a máquina devolveu), não pela produção.
 
-Um caso real de 2026 mostra o mecanismo com clareza cruel. A Klarna, empresa de pagamentos sueca, contou em público que estava encolhendo — de 7.400 pessoas no pico para cerca de 3.000 — e que a IA respondia 70% das conversas de atendimento. A receita havia dobrado com metade das pessoas. Só que a jornalista Karen Hao, que cobriu o caso, acrescentou a parte que a manchete não conta: parte do corte não aconteceu porque o modelo era capaz, mas porque o modelo era **bom o suficiente** — e alguém, numa sala, decidiu que isso bastava. Cortar por capacidade e cortar por decisão são coisas diferentes, e a diferença está no seu currículo. Os números do caso ajudam a dimensionar: a empresa dobrou a receita com metade das pessoas, sem demissão em massa — a saída foi por atrito natural, de 10% a 15% ao ano. Ou seja: a transformação aconteceu, mas aconteceu por **escolha de ritmo**, não por avalanche. É a diferença entre a empresa que corta porque pode e a que corta porque o modelo já faz — e a segunda costuma manter, de pé, a camada que confere.
+Um caso real de 2026 mostra o mecanismo com clareza cruel. A Klarna, empresa de pagamentos sueca, contou em público que estava encolhendo — de 7.400 pessoas no pico para cerca de 3.000 — e que a IA respondia 70% das conversas de atendimento. A receita havia dobrado com metade das pessoas. Só que a jornalista Karen Hao, que cobriu o caso, acrescentou a parte que a manchete não conta: parte do corte não aconteceu porque o modelo era capaz, mas porque o modelo era **bom o suficiente** — e alguém, numa sala, decidiu que isso bastava. Cortar por capacidade e cortar por decisão são coisas diferentes, e a diferença está no seu currículo.
+
+Os números do caso ajudam a dimensionar: a empresa dobrou a receita com metade das pessoas, sem demissão em massa — a saída foi por atrito natural, de 10% a 15% ao ano. Ou seja: a transformação aconteceu, mas aconteceu por **escolha de ritmo**, não por avalanche. É a diferença entre a empresa que corta porque pode e a que corta porque o modelo já faz — e a segunda costuma manter, de pé, a camada que confere.
 ---
 ## A prova de que o conhecimento não se terceiriza
 ### O que acontece com a empresa que corta a camada que confere?
@@ -549,10 +561,14 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 *Pergunta para você: Qual é a diferença entre a tarefa que a máquina absorveu e a tarefa que ela apenas pressupõe? (na seção "Quais tarefas já foram entregues à automação — e o que elas têm em comum?")*
 *Pergunta para você: Por que as vagas de auditoria e governança não preenchem o espaço das vagas de produção — e o que isso significa para quem está começando? (na seção "Se as vagas de auditoria crescem, por que elas não substituem as de produção?")*
 *Pergunta para você: Quais são as quatro portas do fluxo de orquestração* — e qual delas você costuma deixar aberta? (na seção "Como mandar na máquina sem entregar a ela o seu julgamento?")*
-Se este capítulo descreveu o que a máquina faz, o próximo é sobre o que ela pressupõe: os fundamentos técnicos que nenhum prompt escreve por você. A resposta curta para a pergunta que você provavelmente está fazendo agora — *quais fundamentos?* — vem no Capítulo 4.
 
 ---
 
+---
+
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 4 trata dos quatro fundamentos que nenhum prompt escreve por você: modelagem dimensional, SQL analítico, definição rigorosa de KPI* e qualidade de dados.
 ## Referências
 [1] Google / Sundar Pichai. "Google CEO says 75% of the company's code is AI-generated". Business Insider, 04/2026.
 [2] MIT (iniciativa NANDA). *The GenAI Divide: State of AI in Business 2025*. 08/2025. Cobertura: Fortune, 18/08/2025.
@@ -660,8 +676,13 @@ Anos depois, na Stanley Black & Decker, esse músculo foi testado em escala. Na 
 *Pergunta para você: Qual é o teste de bolso para descobrir se o seu modelo dimensional tem grão definido? (na seção "Quais fundamentos a máquina pressupõe — e por que nenhum prompt escreve por você?")*
 *Pergunta para você: Quais são os três hábitos de trinta minutos que reconstroem a barra vertical sem curso novo? (na seção "Quais três hábitos de trinta minutos por dia reconstroem a sua barra vertical?")*
 ---
-Se este capítulo foi sobre o que a máquina pressupõe, o próximo é sobre o que ela não entende: a barra horizontal — falar a língua da diretoria, traduzir o número em consequência. A suspeita metódica, sem a tradução, fica no porão.
 ---
+
+---
+
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 5 é a barra horizontal: como falar a língua de quem decide e traduzir o seu número em consequência.
 ## Referências
 [1] dbt Labs. *Why your AI will fail without a semantic layer*; *Announcing open source MetricFlow: governed metrics to power trustworthy AI and agents*. 2025. getdbt.com/blog.
 [2] Gartner. "Gartner announces top predictions for data and analytics in 2026" ("desenvolver uma camada semântica universal é agora um must-do para líderes de D&A"). Press release, 03/2026.
@@ -775,8 +796,11 @@ A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa
 
 ---
 
-Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próximo capítulo desce ao chão onde esse abismo é escavado: a fonte da verdade. O Capítulo 6 explica por que a mesma pergunta dá três respostas diferentes — e como a camada semântica* acaba com a briga antes de ela chegar à diretoria.
+---
 
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 6 desce ao chão de fábrica: por que a mesma pergunta dá três respostas e como a camada semântica* acaba com a briga.
 ## Referências
 [1] Knaflic, Cole Nussbaumer. *Storytelling with Data: A Data Visualization Guide for Business Professionals*. Wiley, 2015.
 [2] Dykes, Brent. "Data Storytelling: When Your Best Insights Meet Stubborn Minds". Forbes, 30/06/2025.
@@ -956,8 +980,11 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 
 ---
 
-Se o acordo sobre o número é o alicerce, o próximo capítulo é sobre o que acontece quando ele racha. O Capítulo 7 trata da confiança — e da alucinação analítica*, o erro que chega bem-vestido.
+---
 
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 7 trata da confiança: a alucinação analítica* — o erro que chega bem-vestido — e o protocolo de verificação* que separa número de chute.
 ## Referências
 
 [1] dbt Labs. *Why your AI will fail without a semantic layer*; *Announcing open source MetricFlow*. 2025. getdbt.com/blog.
@@ -1068,8 +1095,13 @@ Por isso eu não levava um número sem a definição, a fonte e o limite escrito
 *Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo? (na seção "A desconfiança nos números nasceu com a IA — ou só ficou mais rápida?")*
 *Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos? (na seção "Como os quatro sinais da alucinação analítica aparecem no dia a dia?")*
 *Pergunta para você: Por que "máquina não assina, você assina" muda a sua rotina de trabalho? (na seção "Se a máquina erra com confiança, o que continua sendo só seu?")*
-Se a confiança é o ativo, o próximo capítulo mostra o que a destrói em escala: o BI slop* e a economia da atenção executiva. Confiança sem leitor é confiança guardada em gaveta.
 ---
+
+---
+
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 8 mostra o que destrói a confiança em escala: o BI slop* e a economia da atenção da diretoria.
 ## Referências
 [1] Precisely + Drexel University LeBow College of Business. *Data Integrity Trends and Insights — 2025 Outlook*. 09/2024. precisely.com.
 [2] Knaflic, Cole Nussbaumer. "Data storytelling in the age of AI: what humans still do best". storytelling with data, 23/04/2026.
@@ -1243,10 +1275,13 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 
 ---
 
-Se a curadoria define o que merece atenção, a soberania define o que você pode publicar. O Capítulo 9 trata da regra do jogo — LGPD*, GDPR* e AI Act* — e de por que ela protege a sua carreira em vez de atrapalhar.
+---
 
 ---
 
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 9 trata da soberania dos dados: o que você pode publicar, para quem e dentro de qual regra — LGPD*, GDPR* e AI Act*.
 ## Referências
 
 [1] Merriam-Webster. "2025 Word of the Year: Slop". 12/2025. merriam-webster.com/wordplay/word-of-the-year. (Definição de "slop" e menção explícita aos "workslop reports that waste coworkers' time".)
@@ -1285,7 +1320,9 @@ A cena é comum. Um analista precisa "só dar uma olhada rápida" numa base de c
 ---
 ## O que a lei brasileira diz, em português claro
 ### O que a LGPD exige, em português claro, de quem trata dados pessoais?
-A Lei Geral de Proteção de Dados (Lei 13.709/2018) funciona com três palavras que você deve decorar: **finalidade, adequação e necessidade.** Isso significa, na prática: você só trata um dado pessoal para uma finalidade específica e declarada, de forma adequada ao objetivo, e usando o mínimo necessário. Não existe "vamos subir tudo e ver o que aparece". Cada tratamento precisa de uma base legal — consentimento, execução de contrato, obrigação legal, legítimo interesse, entre outras — e a empresa precisa ser capaz de provar por que tratou aquele dado daquele jeito. Para operações de risco — como tratamento de dados em larga escala, que inclui boa parte das nossas bases comerciais — a lei prevê um **relatório de impacto à proteção de dados (RIPD*)**, documentado pelo controlador e que a autoridade nacional (a ANPD) pode exigir a qualquer momento. O descumprimento tem consequência real: advertência, multa de até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração, publicidade da infração e até bloqueio da operação.
+A Lei Geral de Proteção de Dados (Lei 13.709/2018) funciona com três palavras que você deve decorar: **finalidade, adequação e necessidade.** Isso significa, na prática: você só trata um dado pessoal para uma finalidade específica e declarada, de forma adequada ao objetivo, e usando o mínimo necessário. Não existe "vamos subir tudo e ver o que aparece". Cada tratamento precisa de uma base legal — consentimento, execução de contrato, obrigação legal, legítimo interesse, entre outras — e a empresa precisa ser capaz de provar por que tratou aquele dado daquele jeito. Para operações de risco — como tratamento de dados em larga escala, que inclui boa parte das nossas bases comerciais — a lei prevê um **relatório de impacto à proteção de dados (RIPD*)**, documentado pelo controlador e que a autoridade nacional (a ANPD) pode exigir a qualquer momento.
+
+O descumprimento tem consequência real: advertência, multa de até 2% do faturamento no Brasil, limitada a R$ 50 milhões por infração, publicidade da infração e até bloqueio da operação.
 
 A regra de ouro, para o nosso dia a dia, é mais simples que qualquer jargão jurídico: **base comercial confidencial não sobe em ferramenta pública.** Ponto. Um aviso honesto, porque o livro trata de lei: o que você leu aqui é o mapa do terreno, não aconselhamento jurídico. Sanção, interpretação e exceção são decisões do jurídico e do encarregado de dados (DPO) da sua empresa — com a lei na mão, não com este livro.
 
@@ -1361,10 +1398,13 @@ Voltei enxergando a LGPD com outros olhos. Ela não é burocracia que atrasa a a
 
 *Pergunta para você: Que dados nunca devem ser colados em uma ferramenta pública de IA? (na seção "Qual é o teste de trinta segundos antes de colar um dado numa ferramenta de IA?")*
 
-Se a soberania é a regra do jogo, o próximo capítulo é sobre o jogador: o profissional que ninguém substitui barato. O Capítulo 10 desenha o seu perfil — do T ao Pente*.
+---
 
 ---
 
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 10 desenha o profissional que ninguém substitui barato: do perfil em T* ao perfil em pente*.
 ## Referências
 [1] Brasil. Lei 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados). planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm.
 [2] União Europeia. Regulation (EU) 2024/1689 (AI Act); Regulation (EU) 2026/1744 (Digital Omnibus on AI — adia as obrigações de alto risco de 02/08/2026 para 02/12/2027; transparência do Artigo 50 em vigor desde 02/08/2026). artificialintelligenceact.eu; whitecase.com.
@@ -1467,8 +1507,13 @@ Anos antes da Stanley Black & Decker, ainda na Newell Brands, quando meu primeir
 *Pergunta para você: Qual é a diferença entre o perfil em T* e o perfil em pente? (na seção "O que um anúncio de vaga revela sobre o profissional que o mercado procura?")*
 *Pergunta para você: Quais são os três dentes que o mercado está pagando para ter? (na seção "Quais são os três dentes que faltam na maioria dos perfis?")*
 *Pergunta para você: Como escolher um dente sem se dispersar — e como saber que ele está funcionando? (na seção "Como escolher os seus dentes sem virar um catálogo de cursos?")*
-Se o Capítulo 10 desenhou o profissional, o Capítulo 11 é o plano de noventa dias para chegar lá — começando na segunda-feira, com o que você já tem.
 ---
+
+---
+
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 11 é o mapa: o plano de noventa dias para começar na segunda-feira, com o que você já tem.
 ## Referências
 [1] Conceito de David Guest (The Independent, 1991), popularizado por Tim Brown (IDEO) — rastreado via Wikipedia, verbete *T-shaped skills*.
 [2] PwC. *Barômetro de Empregos de IA 2025* (prêmio salarial de 56% para habilidades de IA; competências mudando 66% mais rápido). 08/2025. pwc.com.br.
@@ -1610,15 +1655,17 @@ Em 2013, ninguém me convidou para nada. Eu estava montando meu primeiro BI na r
 *Pergunta para você: Quais são os três movimentos do plano de noventa dias? (na seção "O que diagnosticar nos primeiros trinta dias — e por que diagnosticar antes de remediar?")*
 *Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa? (na seção "Se o plano não sobrevive ao primeiro mês, o que protege ele?")*
 *Pergunta para você: O que fazer primeiro se você for substituído amanhã? (na seção "Como medir se o plano está funcionando — sem enganar a si mesmo?")*
-O plano terminou. O Capítulo Final fecha o livro com o compromisso — e com a resposta à pergunta que abriu o prefácio.
 ---
 
 ---
 
-Se o plano de noventa dias é o mapa, o Capítulo Final é o compromisso — o que fazer na segunda-feira que vem para que o mapa não vire mais um arquivo na sua pasta de downloads.
+---
 
 ---
 
+## O que vamos ver no próximo capítulo?
+
+O Capítulo Final fecha com o compromisso: quatro passos para tirar o conhecimento do papel e a linha que você assina.
 ## Referências
 [1] World Economic Forum. *The Future of Jobs Report 2025* (170 milhões de empregos criados e 92 milhões deslocados até 2030; 39% das competências transformadas).
 [2] Pesquisa Ford/Datafolha (cobertura Forbes Brasil, 04/2026): 98% das médias e grandes empresas brasileiras com dificuldade de encontrar profissionais de tecnologia.

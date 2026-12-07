@@ -2,7 +2,7 @@
 
 **Como pode faltar gente, se tanta gente está saindo?**
 
-**OBJETIVO:** entender, com números, o paradoxo do mercado brasileiro de dados em 2026 — empresas cortando de um lado e vagas abertas de outro — e saber separar o que é ruído do que é perfil mudando de lugar.
+**OBJETIVO:** entender, com números, o paradoxo do mercado brasileiro — empresas cortando de um lado e vagas abertas de outro — e saber separar o que é ruído do que é perfil mudando de lugar.
 
 ---
 
@@ -109,7 +109,7 @@ Este livro é o mapa dessas cinco linhas. A barra vertical — SQL, modelagem, d
 
 **O QUE A "RAÇA" CONSTRUIU**
 
-Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia tutorial em português, não existia ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Tudo na raça. Hoje, vejo gente que pede para a máquina escrever a query e entrega o resultado sem entender o que ela fez. O problema não é a máquina. É que ela não construiu em você o músculo que a raça construiu em mim: saber onde o número pode estar errado.
+Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia tutorial em português, não existia ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Tudo na raça. Hoje, a máquina escreve a query em segundos — e a tentação de entregar o resultado sem olhar o que ela fez é real, para mim e para qualquer um. O atalho é cômodo, mas não exercita o músculo que a raça exercitava: saber onde o número pode estar errado. Esse músculo não se terceiriza.
 
 **Conexão com o capítulo:** velocidade sem fundação não é adaptação — é sorte com prazo de validade. A barra vertical vem antes da barra horizontal. Sempre.
 

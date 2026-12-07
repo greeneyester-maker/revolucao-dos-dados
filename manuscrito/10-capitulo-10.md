@@ -91,8 +91,13 @@ Anos antes da Stanley Black & Decker, ainda na Newell Brands, quando meu primeir
 *Pergunta para você: Qual é a diferença entre o perfil em T e o perfil em pente? (na seção "O que um anúncio de vaga revela sobre o profissional que o mercado procura?")*
 *Pergunta para você: Quais são os três dentes que o mercado está pagando para ter? (na seção "Quais são os três dentes que faltam na maioria dos perfis?")*
 *Pergunta para você: Como escolher um dente sem se dispersar — e como saber que ele está funcionando? (na seção "Como escolher os seus dentes sem virar um catálogo de cursos?")*
-Se o Capítulo 10 desenhou o profissional, o Capítulo 11 é o plano de noventa dias para chegar lá — começando na segunda-feira, com o que você já tem.
 ---
+
+---
+
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 11 é o mapa: o plano de noventa dias para começar na segunda-feira, com o que você já tem.
 ## Referências
 [1] Conceito de David Guest (The Independent, 1991), popularizado por Tim Brown (IDEO) — rastreado via Wikipedia, verbete *T-shaped skills*.
 [2] PwC. *Barômetro de Empregos de IA 2025* (prêmio salarial de 56% para habilidades de IA; competências mudando 66% mais rápido). 08/2025. pwc.com.br.

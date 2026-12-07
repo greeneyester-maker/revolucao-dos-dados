@@ -102,8 +102,13 @@ A estrutura era minha. Mas o insight era construído a quatro mãos, em conversa
 
 ---
 
-Se a barra horizontal atravessa o abismo entre a análise e a decisão, o próximo capítulo desce ao chão onde esse abismo é escavado: a fonte da verdade. O Capítulo 6 explica por que a mesma pergunta dá três respostas diferentes — e como a camada semântica acaba com a briga antes de ela chegar à diretoria.
 
+
+---
+
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 6 desce ao chão de fábrica: por que a mesma pergunta dá três respostas e como a camada semântica acaba com a briga.
 ## Referências
 [1] Knaflic, Cole Nussbaumer. *Storytelling with Data: A Data Visualization Guide for Business Professionals*. Wiley, 2015.
 [2] Dykes, Brent. "Data Storytelling: When Your Best Insights Meet Stubborn Minds". Forbes, 30/06/2025.

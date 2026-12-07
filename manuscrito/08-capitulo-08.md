@@ -165,10 +165,15 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 
 ---
 
-Se a curadoria define o que merece atenção, a soberania define o que você pode publicar. O Capítulo 9 trata da regra do jogo — LGPD, GDPR e AI Act — e de por que ela protege a sua carreira em vez de atrapalhar.
 
 ---
 
+
+---
+
+## O que vamos ver no próximo capítulo?
+
+O Capítulo 9 trata da soberania dos dados: o que você pode publicar, para quem e dentro de qual regra — LGPD, GDPR e AI Act.
 ## Referências
 
 [1] Merriam-Webster. "2025 Word of the Year: Slop". 12/2025. merriam-webster.com/wordplay/word-of-the-year. (Definição de "slop" e menção explícita aos "workslop reports that waste coworkers' time".)
