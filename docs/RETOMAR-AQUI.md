@@ -97,7 +97,7 @@ Ordem fixa dos componentes, do início ao fim:
 9. **IA em Ação** — 4 itens (rótulo em negrito + aplicação prática), sempre com `Limite crítico`
 10. **Como responderia?** — 3 recapitulações em lista, cada uma citando a seção onde a resposta está
 11. **Ponte** — seção `## O que vamos ver no próximo capítulo?` com 3–4 linhas (menos no Capítulo Final)
-12. **Referências** — fontes numeradas com data e link
+12. **Referências** — fontes numeradas com data e link; **recolhidas por padrão** (cabeçalho clicável "Referências (N fontes)" com chevron, `transition-all duration-300 ease-out`)
 
 **Quadros extintos em 07/12/2026:** `Na prática` e `Caso Ilustrativo (Hipotético)` foram removidos de todos os capítulos. As notas de rodapé saíram (`notes: []`) e o asterisco de glossário não é mais exibido — o termo fica sublinhado em verde com tooltip.
 

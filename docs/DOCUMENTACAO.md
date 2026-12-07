@@ -66,7 +66,7 @@ Cada capítulo segue esta anatomia, nesta ordem:
 | 9 | **IA em Ação** | 4 itens (rótulo em negrito + aplicação prática concreta), sempre fechando com `Limite crítico` |
 | 10 | **Como responderia?** | 3 perguntas de recapitulação, cada uma citando a seção onde a resposta está |
 | 11 | **O que vamos ver no próximo capítulo?** | seção `## ` com 3–4 linhas ligando a dor resolvida ao gancho do próximo |
-| 12 | **Referências** | fontes numeradas + data |
+| 12 | **Referências** | fontes numeradas + data — **carrega recolhida**: cabeçalho clicável "Referências (N fontes)" com chevron, expande/recolhe só aquele capítulo (`transition-all duration-300 ease-out`) |
 
 **Regras editoriais fixas:**
 - Parágrafos densos e completos (unidade de pensamento, sem picotar frases soltas).
@@ -78,6 +78,8 @@ Cada capítulo segue esta anatomia, nesta ordem:
 - Gancho de transição: cada capítulo fecha com a seção "O que vamos ver no próximo capítulo?" (resumo de 3–4 linhas).
 - Nomenclatura: sempre **"capítulo"** (nunca "estudo"). O último é **"Capítulo Final — Aprenda mais: da leitura à prática"**, e fecha com o convite ao podcast e aoapoio voluntário.
 - Botões têm micro-animação: `transition-all duration-300 ease-out hover:scale-[1.02] active:scale-[0.98]` (`src/components/ui/button.tsx`).
+- **Exceção — botão de apoio (Pix):** fica 100% estático (sem escala/ flutuação: `!scale-100` em todos os estados), com transição apenas de cor para um verde mais claro da mesma paleta (`transition-colors duration-300 ease-out hover:bg-primary/80`). Regra em `src/components/book/SupportButton.tsx`.
+- **Referências recolhidas:** lógica em `src/components/book/BoxCard.tsx` (`isRefs`); a contagem de fontes vem de `block.rows`.
 
 ---
 
