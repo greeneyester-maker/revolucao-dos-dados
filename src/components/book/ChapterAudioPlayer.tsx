@@ -114,7 +114,10 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
   const [current, setCurrent] = useState(0);
   const [duration, setDuration] = useState(0);
   const [speed, setSpeed] = useState<number>(1);
-  const [failed, setFailed] = useState(false);
+  // falha agora é POR FAIXA: o podcast indisponível não derruba o resumo.
+  const [falhaEm, setFalhaEm] = useState<Faixa | null>(null);
+  const faixaRef = useRef<Faixa>("resumo");
+  faixaRef.current = faixa;
 
   const isPodcast = faixa === "podcast";
   const src = isPodcast ? entry?.podcast : entry?.resumo;
@@ -140,7 +143,7 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
     setPlaying(false);
     setCurrent(0);
     setDuration(0);
-    setFailed(false);
+    setFalhaEm(null);
     if (!el) return;
     el.pause();
     try {
@@ -155,8 +158,15 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
     const el = audioRef.current;
     if (el) el.pause();
     setPlaying(false);
-    setFailed(true);
-  }, []);
+    // marca a falha na faixa atual — não nas outras — e volta para uma que funcione.
+    const queFalhou = faixaRef.current;
+    setFalhaEm(queFalhou);
+    if (queFalhou === "podcast" && entry?.resumo) {
+      setFaixa("resumo");
+    } else if (queFalhou === "resumo" && entry?.podcast) {
+      setFaixa("podcast");
+    }
+  }, [entry?.resumo, entry?.podcast]);
 
   const toggle = useCallback(() => {
     const el = audioRef.current;
@@ -192,7 +202,11 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
     [duration],
   );
 
-  if (!entry || !src || failed) {
+  const podcastIndisponivel = !entry?.podcast || falhaEm === "podcast";
+  const resumoIndisponivel = !entry?.resumo || falhaEm === "resumo";
+
+  // só esconde o player quando NENHUMA das duas faixas está disponível.
+  if (!entry || (resumoIndisponivel && podcastIndisponivel)) {
     return (
       <div className="mt-6 flex items-center gap-2.5 rounded-lg border border-dashed border-border bg-muted/30 px-4 py-3 text-sm text-muted-foreground">
         <Headphones className="h-4 w-4 shrink-0" />
@@ -211,11 +225,16 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
           type="button"
           onClick={() => setFaixa("resumo")}
           aria-pressed={!isPodcast}
+          disabled={resumoIndisponivel}
+          title={resumoIndisponivel ? "Áudio resumo em breve" : "Ouvir o resumo do capítulo"}
           className={cn(
             PILL_BASE,
-            isPodcast
-              ? "border border-border bg-transparent text-muted-foreground hover:bg-accent hover:text-accent-foreground"
-              : "bg-primary text-primary-foreground",
+            resumoIndisponivel &&
+              "cursor-not-allowed border border-dashed border-border text-muted-foreground/50 opacity-60",
+            !resumoIndisponivel &&
+              (isPodcast
+                ? "border border-border bg-transparent text-muted-foreground hover:bg-accent hover:text-accent-foreground"
+                : "bg-primary text-primary-foreground"),
           )}
         >
           <Headphones className="h-3.5 w-3.5" />
@@ -225,15 +244,17 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
           type="button"
           onClick={() => setFaixa("podcast")}
           aria-pressed={isPodcast}
-          disabled={podcastEmBreve}
-          title={podcastEmBreve ? "Podcast deste capítulo em breve" : "Ouvir o podcast do capítulo"}
+          disabled={podcastIndisponivel}
+          title={podcastIndisponivel ? "Podcast deste capítulo em breve" : "Ouvir o podcast do capítulo"}
           className={cn(
             PILL_BASE,
-            podcastEmBreve && "cursor-not-allowed border border-dashed border-border opacity-60",
-            !podcastEmBreve &&
+            podcastIndisponivel &&
+              "cursor-not-allowed border border-dashed border-border text-muted-foreground/50 opacity-60",
+            !podcastIndisponivel &&
               (isPodcast
                 ? "bg-primary text-primary-foreground"
-                : "border border-border bg-transparent text-muted-foreground hover:bg-accent hover:text-accent-foreground"),
+                : "border border-border bg-transparent text-muted-foreground hover:bg-accent hover:text-accent-foreground"
+              ),
           )}
         >
           <Mic className="h-3.5 w-3.5" />
@@ -283,7 +304,7 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
         onError={fail}
         onLoadedMetadata={(e) => {
           setDuration(e.currentTarget.duration || 0);
-          setFailed(false);
+          setFalhaEm(null);
         }}
         onTimeUpdate={(e) => setCurrent(e.currentTarget.currentTime)}
         onPlay={() => setPlaying(true)}
