@@ -1,7 +1,7 @@
 # RETOMAR AQUI — Livro 2 "A Revolução dos Dados na Era da IA"
 
-> Documento de handoff escrito em 05/12/2026. Ele existe para que uma nova conversa
-> sobre este livro comece sem precisar redescobrir nada. Leia este arquivo primeiro.
+> Documento de handoff escrito em 05/12/2026 e atualizado em 07/12/2026. Ele existe para
+> que uma nova conversa sobre este livro comece sem precisar redescobrir nada. Leia primeiro.
 
 ---
 
@@ -61,25 +61,26 @@ Alternativa sem servidor: duplo-clique em `ABRIR-O-LIVRO-2-AQUI.html`.
 
 ## 2. ESTADO ATUAL DO LIVRO 2
 
-### Estrutura (13 estudos, todos no formato Sentinela)
+### Estrutura (13 capítulos, todos no formato Sentinela)
 
-| Estudo | Título | Palavras (corpo+listas) | Situação |
+| Capítulo | Título | Palavras (corpo+listas) | Situação |
 |---|---|---|---|
-| Prefácio | O medo que ninguém fala em voz alta | 1.617 | formato próprio; Ernesto aparece só aqui |
-| 1 | O que está acontecendo agora | 2.298 | ✅ completo |
-| 2 | O que os fundadores das IAs estão dizendo | 2.037 | ✅ + mesa ampliada (12 vozes) |
-| 3 | Do tirador de pedido ao auditor de máquinas | 1.924 | ✅ completo |
-| 4 | A barra vertical | 1.744 | ✅ |
-| 5 | A barra horizontal | 1.521 | ✅ |
-| **6** | A camada semântica | **2.720** | ✅ **piloto aprovado pelo autor** |
-| 7 | Confiança e alucinação analítica | 1.385 | ✅ (mais magro) |
-| **8** | BI slop e a economia da atenção | 2.332 | ✅ completo |
-| 9 | Soberania de dados | 1.491 | ✅ |
-| 10 | Do T ao Pente | 1.478 | ✅ |
-| 11 | O mapa: o que fazer na segunda-feira | 1.631 | ✅ |
-| Final | Aprenda Mais: da leitura à prática | 1.208 | ✅ (Ernesto volta e fecha o arco) |
+| Prefácio | O medo que ninguém fala em voz alta | 1.490 | formato próprio; Ernesto aparece só aqui; texto do autor (07/12) |
+| 1 | O que está acontecendo agora | 2.181 | ✅ completo |
+| 2 | O que os fundadores das IAs estão dizendo | 2.595 | ✅ + mesa ampliada (12 vozes) + Knuth/Galuppo |
+| 3 | Do tirador de pedido ao auditor de máquinas | 1.927 | ✅ completo |
+| 4 | A barra vertical | 1.752 | ✅ |
+| 5 | A barra horizontal | 1.542 | ✅ |
+| **6** | A camada semântica | **2.792** | ✅ **piloto aprovado pelo autor** |
+| 7 | Confiança e alucinação analítica | 1.443 | ✅ (mais magro) |
+| **8** | BI slop e a economia da atenção | 2.255 | ✅ completo |
+| 9 | Soberania de dados | 1.602 | ✅ |
+| 10 | Do T ao Pente | 1.758 | ✅ + reflexão da parceria (Galuppo) |
+| 11 | O mapa: o que fazer na segunda-feira | 1.780 | ✅ |
+| Final | Aprenda Mais: da leitura à prática | 1.341 | ✅ (Ernesto volta e fecha o arco) |
 
-Glossário: 54 verbetes em ordem alfabética. Sobre o autor: 180 palavras (não mexer sem ordem).
+Glossário: **63 verbetes** em ordem alfabética. Sobre o autor: 129 palavras (não mexer sem ordem).
+Termos marcados com asterisco: **49** (41 em MARK_LONG + 8 em MARK_SHORT, em `termos.py`).
 
 ### A anatomia de um estudo (padrão "A Sentinela")
 
@@ -92,12 +93,12 @@ Ordem fixa dos componentes, do início ao fim:
 5. **Caixa branca** abaixo de cada pergunta — 1 linha, cresce ao escrever, resposta salva no navegador (localStorage)
 6. **Parágrafos** — texto corrido, sem numeração na margem (removida em 05/12/2026 — as recapitulações citam seções)
 7. **Resposta curta** no primeiro parágrafo de cada bloco ("A resposta curta para a pergunta que abre…")
-8. **Da Minha Trajetória** — memória real e inédita + `Conexão com o estudo:`
+8. **Da Minha Trajetória** — memória real e inédita + `Conexão com o capítulo:`
 9. **Caso Ilustrativo (Hipotético)** — O problema / O erro / A virada / A lição
 10. **IA em Ação** — 3 aplicações + 1 `Limite crítico`
-11. **Desafio do Analista** — Cenário / Sua missão (4 passos, SEM negrito) / Checklist
-12. **Como responderia?** — 3 recapitulações em lista, cada uma com sua caixa branca (maiúscula depois dos dois-pontos)
-13. **Ponte** — 1 parágrafo dizendo para onde vamos (menos no Estudo Final)
+11. **Na prática** — Cenário / O que fazer (3 passos em bullet) / Checagem rápida (2 perguntas de Sim/Não)
+12. **Como responderia?** — 3 recapitulações em lista, cada uma citando a seção onde a resposta está
+13. **Ponte** — seção `## O que vamos ver no próximo capítulo?` com o resumo do que vem (menos no Capítulo Final)
 14. **Referências** — fontes numeradas com data e link
 
 ### Regras editoriais fixas (não quebrar)
@@ -105,7 +106,7 @@ Ordem fixa dos componentes, do início ao fim:
 - **Tom:** conversacional, pé no chão, humor seco. Não suavizar para texto corporativo genérico.
 - **Nada de fato sem fonte** no dossiê. Casos ilustrativos são ficção marcada. Relatos do autor são reais.
 - **Ernesto** aparece só no prefácio e no fechamento do Estudo Final — em nenhum outro lugar.
-- **Asterisco:** só em termos que um leitor de fora da área teria dificuldade. Lista em `termos.py` (33 termos). Fora da lista de propósito: IA, BI, dashboard, métrica, copiloto, agente de IA, dado confidencial, Power BI, Power Query, piloto. O termo aparece **sublinhado em verde** com tooltip — o `*` não aparece na tela.
+- **Asterisco:** só em termos que um leitor de fora da área teria dificuldade. Lista em `termos.py` (49 termos). Fora da lista de propósito: IA, BI, dashboard, métrica, copiloto, agente de IA, dado confidencial, Power BI, Power Query, piloto. O termo aparece **sublinhado em verde** com tooltip — o `*` não aparece na tela.
 - **Etiquetas de empresa** (`empresas.py`): Stanley Black & Decker, dbt Labs, Gartner, Forrester, Microsoft, ThoughtSpot, Anthropic, Qlik, KDnuggets, Merriam-Webster — sublinhado + tooltip na 1ª aparição de cada estudo.
 - **Cronologia do autor:** 16 anos office boy na Bristol-Myers (2005) → Kimberly-Clark (2006-2012) → Newell (2012-2017, 1º BI na raça em 2013) → Stanley Black & Decker (2017-2025, 4 funções) → saída fim de 2025 → 3 meses em Portugal em 2026 → escrita em 2026.
 - **Memórias do "Da Minha Trajetória" não se repetem entre estudos.**
@@ -164,9 +165,9 @@ Relatório completo em `dossie-fontes-pesquisa.md`, seção 8. Resumo:
 | Yampolskiy (DOAC 04/09/2025) | 60% dos empregos substituíveis hoje; 99% em 5 anos; "não existe plano B" | Estudos 2, 4 |
 | Yoshua Bengio (DOAC 18/12/2025) | "trabalhe no ser humano que você pode se tornar… o toque humano vai valer cada vez mais" | Estudo 10 |
 | Shane Legg (25/11/2026) | >50% de AGI mínima antes de 2028 + ensaio de economia do DeepMind Institute | Estudo 2 |
-| Jaan Tallinn (2026) | P(doom) "não chega a 70%"; roleta russa; seleção por comportamento | Estudo 2 |
+| Jaan Tallinn (2026) | P(doom) "não chega a 70%"; roleta russa; seleção por comportamento | Capítulo 2 |
 | Nate Soares (2026) | relatório da METR censurado; "o QI para destruir o mundo cai 1 ponto/ano" | Estudo 2 |
-| Stuart Russell (2026) | "não existe futuro com seres humanos e superinteligência insegura" | Estudo 2 |
+| Stuart Russell (2026) | "não existe futuro com seres humanos e superinteligência insegura" | Capíto 2 |
 | Mo Gawdat (DOAC 2023) | ⚠️ episódio de 2023; o "16.000/mês" da descrição é de 2026 (Goldman) | evitar confundir |
 | Amen + Sejnowski (DOAC 2025) | estudo MIT "Your Brain on ChatGPT": 79 vs 42 conexões — **o "47%" não está no paper** | usar os números reais |
 
@@ -187,16 +188,21 @@ Relatório completo em `dossie-fontes-pesquisa.md`, seção 8. Resumo:
 
 ## 7. PENDÊNCIAS (na ordem que faz sentido)
 
-1. **Revisão de leitura completa** — reler os 13 estudos em sequência procurando repetições,
+1. **Revisão de leitura completa** — reler os 13 capítulos em sequência procurando repetições,
    ritmo quebrado e frases ocas depois das emendas. É o passo natural agora.
-2. **Capítulos mais magros:** 7 (1.385), 10 (1.478), 5 (1.521), 9 (1.491) — estão abaixo da
-   média do artigo da Sentinela (~2.400 palavras de corpo). Dá para engrossar mais.
-3. **Capítulo 6 estourou** (2.720) — pode ser aparado se quiser uniformidade.
-4. **Figuras:** 25 ganchos definidos; o autor vai enviar as imagens. Áudios desabilitados.
-5. **Livro 1:** correção do zoom do iOS aplicada e enviada ao GitHub — confirmar no iPhone
-   que propagou. O Aprenda Mais do livro 1 funciona, mas não está no formato Sentinela
-   (o autor decidiu que não precisa converter).
-6. **Ipiranga:** repo privado criado; os PDFs e planilhas ficam fora do git por `.gitignore`.
+2. **Capítulos mais magros:** 7 (1.443), 10 (1.758), 5 (1.542), 9 (1.602) — dá para engrossar
+   mais, se o autor quiser uniformidade.
+3. **Capítulo 6 estourou** (2.792) — pode ser aparado se quiser uniformidade.
+4. **Figuras:** 25 ganchos definidos; o autor vai enviar as imagens.
+5. **Áudios do livro 2:** mapa `CHAPTER_AUDIO` já cobre as 13 seções (prefácio, 1–11, Final);
+   falta o autor soltar os `.m4a` em `site-livro-2/public/audios/` com os nomes do README
+   da pasta. Aí é build + push e os players aparecem sozinhos.
+6. **Analytics:** Cloudflare Web Analytics instalado nos dois livros (beacon sem cookies).
+   Faltam ~24h de dados; aí eu construo o painel de visitas/páginas/origens (o painel em
+   `painel-livros/` é asset reaproveitável — a camada de KPIs e gráficos serve).
+7. **Livro 1:** share + analytics + players de áudio já aplicados e publicados. Falta só o
+   alinhamento opcional de nomenclatura ("Desafio do Analista" → "Na prática", 12 ocorrências).
+8. **Ipiranga:** repo privado criado; os PDFs e planilhas ficam fora do git por `.gitignore`.
 
 ---
 
@@ -235,5 +241,24 @@ cd "..\site-livro-2"; npm run preview
   (tar.gz dos dois projetos, feitos antes da reorganização de pastas).
 - A pasta principal é `Livros\` com `01-` e `02-` — pronta para receber `03-`, `04-`...
 
-*Documento gerado em 05/12/2026. Ele mora na raiz da pasta do livro 2 e uma cópia vai em
-`site-livro-2/docs/` (versionada no GitHub).*
+*Documento gerado em 05/12/2026 e atualizado em 07/12/2026. Ele mora na raiz da pasta do
+livro 2 e uma cópia vai em `site-livro-2/docs/` (versionada no GitHub).*
+
+---
+
+## 10. O QUE MUDOU NA ÚLTIMA RODADA (07/12/2026, commit `472070a`)
+
+- **Prefácio reescrito pelo autor** e revisão de voz: a cena de abertura agora é em **2ª
+  pessoa** — o leitor *é* o Ernesto ("Você é um analista de BI de 41 anos chamado Ernesto...").
+  A voz do autor ("Deixe-me contar...") começa depois do divisor.
+- **"O mapa desta viagem"** substituído pelo texto novo (trilha em 4 etapas + Capítulo Final).
+- **Labels novas no glossário:** Power Query, Power Pivot, Power Maps, Power BI, Agentes de
+  IA e Bristol-Myers (6 verbetes criados/ativados; glossário foi a 63 verbetes).
+- **Negrito** na abertura das quatro atitudes; **link clicável** para o site do livro 1
+  (RichText ganhou suporte a `[texto](url)`).
+- **Knuth + Galuppo** incorporados (versão leve): 1 parágrafo no cap. 2 (Christmas Lecture,
+  com 3 referências novas) e 1 no cap. 10 (a síntese da parceria humano-máquina).
+- **Correções de estrada:** cap. 2 ref [20] ("gastar com tokens"); export `.txt` sem o
+  rótulo "ESTUDO FINAL" (agora "CAPÍTULO FINAL").
+- **Verificado no ar:** 2ª pessoa, mapa novo, link (anotação clicável no PDF), labels,
+  Knuth e Galuppo — todos confirmados no site publicado.

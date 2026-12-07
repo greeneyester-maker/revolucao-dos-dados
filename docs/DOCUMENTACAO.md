@@ -1,7 +1,7 @@
 # Documentação do Livro 2 — "A Revolução dos Dados na Era da IA"
 
 > José Cabral · São Paulo, 2026 · edição digital interativa
-> Última atualização desta documentação: 05/12/2026
+> Última atualização desta documentação: 07/12/2026
 
 ---
 
@@ -12,28 +12,37 @@ C:\Users\Note HP\OneDrive\Documents\Livros\
 ├── 01-Desvendando o Mundo da Análise de Dados\     <- Livro 1
 │   └── site-livro\                                (repo: desvendando-analise-de-dados)
 │
-└── 02-A Revolução dos Dados na Era da IA\         <- Livro 2  ← este documento
-    ├── livro-2\                                   FONTES DO LIVRO (a fonte da verdade)
-    │   ├── texto\                                  os 15 markdowns (prefácio + 11 capítulos + Aprenda Mais + glossário + sobre o autor)
-    │   ├── gerar_bookdata.py                       markdown -> site
-    │   ├── gerar_txt.py / gerar_md.py              markdown -> exports
-    │   ├── marcar.py / numerar.py                  marcadores de glossário e numeração
-    │   ├── termos.py                              lista curada de termos com asterisco
-    │   ├── empresas.py                            etiquetas de empresa (tooltip)
-    │   ├── auditar_asteriscos.py                  auditoria automática
-    │   ├── publicar.py                            pipeline completo (ver seção 3)
-    │   └── DOCUMENTACAO.md                        este arquivo
-    │
-    ├── site-livro-2\                               O SITE (repo: revolucao-dos-dados)
-    │   ├── manuscrito\                            espelho dos markdowns (versionado = backup)
-    │   ├── docs\                                  dossiê, exports, prompts, ABRIR-O-LIVRO-2-AQUI.html
-    │   └── src\                                   código React do site
-    │
-    ├── ABRIR-O-LIVRO-2-AQUI.html                  livro inteiro num arquivo só (duplo-clique)
-    ├── dossie-fontes-pesquisa.md                  fontes verificadas de todos os fatos
-    ├── FONTES-COMPLEMENTARES.md                   regras de uso dos PDFs de referência
-    ├── LIVRO-2-TEXTO-COMPLETO.md / .txt           export completo do livro
-    └── PROMPT-*.md                               prompts de auditoria
+├── 02-A Revolução dos Dados na Era da IA\         <- Livro 2  ← este documento
+│   ├── livro-2\                                   FONTES DO LIVRO (a fonte da verdade)
+│   │   ├── texto\                                 os 15 markdowns (prefácio + 11 capítulos +
+│   │   │                                          Aprenda Mais + glossário + sobre o autor)
+│   │   ├── gerar_bookdata.py                      markdown -> site (bookData.ts)
+│   │   ├── gerar_txt.py / gerar_md.py             markdown -> exports .txt / .md
+│   │   ├── marcar.py / numerar.py                 marcadores de glossário / numeração (inativa)
+│   │   ├── termos.py                              lista curada de termos com asterisco
+│   │   ├── empresas.py                            etiquetas de empresa (tooltip)
+│   │   ├── auditar_asteriscos.py                  auditoria automática de asteriscos
+│   │   ├── publicar.py                            pipeline completo (ver seção 3)
+│   │   ├── fix_*.py                               scripts das rodadas de revisão (histórico)
+│   │   └── DOCUMENTACAO.md                        este arquivo
+│   │
+│   ├── site-livro-2\                              O SITE (repo: revolucao-dos-dados)
+│   │   ├── manuscrito\                            espelho dos markdowns (versionado = backup)
+│   │   ├── docs\                                  dossiê, exports, prompts, ABRIR-O-LIVRO-2-AQUI.html
+│   │   ├── public\audios\                         pasta dos áudios (resumo + podcast) + README
+│   │   └── src\                                   código React do site
+│   │
+│   ├── ABRIR-O-LIVRO-2-AQUI.html                  livro inteiro num arquivo só (duplo-clique)
+│   ├── dossie-fontes-pesquisa.md                  fontes verificadas de todos os fatos
+│   ├── FONTES-COMPLEMENTARES.md                   regras de uso dos PDFs de referência
+│   ├── LIVRO-2-TEXTO-COMPLETO.md / .txt           export completo do livro
+│   ├── RETOMAR-AQUI.md                            guia de retomada (estado, pipeline, pendências)
+│   └── PROMPT-*.md                               prompts de auditoria
+│
+├── impressao-atual\                               28 PDFs novos dos dois livros (com texto selecionável)
+├── painel-livros\                                 painel de métricas (asset; ver seção 7)
+├── MIGRACAO-NOVO-NOTEBOOK.md                      inventário + setup do notebook novo
+└── requirements.txt                               stack Python do projeto
 ```
 
 **Regra de ouro:** o markdown em `livro-2/texto/` é a única fonte da verdade. O site e os exports são **gerados** — nunca editados à mão.
@@ -49,31 +58,32 @@ Cada capítulo segue esta anatomia, nesta ordem:
 | 1 | **Título** | frase + subtítulo provocativo (pergunta) |
 | 2 | **OBJETIVO** | um parágrafo: o que o leitor vai dominar |
 | 3 | **Tópico** | `## Título` em CAIXA NORMAL, faixa esmeralda de destaque |
-| 4 | **Pergunta-chave** | `### Pergunta?` — sútil (cinza, médio), sem numeração (numeração de parágrafos removida em 05/12/2026) |
+| 4 | **Pergunta-chave** | `### Pergunta?` — sútil (cinza, médio), sem numeração |
 | 5 | **Caixa branca** | campo de uma linha abaixo de cada pergunta; cresce ao escrever; resposta salva no navegador |
-| 6 | **Parágrafos** | texto corrido, sem numeração na margem (removida em 05/12/2026 — referências agora citam seções) |
-| 7 | **Resposta curta** | o primeiro parágrafo de cada bloco começa com "A resposta curta para a pergunta que abre…" |
-| 8 | **Da Minha Trajetória** | memória real e inédita + `Conexão com o estudo:` |
+| 6 | **Parágrafos** | texto corrido, sem numeração na margem (removida em 06/12/2026) |
+| 7 | **Resposta curta** | o primeiro parágrafo de cada bloco começa com "A resposta curta para a pergunta que abre..." |
+| 8 | **Da Minha Trajetória** | memória real e inédita + `Conexão com o capítulo:` |
 | 9 | **Caso Ilustrativo (Hipotético)** | O problema / O erro / A virada / A lição |
 | 10 | **IA em Ação** | 3 aplicações + 1 `Limite crítico` |
-| 11 | **Desafio do Analista** | Cenário / Sua missão (4 passos) / Checklist |
-| 12 | **Como responderia?** | 3 perguntas de recapitulação em lista, cada uma com sua caixa branca |
-| 13 | **Referências** | fontes numeradas + termos explicados no estudo |
+| 11 | **Na prática** | Cenário / O que fazer (3 passos) / Checagem rápida (2 perguntas) |
+| 12 | **Como responderia?** | 3 perguntas de recapitulação, cada uma citando a seção onde a resposta está |
+| 13 | **Referências** | fontes numeradas + data |
 
 **Regras editoriais fixas:**
-- Parágrafo de corpo: **16 a 20** por capítulo, média de **~110 palavras** cada (padrão daSentinela).
-- Só leva asterisco o termo que **um leitor de fora da área** teria dificuldade de entender. Lista em `termos.py` — hoje 33 termos. Fora da lista (sem asterisco, de propósito): IA, BI, dashboard, métrica, copiloto, agente de IA, dado confidencial, Power BI, Power Query, piloto.
-- Empresas (Stanley Black & Decker, dbt Labs, Gartner, Forrester, Microsoft, ThoughtSpot, Anthropic, Qlik, KDnuggets, Merriam-Webster) levam **etiqueta** (sublinhado + tooltip) na primeira aparição de cada estudo. Lista em `empresas.py`.
+- Parágrafos densos e completos (unidade de pensamento, sem picotar frases soltas).
+- Só leva asterisco o termo que **um leitor de fora da área** teria dificuldade de entender. Lista em `termos.py`; verbetes em `13-glossario.md`.
+- Empresas levam etiqueta (tooltip) via `empresas.py`.
 - Nenhum fato sem fonte no dossiê. Casos ilustrativos são ficção marcada. Relatos do autor são reais.
-- Ernesto aparece só no prefácio. O fio condutor é a trajetória do autor.
-- MAP: capítulos no formato novo: **6** ✅ e **8** ✅. Os demais (1-5, 7, 9-11, Aprenda Mais) ainda estão no formato anterior.
+- Ernesto aparece no prefácio e no fechamento do Capítulo Final. No prefácio, a cena de abertura é escrita na **2ª pessoa** — o leitor *é* o Ernesto.
+- Gancho de transição: cada capítulo fecha com "O que vamos ver no próximo capítulo?" (seção `## `) ou frase-ponte antes das Referências.
+- Nomenclatura: sempre **"capítulo"** (nunca "estudo"). O Capítulo Final é "Aprenda Mais: Da leitura à prática".
 
 ---
 
 ## 3. O pipeline (`python publicar.py`)
 
 ```
-1. gerar_bookdata.py   -> site-livro-2/src/data/bookData.ts   (marca termos, numera, etiquetas)
+1. gerar_bookdata.py   -> site-livro-2/src/data/bookData.ts   (marca termos, etiquetas de empresa)
 2. gerar_txt.py        -> LIVRO-2-TEXTO-COMPLETO.txt
 3. gerar_md.py         -> LIVRO-2-TEXTO-COMPLETO.md
 4. auditar_asteriscos.py -> precisa dar "asteriscos orfaos: 0"
@@ -85,7 +95,10 @@ Cada capítulo segue esta anatomia, nesta ordem:
 ```
 
 **Depois de cada `git push`, o site atualiza sozinho** em
-`https://greeneyester-maker.github.io/revolucao-dos-dados/` (as URLs antigas — `livro2-depois-do-dashboard` e `livro2-revolucao-dos-dados` — foram aposentadas de propósito).
+`https://greeneyester-maker.github.io/revolucao-dos-dados/` (propagação de 1 a 3 minutos;
+para conferir: `Ctrl+F5` ou abrir com `?z=` na URL). O repositório antigo
+`livro2-depois-do-dashboard` foi **excluído**; o nome anterior `livro2-revolucao-dos-dados`
+redireciona automaticamente para o novo.
 
 ---
 
@@ -93,7 +106,7 @@ Cada capítulo segue esta anatomia, nesta ordem:
 
 1. Edite o markdown em `livro-2/texto/NN-capitulo-NN.md` (nunca o `.ts`, nunca o `.txt`).
 2. Rode `python publicar.py`.
-3. Confira em `http://localhost:4173/` (subir o preview: ver seção 5).
+3. Confira no preview (seção 5) ou imprimindo o site (seção 6).
 4. Rode `python publicar.py --git "o que mudou"`.
 
 ### Convenções do markdown
@@ -110,17 +123,18 @@ Cada capítulo segue esta anatomia, nesta ordem:
 ### Pergunta-chave que abre o bloco?      <- h3: sem numeração
 
 Parágrafo de corpo. A resposta curta para a pergunta que abre a seção: ...
-                                          <- parágrafo: sem numeração
+
+- **Termo em negrito:** listas com bullet (`- `) ficam fora da contagem de parágrafos.
 
 ---
 
 ## Da Minha Trajetória
 
-**TÍTULO DO QUADRO**                     <- vemára subtítulo do quadro
+**TÍTULO DO QUADRO**
 
 Texto da memória real...
 
-**Conexão com o estudo:** ...
+**Conexão com o capítulo:** ...
 
 ---
 
@@ -130,15 +144,22 @@ Texto da memória real...
 ## IA em Ação — como a máquina acelera esta etapa
 - item 1 / item 2 / item 3 / item 4 (Limite crítico)
 
-## Desafio do Analista
-**Cenário:** ... **Sua missão:** 1..4  **Checklist:** - itens
+## Na prática
+**Cenário:** ... **O que fazer:** 1..3  **Checagem rápida:** 2 perguntas
 
 ## Como responderia?
-*Pergunta para você: Pergunta de recapitulação?*   (3x, com maiúscula depois dos dois-pontos)
+*Pergunta para você: Pergunta de recapitulação? (na seção "Título da ### que responde")*
 
 ## Referências
-[1] Fonte.data. Disponível em: ...
+[1] Fonte. data. Disponível em: ...
 ```
+
+**Links** usam sintaxe markdown `[texto](https://...)` — o renderizador (`src/lib/richText.ts`)
+converte em link clicável; nos exports `.txt` viram `texto (url)`.
+
+**Áudios:** os caminhos ficam em `CHAPTER_AUDIO` (`src/components/book/ChapterAudioPlayer.tsx`);
+nomes de arquivo e pasta em `public/audios/README.md`. Sem o arquivo, o player mostra
+"Áudio resumo em breve" / "Podcast em breve" — a interface não quebra.
 
 ---
 
@@ -150,52 +171,74 @@ cd "C:\Users\Note HP\OneDrive\Documents\Livros\02-A Revolução dos Dados na Era
 python publicar.py
 
 # publicar e subir para o GitHub
-python publicar.py --git "cap 8 convertido ao modelo Sentinela"
+python publicar.py --git "o que mudou"
 
-# ver o livro no computador (preview)
+# ver o livro no computador (preview, porta 4173)
 cd "..\site-livro-2"
-npm run preview
+npm.cmd run preview
 
 # livro sem servidor nenhum (duplo-clique)
 ..\ABRIR-O-LIVRO-2-AQUI.html
 
-# auditoria rápida
+# auditoria rápida de asteriscos
 python auditar_asteriscos.py
 ```
 
+**Imprimir o site para auditoria** (PDF com texto selecionável, via Edge headless):
+```
+msedge --headless --disable-gpu --virtual-time-budget=20000 --print-to-pdf=saida.pdf "https://greeneyester-maker.github.io/revolucao-dos-dados/#/capitulo/capitulo-1"
+```
+Os 28 PDFs atuais estão em `Livros\impressao-atual\`.
+
 ---
 
-## 6. Identidade visual
+## 6. Identidade visual e funcionalidades
 
 | Uso | Cor |
 |---|---|
 | Cor principal (destaque, links, bordas) | verde esmeralda `oklch(46% 0.095 164)` |
 | Fundo | branco / cinza muito claro |
 | Texto | escuro de alto contraste |
-| Categorias dos quadros | **todas na mesma família do verde 164**, variando só a luminosidade (trajetória 0.78, caso 0.72, IA 0.76, desafio 0.66) — sem amarelo, sem laranja, sem azul |
-| Termo de glossário | verde + sublinhado pontilhado + tooltip (sem asterisco na tela) |
+| Categorias dos quadros | todas na mesma família do verde 164, variando só a luminosidade |
+| Termo de glossário | verde + sublinhado pontilhado + tooltip (o asterisco aparece na impressão) |
 | Etiqueta de empresa | mesmo estilo, ícone de prédio |
 
-Funcionalidades do leitor: barra lateral com progresso (salvo no navegador), busca no livro (`Ctrl K`), tamanho de fonte `P / M / G`, modo claro/escuro, **Modo Foco** (oculta imagens e os quatro quadros de apoio), glossário interativo, caixas de resposta que crescem, "marcar como lido", apoio ao autor via Pix.
+Funcionalidades do leitor: barra lateral com progresso (salvo no navegador), busca no livro
+(`Ctrl K`), tamanho de fonte P/M/G, tema claro/escuro, modo foco, checklists com persistência,
+glossário completo, apoio via Pix, **player de áudio** (Resumo/Podcast) no prefácio, nos 11
+capítulos e no Capítulo Final, **botão Compartilhar** no topo e no fim de cada capítulo
+(link do capítulo, copiar, LinkedIn, WhatsApp, e-mail, compartilhamento nativo e QR Code) e
+**Cloudflare Web Analytics** (beacon sem cookies, sem banner de consentimento).
 
 ---
 
-## 7. Estado do trabalho (05/12/2026)
+## 7. Estado do trabalho (07/12/2026)
 
-| Capítulo | Palavras | Formato Sentinela | Observação |
-|---|---|---|---|
-| Prefácio | 1.456 | próprio | tem a "Caixa do prefácio" com 3 perguntas |
-| 1 | 1.735 | ❌ | a converter |
-| 2 | 2.186 | ❌ | a converter + pesquisa dos fundadores (Tallinn, Legg, Russell, Soares, Musk, Suleyman) |
-| 3 | 1.805 | ❌ | a converter |
-| 4 | 1.433 | ❌ | a converter; memória do SAP S/4HANA + Snowflake |
-| 5 | 1.321 | ❌ | a converter |
-| **6** | 3.684 | ✅ | **piloto aprovado** |
-| 7 | 1.308 | ❌ | a converter; quadro reescrito com memória real (3 slides ao board em 2022) |
-| **8** | 2.876 | ✅ | **convertido** — memória nova do Daily Sales |
-| 9 | 1.542 | ❌ | a converter |
-| 10 | 1.620 | ❌ | a converter |
-| 11 | 1.690 | ❌ | a converter |
-| Aprenda Mais | 1.030 | ❌ | a converter |
+**Formato:** os 13 estudos (prefácio + capítulos 1–11 + Capítulo Final) estão **todos** no
+formato Sentinela. A numeração de parágrafos foi **removida** (06/12) e as recapitulações
+passaram a citar a seção onde a resposta está — nada quebra quando o texto muda.
 
-Backups: `C:\Users\Note HP\OneDrive\Desktop\Cabral\Backup_Livros_2026-12-04\` (tar.gz dos dois projetos, feitos antes da reorganização de pastas).
+**Rodadas já aplicadas e publicadas:**
+
+| Rodada | Conteúdo |
+|---|---|
+| Gemini 1–3 | typos, duplicações, "estudo"→"capítulo", quadros enxutos, ganchos em todos os capítulos |
+| Numeração | remoção da numeração marginal e dos ranges; recaps por seção; prefácio e docs atualizados |
+| Editorial | correções gramaticais (caps. 1, 4, 5, 7, 8, 12), enumerações em prosa → bullets, parágrafos que estavam colados em um bloco (todos os capítulos) separados de novo |
+| Compartilhar | botão + modal nos dois livros (`5284f31`) |
+| Cloudflare | beacon de analytics nos dois livros (`d095ae7`) |
+| Áudios | mapa `CHAPTER_AUDIO` com 13 seções; pasta `public/audios/` documentada (`a800802`) |
+| Prefácio | voz em 2ª pessoa (o leitor é o Ernesto), labels novas (Power Query/Pivot/Maps/BI, Agentes de IA, Bristol-Myers), negrito na abertura das 4 atitudes, link para o livro 1, "O mapa desta viagem" reescrito (`472070a`) |
+| Knuth/Galuppo | 1 parágrafo no cap. 2 (Christmas Lecture + 3 referências) e 1 no cap. 10 (parceria humano-máquina) (`472070a`) |
+| Impressos | 28 PDFs novos gerados por Edge headless e auditados (zero truncamento, zero perda de texto) |
+
+**Pendências:
+
+| # | Item | Estado |
+|---|---|---|
+| 1 | Áudios do livro 2 | aguardando os arquivos do autor em `public/audios/` (nomes no README da pasta) |
+| 2 | Painel de analytics | construir quando o Cloudflare acumular ~24h de dados (o painel em `painel-livros/` é asset reaproveitável) |
+| 3 | Livro 1: "Desafio do Analista" → "Na prática" | opcional, alinhamento de nomenclatura entre os livros |
+| 4 | Revisão de leitura completa | reler os 13 estudos em sequência no site (agora com tudo padronizado) |
+
+Backups: `C:\Users\Note HP\OneDrive\Desktop\Cabral\Backup_Livros_2026-12-04\` (tar.gz dos dois projetos).
