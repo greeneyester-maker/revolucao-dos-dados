@@ -8,7 +8,8 @@ export interface CompanyLabel {
 export type RichPart =
   | { kind: "text"; value: string }
   | { kind: "term"; value: string; entry: GlossaryEntry | null }
-  | { kind: "company"; value: string; label: string | null };
+  | { kind: "company"; value: string; label: string | null }
+  | { kind: "link"; value: string; href: string };
 
 let cachedKey = "";
 let cachedRegex: RegExp | null = null;
@@ -85,6 +86,22 @@ export function parseRichText(
 ): RichPart[] {
   const parts: RichPart[] = [];
   let consumido = 0;
+
+  // links markdown [texto](url) — prioridade sobre os demais marcadores
+  const linkRe = /\[([^\]\n]+)\]\((https?:\/\/[^)\s]+)\)/g;
+  let lm: RegExpExecArray | null;
+  while ((lm = linkRe.exec(text)) !== null) {
+    if (lm.index > consumido) {
+      parts.push(...parseRichText(text.slice(consumido, lm.index), glossary, companies));
+    }
+    parts.push({ kind: "link", value: lm[1], href: lm[2] });
+    consumido = lm.index + lm[0].length;
+  }
+  if (consumido > 0) {
+    if (consumido >= text.length) return parts;
+    text = text.slice(consumido);
+    consumido = 0;
+  }
 
   const empReg = companies.length ? buildCompanyIndex(companies) : null;
   if (empReg) {

@@ -2,11 +2,11 @@
 
 **E se eu for o próximo?**
 
-São 20h45 de uma quinta-feira de setembro de 2026. Sou um analista de BI de 41 anos chamado Ernesto e ainda estou no escritório. Não porque tenha trabalho atrasado, nem porque esteja empolgado com o próximo projeto. Mas porque, duas horas antes, li no celular uma notícia sobre demissões em massa na empresa onde trabalho — uma gigante de tecnologia. Olho para o dashboard aberto na tela. Levei três semanas para construí-lo; apresentei para a diretoria e eles adoraram. Ainda assim, pela primeira vez em dezesseis anos de carreira, uma pergunta atravessa a minha cabeça com uma clareza incômoda: e se eu for o próximo? O que mais me perturbou foi a justificativa oficial usada pela empresa. Pois é: se você pensou que a culpa caiu sobre a Inteligência Artificial, acertou.
+São 20h45 de uma quinta-feira de setembro de 2026. Você é um analista de BI de 41 anos chamado Ernesto e ainda está no escritório. Não porque tem trabalho atrasado, nem porque está empolgado com o seu próximo projeto. Mas porque, duas horas antes, leu no celular uma notícia sobre demissões em massa na empresa onde trabalha — uma gigante de tecnologia. Você olha para o dashboard aberto na tela. Levou três semanas para construí-lo; apresentou para a diretoria e eles adoraram. Ainda assim, pela primeira vez em dezesseis anos de carreira, uma pergunta atravessa a sua cabeça com uma clareza incômoda: e se você for o próximo? O que mais o perturbou foi a justificativa oficial usada pela empresa. Pois é: se você pensou que a culpa caiu sobre a Inteligência Artificial, acertou.
 
-Ernesto não está sozinho nessa. Na verdade, há milhares de profissionais vivendo exatamente esse dilema e perdendo seus empregos pelo mesmo motivo: a Inteligência Artificial (IA). Não precisamos escolher um lado nessa história — o cenário vai mudar de qualquer maneira, e a forma como você enxerga essa transformação depende diretamente da cadeira em que está sentado. Se você está em um escritório confortável ou trabalhando em home office com estabilidade, talvez tudo isso soe menos ameaçador. Mas se você já foi atingido por um lay-off ou por um corte sem explicação clara, sabe exatamente o peso dessa sensação.
+Você não está sozinho nessa. Na verdade, há milhares de profissionais vivendo exatamente esse dilema e perdendo seus empregos pelo mesmo motivo: a Inteligência Artificial (IA). Não precisamos escolher um lado nessa história — o cenário vai mudar de qualquer maneira, e a forma como você enxerga essa transformação depende diretamente da cadeira em que está sentado. Se você está em um escritório confortável ou trabalhando em home office com estabilidade, talvez tudo isso soe menos ameaçador. Mas se você já foi atingido por um lay-off ou por um corte sem explicação clara, sabe exatamente o peso dessa sensação.
 
-A vida não para, e precisamos encarar o fato de que atravessamos uma virada histórica. Alguns de nós já presenciamos outras revoluções tecnológicas, mas esta chegou rápido demais e pegou quase todo mundo de surpresa. Ao longo desta leitura, vamos separar o que é ruído do que é fato — e o que é pura ficção.
+A vida não para, e você precisa encarar o fato de que está atravessando uma virada histórica. Você já presenciou outras revoluções tecnológicas, mas esta chegou rápido demais e pegou quase todo mundo de surpresa. Ao longo desta leitura, vamos separar o que é ruído do que é fato — e o que é pura ficção.
 
 Uma pergunta, porém, fica no ar: por que esse medo apareceu justo agora?
 
@@ -36,7 +36,7 @@ Vou direto ao ponto, porque você merece clareza antes de teoria.
 
 **O que não está indo embora** é o trabalho de decidir: auditar um número antes de ele virar decisão, governar uma métrica para que signifique a mesma coisa em três países, traduzir um resultado em ação financeira, dizer "não" para um gráfico bonito que mente. Nenhum modelo faz isso sozinho. A prova mais simples está na própria economia: enquanto demissões pipocam, o mesmo mercado não encontra gente para as vagas que sobram — porque o perfil mudou, não porque o trabalho acabou.
 
-O que fazer para se adaptar, então? Quatro atitudes, que atravessam os capítulos 4 a 11:
+**O que fazer para se adaptar, então? Quatro atitudes, que atravessam os capítulos 4 a 11:**
 
 1. **Aprofunde o que a máquina não pode fazer por você** — modelagem dimensional, SQL analítico, definição rigorosa de KPI, qualidade de dados. A barra vertical do seu perfil em T.
 2. **Amplie o que a máquina não entende** — comercial, financeiro, cadeia de suprimentos (supply chain), margem, ruptura. A barra horizontal do seu perfil em T.
@@ -51,21 +51,21 @@ Comecei aos dezesseis anos como office boy interno na Bristol-Myers, levando doc
 
 Em 2013, já na Newell Brands, descobri o Power Query, o Power Pivot, o Power Maps e o Access. Juntei tudo e montei o que considero meu primeiro BI de verdade, com milhões de registros. Não existia IA, não existia tutorial em português, não existia ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Era na raça. Esse trabalho chamou a atenção do VP Latam, e dali nasceu o Business Review — um relatório 360 graus que abastecia a empresa inteira. A estrutura era minha. A parte do insight, da pergunta e da resposta, também.
 
-Meu primeiro livro, Desvendando o Mundo da Análise de Dados, conta os cases da minha última jornada corporativa, na Stanley Black & Decker, onde atuei na implementação de projetos com arquitetura completa: Snowflake, SQL, Power BI, governança e modelo dimensional. Em 2025, saí de lá; em 2026, fiz uma pausa estratégica, passei três meses em Portugal estudando e conhecendo a terra do meu avô e depois disso, voltei ao Brasil. Nas horas vagas, trabalho como escritor independente e vou admitir... eu escrevo com um parceiro que não existia em 2013 — a inteligência artificial —, e a lição que tiro disso é a mesma de sempre: a ferramenta muda, a disciplina de quem usa é que decide o resultado.
+Meu primeiro livro, [Desvendando o Mundo da Análise de Dados](https://greeneyester-maker.github.io/desvendando-analise-de-dados/), conta os cases da minha última jornada corporativa, na Stanley Black & Decker, onde atuei na implementação de projetos com arquitetura completa: Snowflake, SQL, Power BI, governança e modelo dimensional. Em 2025, saí de lá; em 2026, fiz uma pausa estratégica, passei três meses em Portugal estudando e conhecendo a terra do meu avô e depois disso, voltei ao Brasil. Nas horas vagas, trabalho como escritor independente e vou admitir... eu escrevo com um parceiro que não existia em 2013 — a inteligência artificial —, e a lição que tiro disso é a mesma de sempre: a ferramenta muda, a disciplina de quem usa é que decide o resultado.
 
 ---
 
 ## O mapa desta viagem
 
-Onze capítulos, uma pergunta: o que fazer, na prática, quando a máquina faz o que eu fazia? O livro caminha em quatro tempos, e cada capítulo responde ao anterior.
+Onze capítulos, uma pergunta central: o que fazer, na prática, quando a máquina passa a executar o que você fazia? Em vez de teoria solta, este livro funciona como uma trilha em quatro etapas — cada passo responde à dúvida deixada pelo anterior.
 
-O primeiro tempo é o diagnóstico. O Capítulo 1 mostra o que está acontecendo no mercado brasileiro, com números; o Capítulo 2 reúne o que dizem os líderes que constroem a IA — e o que eles pedem, de concreto, em vez do que profetizam.
+Primeiro, o diagnóstico do terreno: os números reais do mercado brasileiro (Capítulo 1) e o que os criadores da IA realmente pedem longe do hype (Capítulo 2).
 
-O segundo tempo é o ofício. O Capítulo 3 explica o que a máquina absorveu do seu trabalho e o que ela não faz; os Capítulos 4 e 5 são as duas barras do perfil — o fundamento técnico que ela pressupõe e a linguagem de negócio que ela não entende.
+Depois, a anatomia do ofício: o que a automação absorveu da sua semana (Capítulo 3), o alicerce técnico que ela pressupõe (Capítulo 4) e a tradução de negócio que ela não consegue fazer (Capítulo 5).
 
-O terceiro tempo é o chão de fábrica. O Capítulo 6 mostra por que a mesma pergunta dá três respostas e como a camada semântica acaba com a briga; o Capítulo 7 trata da confiança e da alucinação analítica; o Capítulo 8 é a economia da atenção — por que publicar mais pode diminuir a sua influência; o Capítulo 9 é a soberania dos dados.
+Em seguida, o chão de fábrica: como criar uma fonte única da verdade (Capítulo 6), auditar números antes da reunião (Capítulo 7), vencer a guerra pela atenção da diretoria (Capítulo 8) e proteger dados sensíveis dentro da lei (Capítulo 9).
 
-O quarto tempo é você. O Capítulo 10 descreve o profissional que ninguém substitui; o Capítulo 11 é o mapa de ação, com o que fazer na segunda-feira. O Capítulo Final fecha com o compromisso.
+Por último, você no controle: o novo perfil profissional que o mercado valoriza (Capítulo 10), o plano de noventa dias para começar na segunda-feira (Capítulo 11) e o compromisso final que tira o conhecimento do papel (Capítulo Final).
 
 Nada aqui é artigo solto: cada capítulo abre dizendo de onde você vem e fecha dizendo para onde vai.
 

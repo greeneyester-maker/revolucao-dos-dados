@@ -63,6 +63,8 @@ Os pesquisadores de risco chegaram com a conta do que pode dar errado. Jaan Tall
 Do lado do negócio, a conversa é menos sobre profecia e mais sobre conta. Mustafa Suleyman, CEO de IA da Microsoft, previu que a maioria das tarefas de colarinho branco em computador estará totalmente automatizada em 12 a 18 meses — e, ao mesmo tempo, classificou os modelos atuais como motores de completamento de sequência, internamente vazados. Alex Hormozi, empresário e autor da série $100M, documenta o outro lado: uma empresa trocou 11 assistentes virtuais de US$ 11 mil por mês por um sistema de IA que custou US$ 350 mil — três anos de custo, para resolver algo que não era a restrição do negócio. E Ed Zitron, crítico de tecnologia e CEO da EZPR, é o contraponto honesto: um estudo da própria OpenAI, segundo ele, **não encontrou correlação entre gastar com tokens e aumentar a receita por funcionário**.
 
 O que as doze cadeiras dizem juntas: ninguém concorda, e as pessoas que mais sabem são as que menos prometem. A única unanimidade é a de Amodei — parem de adoçar. Para você, a leitura é a mesma nos dois extremos: **quem audita, define e responde pelo número não depende de qual profecia vai se cumprir.**
+
+E há uma prova recente de que essa disposição de reconsiderar não é fraqueza — é grandeza. Em dezembro de 2026, Donald Knuth, uma das maiores referências da história da computação, dedicou sua tradicional Christmas Lecture anual à relação entre a inteligência artificial e sua obra monumental, The Art of Computer Programming. Segundo o relato publicado após a palestra, ferramentas de IA passaram a auxiliar pesquisadores na descoberta de uma quantidade impressionante de erros na obra dele. Aos 88 anos, em vez de tratar a capacidade da máquina como ameaça ao seu legado, Knuth a tratou como chance de revisitar problemas, aprofundar o entendimento e continuar exercendo o ofício. Como escreveu o engenheiro Fabio Galuppo sobre o episódio: a verdadeira grandeza intelectual não está em nunca estar errado, mas na disposição permanente de aprender, reconsiderar e evoluir. Se o homem que escreveu a bíblia da programação revisa as próprias convicções sem drama, você pode rever a sua opinião sobre a máquina sem medo de parecer perdido.
 ---
 ## E se eles estiverem certos?
 ### Se os fundadores estiverem certos, qual é o seu papel num mundo onde pensar ficou barato?
@@ -129,4 +131,10 @@ Se ninguém lá dentro sabe ao certo o que vem pela frente, discutir profecia de
 [17] Suleyman, Mustafa. Previsão de automação de tarefas white-collar em 12 a 18 meses (Financial Times, 02/2026) e ensaio *A warning about model welfare*, 16/09/2026.
 [18] Yampolskiy, Roman. "Em cinco anos, 99% de desemprego; 60% dos empregos substituíveis hoje". The Diary of a CEO, 04/09/2025. youtube.com/watch?v=UclrVWafRAI.
 [19] Hormozi, Alex. Caso dos 11 assistentes virtuais (US$ 11 mil/mês) substituídos por um sistema de US$ 350 mil. The Diary of a CEO, 20/07/2026. youtube.com/watch?v=HwmwyBgzj8c.
-[20] Zitron, Ed. Estudo da OpenAI sem correlação entre gasto com tokens e receita por funcionário. The Diary of a CEO, 27/08/2026. youtube.com/watch?v=Lf5oqGOCRCM.
+[20] Zitron, Ed. Estudo da OpenAI sem correlação entre gastar com tokens e receita por funcionário. The Diary of a CEO, 27/08/2026. youtube.com/watch?v=Lf5oqGOCRCM.
+
+[21] Galuppo, Fabio. "Donald Knuth, a inteligência artificial e o futuro dos profissionais da computação". LinkedIn, 06/12/2026.
+
+[22] Knuth, Donald E. *Claude's Cycles* (2026). cs.stanford.edu/~knuth/papers/claude-cycles.pdf.
+
+[23] Knuth, Donald E. 30th Annual Christmas Lecture, 03/12/2026. cs.stanford.edu/~knuth/news.html.

@@ -40,6 +40,8 @@ Yoshua Bengio — um dos três pais da IA moderna, o cientista mais citado do mu
 
 Leia isso como quem lê um mapa do mercado. Bengio não disse "aprenda a programar". Disse que a parte de nós que persiste é justamente a que não se terceiriza: cuidar, explicar, sustentar uma decisão, estar presente. Para o profissional de BI, a tradução é esta: a máquina terá todos os dentes técnicos que existirem. O dente que ela não pode ter é o de responder por alguém — assinar embaixo, olhar no olho, dizer "eu confiro". É por isso que o pente deste livro não é uma lista de cursos. É uma lista de responsabilidades que você assume — e cada dente que você adiciona é mais uma responsabilidade que a empresa pode te dar.
 
+E existe uma descrição honesta dessa parceria. O engenheiro Fabio Galuppo resumiu, em uma reflexão pública, a síntese que recebeu de um assistente de IA depois de trabalhar com ele: você traz experiência profissional, repertório cultural, intuição, criatividade, julgamento crítico e propósito; a máquina contribui com capacidade de síntese, exploração de alternativas, conhecimento multidisciplinar e velocidade de elaboração. A máquina não é oráculo, não é autoridade incontestável e não substitui a sua capacidade de pensar — é um instrumento que amplia o seu alcance, num processo iterativo de investigação, experimentação, questionamento e validação. A responsabilidade pelas decisões permanece humana.
+
 ## Como escolher seus dentes sem se dispersar
 ### Como escolher os seus dentes sem virar um catálogo de cursos?
 Três critérios, nessa ordem:
@@ -100,3 +102,5 @@ Se o Capítulo 10 desenhou o profissional, o Capítulo 11 é o plano de noventa 
 [6] DataCamp. *The State of Data & AI Literacy 2025*.
 [7] Hassabis, Demis. Stanford GSB, 18/06/2026 ("combine as ferramentas com outro domínio no qual você já é especialista").
 [8] Relato do autor: atuação como ponte entre TI e negócio na SBD (descrito em *Desvendando o Mundo da Análise de Dados*, 2026).
+
+[9] Galuppo, Fabio. "Donald Knuth, a inteligência artificial e o futuro dos profissionais da computação". LinkedIn, 06/12/2026.

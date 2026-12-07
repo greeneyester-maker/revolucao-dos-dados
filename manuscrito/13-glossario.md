@@ -4,6 +4,8 @@
 
 **Agente** — programa de IA que executa tarefas com alguma autonomia: recebe uma instrução, escolhe os passos e devolve o resultado. No livro, o agente é a máquina que produz — aprovar, auditar e responder pelo resultado continua sendo trabalho de gente.
 
+**Agentes de IA** — programas de IA que executam tarefas com alguma autonomia: recebem uma instrução, escolhem os passos e devolvem o resultado. No livro, o agente é a máquina que produz — aprovar, auditar e responder pelo resultado continua sendo trabalho de gente.
+
 **AGI (Inteligência Geral Artificial)** — máquina hipotética capaz de qualquer tarefa intelectual humana. Nenhum sistema atual chegou lá; as estimativas variam de "alguns anos" a "décadas".
 
 **AI Act** — Regulamento (EU) 2024/1689, a lei europeia de IA: organiza os sistemas por nível de risco. Transparência de conteúdo gerado por IA vale desde 2/8/2026; alto risco foi adiado pelo Digital Omnibus para 2/12/2027.
@@ -19,6 +21,8 @@
 **BI (Business Intelligence)** — conjunto de práticas e ferramentas que transformam dados brutos em informação para decisão. Não é uma ferramenta: é uma disciplina.
 
 **BI slop** — lixo analítico: gráficos e relatórios gerados com IA, sem curadoria, que ninguém lê. Vem de "slop", palavra do ano de 2025 do Merriam-Webster.
+
+**Bristol-Myers** — farmacêutica global onde o autor começou, aos dezesseis anos, como office boy interno.
 
 **Camada semântica** — o dicionário certificado da empresa: centraliza as definições de métricas, dimensões e regras, e serve a mesma resposta para dashboards, planilhas e agentes. A Gartner a trata como infraestrutura crítica; a Forrester, como "plano de controle".
 
@@ -91,6 +95,10 @@
 **Piloto (de IA)** — projeto experimental de IA em ambiente controlado. O estudo do MIT (2025) mostra que 95% dos pilotos corporativos não entregam retorno mensurável — geralmente por falha de integração e dados, não de modelo.
 
 **Power BI** — plataforma de BI da Microsoft para criar relatórios e painéis. Base de muitos projetos do autor.
+
+**Power Maps** — extensão do Excel que transformava dados em mapas 3D; uma das primeiras ferramentas de BI da Microsoft, antes do Power BI.
+
+**Power Pivot** — complemento do Excel para modelar dados em memória e criar relações entre tabelas; um dos primeiros motores de modelagem usados em projetos de BI.
 
 **Power Query** — ferramenta de preparação e transformação de dados do Power BI e do Excel.
 

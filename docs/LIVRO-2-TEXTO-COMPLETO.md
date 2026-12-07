@@ -19,11 +19,11 @@ Observações para o revisor:
 
 **E se eu for o próximo?**
 
-São 20h45 de uma quinta-feira de setembro de 2026. Sou um analista de BI de 41 anos chamado Ernesto e ainda estou no escritório. Não porque tenha trabalho atrasado, nem porque esteja empolgado com o próximo projeto. Mas porque, duas horas antes, li no celular uma notícia sobre demissões em massa na empresa onde trabalho — uma gigante de tecnologia. Olho para o dashboard aberto na tela. Levei três semanas para construí-lo; apresentei para a diretoria e eles adoraram. Ainda assim, pela primeira vez em dezesseis anos de carreira, uma pergunta atravessa a minha cabeça com uma clareza incômoda: e se eu for o próximo? O que mais me perturbou foi a justificativa oficial usada pela empresa. Pois é: se você pensou que a culpa caiu sobre a Inteligência Artificial, acertou.
+São 20h45 de uma quinta-feira de setembro de 2026. Você é um analista de BI de 41 anos chamado Ernesto e ainda está no escritório. Não porque tem trabalho atrasado, nem porque está empolgado com o seu próximo projeto. Mas porque, duas horas antes, leu no celular uma notícia sobre demissões em massa na empresa onde trabalha — uma gigante de tecnologia. Você olha para o dashboard aberto na tela. Levou três semanas para construí-lo; apresentou para a diretoria e eles adoraram. Ainda assim, pela primeira vez em dezesseis anos de carreira, uma pergunta atravessa a sua cabeça com uma clareza incômoda: e se você for o próximo? O que mais o perturbou foi a justificativa oficial usada pela empresa. Pois é: se você pensou que a culpa caiu sobre a Inteligência Artificial, acertou.
 
-Ernesto não está sozinho nessa. Na verdade, há milhares de profissionais vivendo exatamente esse dilema e perdendo seus empregos pelo mesmo motivo: a Inteligência Artificial (IA). Não precisamos escolher um lado nessa história — o cenário vai mudar de qualquer maneira, e a forma como você enxerga essa transformação depende diretamente da cadeira em que está sentado. Se você está em um escritório confortável ou trabalhando em home office com estabilidade, talvez tudo isso soe menos ameaçador. Mas se você já foi atingido por um lay-off* ou por um corte sem explicação clara, sabe exatamente o peso dessa sensação.
+Você não está sozinho nessa. Na verdade, há milhares de profissionais vivendo exatamente esse dilema e perdendo seus empregos pelo mesmo motivo: a Inteligência Artificial (IA). Não precisamos escolher um lado nessa história — o cenário vai mudar de qualquer maneira, e a forma como você enxerga essa transformação depende diretamente da cadeira em que está sentado. Se você está em um escritório confortável ou trabalhando em home office com estabilidade, talvez tudo isso soe menos ameaçador. Mas se você já foi atingido por um lay-off* ou por um corte sem explicação clara, sabe exatamente o peso dessa sensação.
 
-A vida não para, e precisamos encarar o fato de que atravessamos uma virada histórica. Alguns de nós já presenciamos outras revoluções tecnológicas, mas esta chegou rápido demais e pegou quase todo mundo de surpresa. Ao longo desta leitura, vamos separar o que é ruído do que é fato — e o que é pura ficção.
+A vida não para, e você precisa encarar o fato de que está atravessando uma virada histórica. Você já presenciou outras revoluções tecnológicas, mas esta chegou rápido demais e pegou quase todo mundo de surpresa. Ao longo desta leitura, vamos separar o que é ruído do que é fato — e o que é pura ficção.
 
 Uma pergunta, porém, fica no ar: por que esse medo apareceu justo agora?
 
@@ -33,7 +33,7 @@ Deixe-me contar o que aconteceu comigo há cerca de um ano, porque eu também se
 
 ## Por que o medo apareceu justo agora?
 
-Em duas décadas de carreira — mais de uma delas vivendo o dia a dia de BI e Analytics —, vi tecnologias nascerem e morrerem. No início, o Excel avançado era o rei, e quem dominava VBA era tratado como o grande especialista em dados. Depois vieram os suplementos: Power Query, Power Pivot, Power Maps e, mais adiante, o popular Power BI*, queridinho das empresas. Hoje, vivemos o hype dos dashboards em HTML gerados por IA em poucos cliques. E o detalhe é que ela não veio sozinha: trouxe consigo seus agentes — os Agentes de IA.
+Em duas décadas de carreira — mais de uma delas vivendo o dia a dia de BI e Analytics —, vi tecnologias nascerem e morrerem. No início, o Excel avançado era o rei, e quem dominava VBA era tratado como o grande especialista em dados. Depois vieram os suplementos: Power Query*, Power Pivot*, Power Maps* e, mais adiante, o popular Power BI*, queridinho das empresas. Hoje, vivemos o hype dos dashboards em HTML gerados por IA em poucos cliques. E o detalhe é que ela não veio sozinha: trouxe consigo seus agentes — os Agentes de IA*.
 
 Nenhuma das ondas anteriores me assustou tanto quanto esta. E, parando para pensar, faz todo sentido. Antes, tínhamos tempo para absorver cada mudança. Agora, não: tudo se transforma em velocidade acelerada e, se você estiver lendo este livro em 2027 ou 2028, muita coisa já terá mudado novamente.
 
@@ -53,7 +53,7 @@ Vou direto ao ponto, porque você merece clareza antes de teoria.
 
 **O que não está indo embora** é o trabalho de decidir: auditar um número antes de ele virar decisão, governar uma métrica para que signifique a mesma coisa em três países, traduzir um resultado em ação financeira, dizer "não" para um gráfico bonito que mente. Nenhum modelo faz isso sozinho. A prova mais simples está na própria economia: enquanto demissões pipocam, o mesmo mercado não encontra gente para as vagas que sobram — porque o perfil mudou, não porque o trabalho acabou.
 
-O que fazer para se adaptar, então? Quatro atitudes, que atravessam os capítulos 4 a 11:
+**O que fazer para se adaptar, então? Quatro atitudes, que atravessam os capítulos 4 a 11:**
 
 1. **Aprofunde o que a máquina não pode fazer por você** — modelagem dimensional, SQL* analítico, definição rigorosa de KPI*, qualidade de dados. A barra vertical do seu perfil em T*.
 2. **Amplie o que a máquina não entende** — comercial, financeiro, cadeia de suprimentos (supply chain), margem, ruptura*. A barra horizontal do seu perfil em T.
@@ -64,25 +64,25 @@ O que fazer para se adaptar, então? Quatro atitudes, que atravessam os capítul
 
 ## Quem sou eu para escrever isto
 
-Comecei aos dezesseis anos como office boy interno na Bristol-Myers, levando documentos entre departamentos. Na Kimberly-Clark, já como assistente, construí meus primeiros controles no Excel — entre eles, uma planilha simples que organizava as amostras de produto que os vendedores levavam para os clientes. Saímos do "papel de pão" para algo que qualquer pessoa podia consultar.
+Comecei aos dezesseis anos como office boy interno na Bristol-Myers*, levando documentos entre departamentos. Na Kimberly-Clark, já como assistente, construí meus primeiros controles no Excel — entre eles, uma planilha simples que organizava as amostras de produto que os vendedores levavam para os clientes. Saímos do "papel de pão" para algo que qualquer pessoa podia consultar.
 
 Em 2013, já na Newell Brands, descobri o Power Query, o Power Pivot, o Power Maps e o Access. Juntei tudo e montei o que considero meu primeiro BI de verdade, com milhões de registros. Não existia IA, não existia tutorial em português, não existia ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Era na raça. Esse trabalho chamou a atenção do VP Latam, e dali nasceu o Business Review — um relatório 360 graus que abastecia a empresa inteira. A estrutura era minha. A parte do insight, da pergunta e da resposta, também.
 
-Meu primeiro livro, Desvendando o Mundo da Análise de Dados, conta os cases da minha última jornada corporativa, na Stanley Black & Decker, onde atuei na implementação de projetos com arquitetura completa: Snowflake*, SQL, Power BI, governança e modelo dimensional. Em 2025, saí de lá; em 2026, fiz uma pausa estratégica, passei três meses em Portugal estudando e conhecendo a terra do meu avô e depois disso, voltei ao Brasil. Nas horas vagas, trabalho como escritor independente e vou admitir... eu escrevo com um parceiro que não existia em 2013 — a inteligência artificial —, e a lição que tiro disso é a mesma de sempre: a ferramenta muda, a disciplina de quem usa é que decide o resultado.
+Meu primeiro livro, [Desvendando o Mundo da Análise de Dados](https://greeneyester-maker.github.io/desvendando-analise-de-dados/), conta os cases da minha última jornada corporativa, na Stanley Black & Decker, onde atuei na implementação de projetos com arquitetura completa: Snowflake*, SQL, Power BI, governança e modelo dimensional. Em 2025, saí de lá; em 2026, fiz uma pausa estratégica, passei três meses em Portugal estudando e conhecendo a terra do meu avô e depois disso, voltei ao Brasil. Nas horas vagas, trabalho como escritor independente e vou admitir... eu escrevo com um parceiro que não existia em 2013 — a inteligência artificial —, e a lição que tiro disso é a mesma de sempre: a ferramenta muda, a disciplina de quem usa é que decide o resultado.
 
 ---
 
 ## O mapa desta viagem
 
-Onze capítulos, uma pergunta: o que fazer, na prática, quando a máquina faz o que eu fazia? O livro caminha em quatro tempos, e cada capítulo responde ao anterior.
+Onze capítulos, uma pergunta central: o que fazer, na prática, quando a máquina passa a executar o que você fazia? Em vez de teoria solta, este livro funciona como uma trilha em quatro etapas — cada passo responde à dúvida deixada pelo anterior.
 
-O primeiro tempo é o diagnóstico. O Capítulo 1 mostra o que está acontecendo no mercado brasileiro, com números; o Capítulo 2 reúne o que dizem os líderes que constroem a IA — e o que eles pedem, de concreto, em vez do que profetizam.
+Primeiro, o diagnóstico do terreno: os números reais do mercado brasileiro (Capítulo 1) e o que os criadores da IA realmente pedem longe do hype (Capítulo 2).
 
-O segundo tempo é o ofício. O Capítulo 3 explica o que a máquina absorveu do seu trabalho e o que ela não faz; os Capítulos 4 e 5 são as duas barras do perfil — o fundamento técnico que ela pressupõe e a linguagem de negócio que ela não entende.
+Depois, a anatomia do ofício: o que a automação absorveu da sua semana (Capítulo 3), o alicerce técnico que ela pressupõe (Capítulo 4) e a tradução de negócio que ela não consegue fazer (Capítulo 5).
 
-O terceiro tempo é o chão de fábrica. O Capítulo 6 mostra por que a mesma pergunta dá três respostas e como a camada semântica* acaba com a briga; o Capítulo 7 trata da confiança e da alucinação analítica*; o Capítulo 8 é a economia da atenção — por que publicar mais pode diminuir a sua influência; o Capítulo 9 é a soberania dos dados.
+Em seguida, o chão de fábrica: como criar uma fonte única da verdade (Capítulo 6), auditar números antes da reunião (Capítulo 7), vencer a guerra pela atenção da diretoria (Capítulo 8) e proteger dados sensíveis dentro da lei (Capítulo 9).
 
-O quarto tempo é você. O Capítulo 10 descreve o profissional que ninguém substitui; o Capítulo 11 é o mapa de ação, com o que fazer na segunda-feira. O Capítulo Final fecha com o compromisso.
+Por último, você no controle: o novo perfil profissional que o mercado valoriza (Capítulo 10), o plano de noventa dias para começar na segunda-feira (Capítulo 11) e o compromisso final que tira o conhecimento do papel (Capítulo Final).
 
 Nada aqui é artigo solto: cada capítulo abre dizendo de onde você vem e fecha dizendo para onde vai.
 
@@ -151,7 +151,7 @@ Ao final destas páginas você terá três coisas: a prova de que o paradoxo é 
 
 ### Se falta gente, por que a vaga não é preenchida?
 
-Esta é uma cena composta — montada a partir do que vejo no mercado brasileiro, com nomes e números trocados. Em agosto de 2026, uma operação de varejo em São Paulo enxugou doze pessoas do time de relatórios. O comunicado interno trazia a justificativa da moda: "reestruturação orientada por inteligência artificial". Duas semanas depois, o mesmo departamento de RH publicou uma vaga de analista de dados sênior. O anúncio pedia SQL*, modelagem dimensional, leitura de margem e — a gota de ironia — "experiência em auditoria de indicadores e construção de agentes de IA".
+Esta é uma cena composta — montada a partir do que vejo no mercado brasileiro, com nomes e números trocados. Em agosto de 2026, uma operação de varejo em São Paulo enxugou doze pessoas do time de relatórios. O comunicado interno trazia a justificativa da moda: "reestruturação orientada por inteligência artificial". Duas semanas depois, o mesmo departamento de RH publicou uma vaga de analista de dados sênior. O anúncio pedia SQL*, modelagem dimensional, leitura de margem e — a gota de ironia — "experiência em auditoria de indicadores e construção de agentes de IA*".
 
 A vaga ficou aberta noventa dias. Ninguém foi contratado. A resposta curta para a pergunta que abre o capítulo: a vaga não ficou aberta por falta de candidatos — ficou aberta porque pedia, numa só linha, duas coisas que raramente vêm juntas. Quem sabe escrever a query e montar o modelo dimensional não necessariamente sabe auditar o número antes de ele virar decisão. E quem sabe auditar, em geral, não monta o modelo. A diretoria aprendeu a pedir os dois na mesma frase; o mercado de trabalho ainda não aprendeu a entregar os dois na mesma pessoa.
 
@@ -367,6 +367,8 @@ Os pesquisadores de risco chegaram com a conta do que pode dar errado. Jaan Tall
 Do lado do negócio, a conversa é menos sobre profecia e mais sobre conta. Mustafa Suleyman, CEO de IA da Microsoft, previu que a maioria das tarefas de colarinho branco em computador estará totalmente automatizada em 12 a 18 meses — e, ao mesmo tempo, classificou os modelos atuais como motores de completamento de sequência, internamente vazados. Alex Hormozi, empresário e autor da série $100M, documenta o outro lado: uma empresa trocou 11 assistentes virtuais de US$ 11 mil por mês por um sistema de IA que custou US$ 350 mil — três anos de custo, para resolver algo que não era a restrição do negócio. E Ed Zitron, crítico de tecnologia e CEO da EZPR, é o contraponto honesto: um estudo da própria OpenAI, segundo ele, **não encontrou correlação entre gastar com tokens e aumentar a receita por funcionário**.
 
 O que as doze cadeiras dizem juntas: ninguém concorda, e as pessoas que mais sabem são as que menos prometem. A única unanimidade é a de Amodei — parem de adoçar. Para você, a leitura é a mesma nos dois extremos: **quem audita, define e responde pelo número não depende de qual profecia vai se cumprir.**
+
+E há uma prova recente de que essa disposição de reconsiderar não é fraqueza — é grandeza. Em dezembro de 2026, Donald Knuth, uma das maiores referências da história da computação, dedicou sua tradicional Christmas Lecture anual à relação entre a inteligência artificial e sua obra monumental, The Art of Computer Programming. Segundo o relato publicado após a palestra, ferramentas de IA passaram a auxiliar pesquisadores na descoberta de uma quantidade impressionante de erros na obra dele. Aos 88 anos, em vez de tratar a capacidade da máquina como ameaça ao seu legado, Knuth a tratou como chance de revisitar problemas, aprofundar o entendimento e continuar exercendo o ofício. Como escreveu o engenheiro Fabio Galuppo sobre o episódio: a verdadeira grandeza intelectual não está em nunca estar errado, mas na disposição permanente de aprender, reconsiderar e evoluir. Se o homem que escreveu a bíblia da programação revisa as próprias convicções sem drama, você pode rever a sua opinião sobre a máquina sem medo de parecer perdido.
 ---
 ## E se eles estiverem certos?
 ### Se os fundadores estiverem certos, qual é o seu papel num mundo onde pensar ficou barato?
@@ -433,7 +435,13 @@ Se ninguém lá dentro sabe ao certo o que vem pela frente, discutir profecia de
 [17] Suleyman, Mustafa. Previsão de automação de tarefas white-collar em 12 a 18 meses (Financial Times, 02/2026) e ensaio *A warning about model welfare*, 16/09/2026.
 [18] Yampolskiy, Roman. "Em cinco anos, 99% de desemprego; 60% dos empregos substituíveis hoje". The Diary of a CEO, 04/09/2025. youtube.com/watch?v=UclrVWafRAI.
 [19] Hormozi, Alex. Caso dos 11 assistentes virtuais (US$ 11 mil/mês) substituídos por um sistema de US$ 350 mil. The Diary of a CEO, 20/07/2026. youtube.com/watch?v=HwmwyBgzj8c.
-[20] Zitron, Ed. Estudo da OpenAI sem correlação entre gasto com tokens e receita por funcionário. The Diary of a CEO, 27/08/2026. youtube.com/watch?v=Lf5oqGOCRCM.
+[20] Zitron, Ed. Estudo da OpenAI sem correlação entre gastar com tokens e receita por funcionário. The Diary of a CEO, 27/08/2026. youtube.com/watch?v=Lf5oqGOCRCM.
+
+[21] Galuppo, Fabio. "Donald Knuth, a inteligência artificial e o futuro dos profissionais da computação". LinkedIn, 06/12/2026.
+
+[22] Knuth, Donald E. *Claude's Cycles* (2026). cs.stanford.edu/~knuth/papers/claude-cycles.pdf.
+
+[23] Knuth, Donald E. 30th Annual Christmas Lecture, 03/12/2026. cs.stanford.edu/~knuth/news.html.
 
 ---
 
@@ -460,7 +468,7 @@ A resposta curta para a pergunta que abre o capítulo: o trabalho de produzir fo
 ---
 ## O que a máquina absorveu (e vai absorver)
 ### Quais tarefas já foram entregues à automação — e o que elas têm em comum?
-Sejamos honestos, sem drama. Montar relatório estático é tarefa entregue: painel fixo, dados atualizados, distribuição por e-mail — a máquina faz melhor e não esquece. Limpar e consolidar na mão também: juntar cinco planilhas em uma, tirar duplicata, ajustar formato. O Power Query já fazia isso; o agente* faz por comando de voz. Responder pedido repetitivo — puxar o número que todo mundo sabe onde está, mas ninguém quer ir buscar — é a terceira. E descrever o que aconteceu ("vendas caíram 12% no trimestre") é a quarta: isso é leitura de dado, não análise. Repare no padrão: tudo o que é previsível, repetitivo e sem julgamento. É justamente a zona de conforto de muitos currículos — inclusive, durante muitos anos, a minha.
+Sejamos honestos, sem drama. Montar relatório estático é tarefa entregue: painel fixo, dados atualizados, distribuição por e-mail — a máquina faz melhor e não esquece. Limpar e consolidar na mão também: juntar cinco planilhas em uma, tirar duplicata, ajustar formato. O Power Query* já fazia isso; o agente* faz por comando de voz. Responder pedido repetitivo — puxar o número que todo mundo sabe onde está, mas ninguém quer ir buscar — é a terceira. E descrever o que aconteceu ("vendas caíram 12% no trimestre") é a quarta: isso é leitura de dado, não análise. Repare no padrão: tudo o que é previsível, repetitivo e sem julgamento. É justamente a zona de conforto de muitos currículos — inclusive, durante muitos anos, a minha.
 
 E o padrão tem uma consequência prática. Se essas quatro tarefas são a maior parte da sua semana, você não está em risco por ser ruim no que faz: está em risco por ser **bom no que a máquina faz de graça.** A pergunta honesta não é "a IA vai me substituir?" — é "quanto da minha semana eu entregaria para um agente hoje, e o que faria com o tempo que sobraria?"
 ---
@@ -522,7 +530,7 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 ---
 ## IA em Ação — como a máquina acelera esta etapa
 - Agentes de BI: plataformas como ThoughtSpot e Microsoft Fabric já oferecem agentes que consultam modelos semânticos e respondem em linguagem natural. A ThoughtSpot vende seu analista de IA, o Spotter, com uma promessa de fornecedor: responde sobre dados governados e "retorna o mesmo número toda vez" — mostrando cada passo do raciocínio. É marketing, sim — mas é o marketing que o mercado está comprando.
-- Agentes que constroem: o Power BI* de 2025/2026 permite que agentes de IA construam e refinem modelos semânticos e relatórios por prompt. A modelagem continua sendo sua; a digitação, não.
+- Agentes que constroem: o Power BI* de 2025/2026 permite que agentes de IA* construam e refinem modelos semânticos e relatórios por prompt. A modelagem continua sendo sua; a digitação, não.
 - Protocolos de contexto: o MCP* (Model Context Protocol) permite que agentes consultem suas métricas governadas fora da plataforma de BI — dentro do ChatGPT, do Claude, do ambiente de trabalho. A camada semântica sai do servidor e vai para a boca do agente.
 - Limite crítico: toda essa automação pressupõe uma coisa que a máquina não cria: **definições corretas e certificadas.** Sem isso, você automatizou o erro.
 ---
@@ -619,7 +627,7 @@ Os três hábitos têm algo em comum: nenhum exige ferramenta nova, curso caro o
 ---
 ## Da Minha Trajetória
 **O QUE A RAÇA CONSTRUIU**
-Power Query, Power Pivot, Access, tudo na unha — sem ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Foi nessa raça que construí o músculo que ainda uso hoje: a suspeita metódica. Sei onde um número costuma se esconder quando está errado. E é esse músculo, e não a velocidade, que a máquina pede emprestado.
+Power Query*, Power Pivot*, Access, tudo na unha — sem ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Foi nessa raça que construí o músculo que ainda uso hoje: a suspeita metódica. Sei onde um número costuma se esconder quando está errado. E é esse músculo, e não a velocidade, que a máquina pede emprestado.
 
 Anos depois, na Stanley Black & Decker, esse músculo foi testado em escala. Na migração para o SAP S/4HANA e o Snowflake*, com times nos Estados Unidos, na Índia e na América Latina, a tentação era a de sempre: copiar a estrutura antiga e seguir. Fizemos o contrário — paramos para definir o grão de cada tabela de fatos e a regra de cada métrica antes de mover um único registro. A migração atrasou semanas. E evitou meses de discussão, porque o número que chegou do outro lado já chegou com dono, fórmula e exceção.
 **Conexão com o capítulo:** eu não preciso desconfiar de tudo — preciso desconfiar com precisão. E essa precisão se constrói com fundamento, não com ferramenta.
@@ -809,7 +817,7 @@ Esqueça o nome técnico por um minuto e pense no que a camada semântica é de 
 
 Nesse dicionário, cada métrica da empresa — receita, margem, ruptura*, ticket — tem uma definição única, com dono, fórmula, exceções e regra de arredondamento. Cada dimensão* — cliente, produto, período, região — tem um significado estável. Quando qualquer pessoa, ferramenta, dashboard ou agente pergunta "qual foi a margem?", a resposta sai do mesmo lugar, com a mesma regra, sempre. A discussão para de ser sobre o número e passa a ser sobre a decisão — que é onde ela deveria ter começado.
 
-Três peças desse quebra-cabeça merecem nota mental. A primeira é a **métrica com dono**: cada número tem uma pessoa responsável por mantê-lo correto — sem dono, definição envelhece, e ninguém percebe quando ela apodrece. A segunda é a **linhagem**: você consegue responder, em dois cliques, de onde veio cada número que está na tela, e quais transformações ele sofreu pelo caminho. A terceira é o **acesso às mesmas definições**: dashboards, planilhas, aplicações e agentes de IA leem a mesma fonte — não existem cinco "receitas", existe uma, servida para todos.
+Três peças desse quebra-cabeça merecem nota mental. A primeira é a **métrica com dono**: cada número tem uma pessoa responsável por mantê-lo correto — sem dono, definição envelhece, e ninguém percebe quando ela apodrece. A segunda é a **linhagem**: você consegue responder, em dois cliques, de onde veio cada número que está na tela, e quais transformações ele sofreu pelo caminho. A terceira é o **acesso às mesmas definições**: dashboards, planilhas, aplicações e agentes de IA* leem a mesma fonte — não existem cinco "receitas", existe uma, servida para todos.
 
 ## O que a Camada Semântica não é
 
@@ -1384,7 +1392,7 @@ Você vai sair daqui sabendo como um dente se prova no pedido de um colega, e co
 ## O anúncio de vaga que resume o livro
 ### O que um anúncio de vaga revela sobre o profissional que o mercado procura?
 Leia comigo um anúncio de vaga — montado a partir de dezenas reais que circulam em 2026, com os nomes trocados:
-*"Analista de BI Sênior. Requisitos: SQL* e modelagem dimensional; domínio do ciclo comercial (sell-in, sell-out, ruptura*); experiência com agentes de IA aplicados a analytics; capacidade de comunicar recomendações à diretoria."*
+*"Analista de BI Sênior. Requisitos: SQL* e modelagem dimensional; domínio do ciclo comercial (sell-in, sell-out, ruptura*); experiência com agentes de IA* aplicados a analytics; capacidade de comunicar recomendações à diretoria."*
 Repare na soma: técnica + negócio + máquina + narrativa. Não é uma vaga. É um **pente.** E é exatamente esse o profissional que este livro inteiro preparou. O conceito é antigo e você já o conhece do livro 1: o profissional em **T** — uma barra vertical de profundidade técnica e uma barra horizontal de conhecimento de negócio e comunicação. A ideia vem de longe (a referência mais antiga é de David Guest, em 1991, popularizada por Tim Brown, da IDEO) e funcionou por trinta anos. O problema é que, em 2026, a barra horizontal deixou de ser diferencial. Todo mundo tem alguma amplitude. O diferencial passou a ser o **pente:** uma especialidade principal profunda, com dois ou três dentes longos e complementares — imagem que o debate de carreira vem usando desde 2025 (o perfil "comb-shaped", em inglês) e que aqui eu adapto ao nosso contexto de BI.
 
 Uma ressalva para não parecer contradição com o capítulo 1: escassa e suficiente não são a mesma coisa. A barra horizontal continua sendo a mais escassa do mercado — o que mudou é que ela deixou de ser suficiente sozinha. Todo mundo tem um pouco; quase ninguém tem o bastante.
@@ -1407,6 +1415,8 @@ A soma dos três com a sua barra vertical (modelagem, SQL, qualidade) é um perf
 Yoshua Bengio — um dos três pais da IA moderna, o cientista mais citado do mundo na área — deu em 2025 o conselho de carreira mais direto que ouvi nos últimos anos. Perguntado o que ensinar ao neto de quatro anos, respondeu: trabalhe no ser humano que você pode se tornar. E completou: se eu estiver num hospital, eu quero um ser humano segurando a minha mão enquanto estou ansioso ou com dor. O toque humano vai valer cada vez mais.
 
 Leia isso como quem lê um mapa do mercado. Bengio não disse "aprenda a programar". Disse que a parte de nós que persiste é justamente a que não se terceiriza: cuidar, explicar, sustentar uma decisão, estar presente. Para o profissional de BI, a tradução é esta: a máquina terá todos os dentes técnicos que existirem. O dente que ela não pode ter é o de responder por alguém — assinar embaixo, olhar no olho, dizer "eu confiro". É por isso que o pente deste livro não é uma lista de cursos. É uma lista de responsabilidades que você assume — e cada dente que você adiciona é mais uma responsabilidade que a empresa pode te dar.
+
+E existe uma descrição honesta dessa parceria. O engenheiro Fabio Galuppo resumiu, em uma reflexão pública, a síntese que recebeu de um assistente de IA depois de trabalhar com ele: você traz experiência profissional, repertório cultural, intuição, criatividade, julgamento crítico e propósito; a máquina contribui com capacidade de síntese, exploração de alternativas, conhecimento multidisciplinar e velocidade de elaboração. A máquina não é oráculo, não é autoridade incontestável e não substitui a sua capacidade de pensar — é um instrumento que amplia o seu alcance, num processo iterativo de investigação, experimentação, questionamento e validação. A responsabilidade pelas decisões permanece humana.
 
 ## Como escolher seus dentes sem se dispersar
 ### Como escolher os seus dentes sem virar um catálogo de cursos?
@@ -1468,6 +1478,8 @@ Se o Capítulo 10 desenhou o profissional, o Capítulo 11 é o plano de noventa 
 [6] DataCamp. *The State of Data & AI Literacy 2025*.
 [7] Hassabis, Demis. Stanford* GSB, 18/06/2026 ("combine as ferramentas com outro domínio no qual você já é especialista").
 [8] Relato do autor: atuação como ponte entre TI e negócio na SBD (descrito em *Desvendando o Mundo da Análise de Dados*, 2026).
+
+[9] Galuppo, Fabio. "Donald Knuth, a inteligência artificial e o futuro dos profissionais da computação". LinkedIn, 06/12/2026.
 
 ---
 
@@ -1695,7 +1707,7 @@ A terceira parada é a conversa fora do seu time: uma por semana, meia hora, com
 ## Da Minha Trajetória
 **O MANUAL QUE EU GOSTARIA DE TER LIDO**
 Meu primeiro livro nasceu de uma frase que escrevi no prefácio dele: é o manual que eu gostaria de ter lido no início da caminhada. Este segundo livro nasceu da mesma vontade — porque a caminhada continua, e o terreno mudou de novo.
-Se eu pudesse voltar aos dezesseis anos, ao office boy da Bristol-Myers entregando documentos entre departamentos, e dizer uma única coisa, seria esta: **a ferramenta que você ainda não conhece vai substituir uma parte sua. A disciplina de entender o negócio antes de abrir o software é a parte que ela nunca vai substituir.** Guarde isso. O resto é detalhe — importante, estudável, treinável —, mas é detalhe.
+Se eu pudesse voltar aos dezesseis anos, ao office boy da Bristol-Myers* entregando documentos entre departamentos, e dizer uma única coisa, seria esta: **a ferramenta que você ainda não conhece vai substituir uma parte sua. A disciplina de entender o negócio antes de abrir o software é a parte que ela nunca vai substituir.** Guarde isso. O resto é detalhe — importante, estudável, treinável —, mas é detalhe.
 ---
 ## Caso Ilustrativo (Hipotético)
 **O problema:** Um leitor termina o livro, animado, e monta um plano de doze metas para o mês. Na terceira semana, abandonou nove.
@@ -1752,6 +1764,8 @@ Termos marcados com asterisco (*) ao longo do livro, explicados em português cl
 
 **Agente** — programa de IA que executa tarefas com alguma autonomia: recebe uma instrução, escolhe os passos e devolve o resultado. No livro, o agente é a máquina que produz — aprovar, auditar e responder pelo resultado continua sendo trabalho de gente.
 
+**Agentes de IA** — programas de IA que executam tarefas com alguma autonomia: recebem uma instrução, escolhem os passos e devolvem o resultado. No livro, o agente é a máquina que produz — aprovar, auditar e responder pelo resultado continua sendo trabalho de gente.
+
 **AGI (Inteligência Geral Artificial)** — máquina hipotética capaz de qualquer tarefa intelectual humana. Nenhum sistema atual chegou lá; as estimativas variam de "alguns anos" a "décadas".
 
 **AI Act** — Regulamento (EU) 2024/1689, a lei europeia de IA: organiza os sistemas por nível de risco. Transparência de conteúdo gerado por IA vale desde 2/8/2026; alto risco foi adiado pelo Digital Omnibus para 2/12/2027.
@@ -1767,6 +1781,8 @@ Termos marcados com asterisco (*) ao longo do livro, explicados em português cl
 **BI (Business Intelligence)** — conjunto de práticas e ferramentas que transformam dados brutos em informação para decisão. Não é uma ferramenta: é uma disciplina.
 
 **BI slop** — lixo analítico: gráficos e relatórios gerados com IA, sem curadoria, que ninguém lê. Vem de "slop", palavra do ano de 2025 do Merriam-Webster.
+
+**Bristol-Myers** — farmacêutica global onde o autor começou, aos dezesseis anos, como office boy interno.
 
 **Camada semântica** — o dicionário certificado da empresa: centraliza as definições de métricas, dimensões e regras, e serve a mesma resposta para dashboards, planilhas e agentes. A Gartner a trata como infraestrutura crítica; a Forrester, como "plano de controle".
 
@@ -1840,6 +1856,10 @@ Termos marcados com asterisco (*) ao longo do livro, explicados em português cl
 
 **Power BI** — plataforma de BI da Microsoft para criar relatórios e painéis. Base de muitos projetos do autor.
 
+**Power Maps** — extensão do Excel que transformava dados em mapas 3D; uma das primeiras ferramentas de BI da Microsoft, antes do Power BI.
+
+**Power Pivot** — complemento do Excel para modelar dados em memória e criar relações entre tabelas; um dos primeiros motores de modelagem usados em projetos de BI.
+
 **Power Query** — ferramenta de preparação e transformação de dados do Power BI e do Excel.
 
 **Prompt** — a instrução em linguagem natural dada a um modelo de IA. A qualidade do prompt é o teto da resposta — contexto manda, comando obedece.
@@ -1872,4 +1892,4 @@ Termos marcados com asterisco (*) ao longo do livro, explicados em português cl
 
 # Sobre o Autor
 
-José Cabral é coordenador de Inteligência Comercial, com mais de dez anos dedicados a BI e Analytics e uma trajetória que começou nas operações comerciais — Bristol-Myers Squibb (2005-2006) e Kimberly-Clark (2006-2012), analisando sell-in e sell-out em vendas B2B. Na Newell Brands (2012-2017), foi analista de BI LATAM e de marketing de canal; na Stanley Black & Decker (2017-2025), percorreu três funções — analista de BI sênior/pleno, coordenador de BI e inteligência de mercado e coordenador de BI, Analytics e Data Delivery —, implementando o Power BI* corporativo, criando o Daily Sales, conduzindo a migração para o SAP S/4HANA e desenvolvendo o Sales Cockpit para mais de 400 representantes, sempre conectado a equipes globais nos EUA, na Índia e na América Latina. Seu trabalho devolveu cerca de 50 horas semanais à análise e ajudou a recuperar mais de 1.500 clientes por ano. É graduado em Gestão de Marketing (UNIP), tem extensão executiva em Big Data e Information Technology (FIA), cursa pós-graduação em Marketing Digital e E-commerce (Master D, Coimbra) e é autor de *Desvendando o Mundo da Análise de Dados* (2026).
+José Cabral é coordenador de Inteligência Comercial, com mais de dez anos dedicados a BI e Analytics e uma trajetória que começou nas operações comerciais — Bristol-Myers* Squibb (2005-2006) e Kimberly-Clark (2006-2012), analisando sell-in e sell-out em vendas B2B. Na Newell Brands (2012-2017), foi analista de BI LATAM e de marketing de canal; na Stanley Black & Decker (2017-2025), percorreu três funções — analista de BI sênior/pleno, coordenador de BI e inteligência de mercado e coordenador de BI, Analytics e Data Delivery —, implementando o Power BI* corporativo, criando o Daily Sales, conduzindo a migração para o SAP S/4HANA e desenvolvendo o Sales Cockpit para mais de 400 representantes, sempre conectado a equipes globais nos EUA, na Índia e na América Latina. Seu trabalho devolveu cerca de 50 horas semanais à análise e ajudou a recuperar mais de 1.500 clientes por ano. É graduado em Gestão de Marketing (UNIP), tem extensão executiva em Big Data e Information Technology (FIA), cursa pós-graduação em Marketing Digital e E-commerce (Master D, Coimbra) e é autor de *Desvendando o Mundo da Análise de Dados* (2026).

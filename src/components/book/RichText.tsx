@@ -88,6 +88,16 @@ export function RichText({
           />
         ) : p.kind === "company" ? (
           <CompanyLabelTerm key={`${p.value}-${i}`} display={p.value} label={p.label} />
+        ) : p.kind === "link" ? (
+          <a
+            key={`${p.value}-${i}`}
+            href={p.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-primary underline underline-offset-2 hover:opacity-90"
+          >
+            {p.value}
+          </a>
         ) : (
           <span key={i}>{p.value}</span>
         ),
