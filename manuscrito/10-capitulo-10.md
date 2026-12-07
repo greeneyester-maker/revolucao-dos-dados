@@ -60,33 +60,16 @@ O dente também se prova no tempo. Um dente de verdade aparece na sua conversa d
 ## Da Minha Trajetória
 **A PONTE**
 Durante boa parte da minha carreira, eu fui a ponte entre TI e negócio: traduzia necessidade comercial em requisito de informação.
-Anos antes da Stanley Black & Decker, ainda na Newell Brands, quando meu primeiro BI chamou a atenção do VP Latam e o convite para atuar em toda a América Latina veio, não foi porque eu tinha o melhor currículo da sala. Foi porque eu tinha feito, com fundamento, uma coisa que ninguém mais tinha feito. Já na SBD, na migração para o SAP S/4HANA, conduzi os requisitos de relatórios da área comercial junto a equipes globais de dados nos EUA, na Índia e na América Latina. Não era o mais técnico da sala. Era o que sabia traduzir os dois mundos.
+Anos antes da Stanley Black & Decker, ainda na Newell Brands, quando meu primeiro BI chamou a atenção do VP Latam e o convite para atuar em toda a América Latina veio, não foi porque eu tinha o melhor currículo da sala. Foi porque eu tinha feito, com fundamento, uma coisa que ninguém mais tinha feito. Já na SBD, conduzi os requisitos de relatórios da área comercial junto a equipes globais de dados nos EUA, na Índia e na América Latina. Não era o mais técnico da sala. Era o que sabia traduzir os dois mundos.
 **Conexão com o capítulo:** meu primeiro dente nasceu antes da palavra "pente" existir. O livro só está te dando o nome do que você talvez já seja — para você decidir os próximos.
 ---
-## Caso Ilustrativo (Hipotético)
-**O problema:** Dois analistas disputam a mesma vaga sênior de BI em uma empresa de bens de consumo. O primeiro é excelente tecnicamente: modela, otimiza, escreve SQL impecável — e entregou sempre o que pediram. O segundo também entrega, mas montou o dicionário de métricas da área, conversa toda semana com o comercial, roda dois agentes internos governados e escreve a Grande Ideia que abre a reunião de resultado.
-**O erro:** o primeiro acha que a vaga se ganha no teste técnico. E ganha o teste técnico.
-**A virada:** a entrevista final é com o diretor comercial. A pergunta é: "quanto estamos perdendo de margem com ruptura na região Nordeste?" O primeiro analista promete um relatório em dois dias. O segundo responde em uma frase, com o número, a causa provável e a ação sugerida — porque aquele número já é certificado, ele já conversou com o regional e ele sabe onde o dado pode estar errado.
-**A lição:** o teste técnico comprova o primeiro dente. A decisão de contratação acontece nos outros três.
----
 ## IA em Ação — como a máquina acelera esta etapa
-- **Raio-X do seu perfil:** cole a sua descrição profissional e dez anúncios de vaga-alvo num modelo e peça o mapa de lacunas. Ele vai mostrar o que o mercado pede e você não tem.
-- **Trilha de aprendizado:** com as lacunas mapeadas, peça um plano de 90 dias para dois dentes — com prática semanal aplicada ao seu trabalho real, não a exercício genérico.
+
+- **Raio-X do seu perfil:** cole a sua descrição profissional e dez anúncios de vaga-alvo num modelo e peça o mapa de lacunas. Ele mostra o que o mercado pede e você ainda não tem.
+- **Trilha de aprendizado:** com as lacunas mapeadas, peça um plano de 90 dias para dois dentes — com prática semanal aplicada ao seu trabalho real, não acurso genérico.
 - **Simulação de entrevista:** o modelo faz o papel do diretor cético (capítulo 5) e testa se suas respostas carregam consequência e ação.
-- **Limite crítico:** escolher dente é decisão de carreira — envolve o seu contexto, a sua região e o que você gosta de fazer. A máquina apresenta opções. A escolha, e o preço de não escolher, são seus.
----
-## Na prática
-**Cenário:** Você vai desenhar o seu próprio pente.
-**Sua missão:**
-1. Escreva a sua barra vertical em três itens (o que você faz melhor que 80% das pessoas).
-2. Liste dez anúncios de vaga-alvo (cargo que você quer em dois anos) e marque as competências que aparecem em todos.
-3. Escolha DOIS dentes: um que o mercado paga e você tem tração; outro que o mercado paga e você quer construir.
-**Checklist:**
-- A barra vertical tem três itens concretos — ou genéricos tipo "análise de dados"?
-- Os dentes vêm de anúncios reais, não de palpite?
-- O plano do dente novo tem uma entrega provável em 90 dias?
-- Eu escolhi no máximo dois dentes novos (sem dispersão)?
----
+- **Limite crítico:** escolher dente é decisão de carreira — envolve o seu contexto, a sua região e o que você gosta de fazer. A máquina apresenta opções; a escolha é sua.
+
 ## Como responderia?
 *Pergunta para você: Qual é a diferença entre o perfil em T e o perfil em pente? (na seção "O que um anúncio de vaga revela sobre o profissional que o mercado procura?")*
 *Pergunta para você: Quais são os três dentes que o mercado está pagando para ter? (na seção "Quais são os três dentes que faltam na maioria dos perfis?")*
@@ -97,7 +80,7 @@ Anos antes da Stanley Black & Decker, ainda na Newell Brands, quando meu primeir
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 11 é o mapa: o plano de noventa dias para começar na segunda-feira, com o que você já tem.
+Se o perfil está desenhado, falta o caminho. O Capítulo 11 é o mapa: um plano de noventa dias em três movimentos — diagnosticar, construir fundação, ganhar amplitude — com o que fazer na segunda-feira e como medir se está funcionando. E, se você for substituído apesar de tudo, o que fazer primeiro.
 ## Referências
 [1] Conceito de David Guest (The Independent, 1991), popularizado por Tim Brown (IDEO) — rastreado via Wikipedia, verbete *T-shaped skills*.
 [2] PwC. *Barômetro de Empregos de IA 2025* (prêmio salarial de 56% para habilidades de IA; competências mudando 66% mais rápido). 08/2025. pwc.com.br.

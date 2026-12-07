@@ -119,44 +119,12 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 
 ---
 
-## Caso Ilustrativo (Hipotético)
-
-**O problema:** Uma empresa de e-commerce descobriu que seu conceito de "receita" variava em 14% entre o relatório do comercial e o do financeiro, para o mesmo mês. O comercial celebrava; o financeiro auditava.
-
-**O erro:** cada área tinha sua própria planilha-mestra com sua própria definição — uma incluía frete e impostos, a outra não; uma considerava devoluções no mês do pedido, a outra no mês do reembolso.
-
-**A virada:** as duas áreas escreveram uma definição única de receita, com o CFO como dono, e conectaram os dois relatórios a ela. A divergência de 14% não "foi corrigida" — ela deixou de existir, porque passou a haver só um número possível.
-
-**A lição:** onde existem duas definições, não existe indicador — existe torcida organizada. A camada semântica é o fim da torcida.
-
----
-
 ## IA em Ação — como a máquina acelera esta etapa
 
 - **Rascunho de definições:** alimente o modelo com o histórico de SQL e relatórios da empresa e peça as definições candidatas de cada métrica. Ele encontra o que já existe — inclusive as divergências.
 - **Detector de divergência:** peça ao modelo comparar três cálculos da mesma métrica e apontar onde eles diferem. É auditoria de significado em minutos.
 - **Publicação das definições:** agentes podem consultar a camada semântica e responder com a métrica certificada, mostrando a regra usada — transparência embutida.
 - **Limite crítico:** certificar é ato de autoridade, e autoridade não se delega a prompt. O modelo propõe; o dono aprova; a empresa obedece.
-
----
-
-## Na prática
-
-**Cenário:** Você vai construir o primeiro tijolo da camada semântica da sua empresa.
-
-**Sua missão:**
-
-1. Escolha UMA métrica — a mais discutida na sua última reunião.
-2. Escreva a página de definição: fórmula, dono, exceções, fonte, arredondamento.
-3. Peça a assinatura do dono (ou, se o dono for você, publique oficialmente).
-
-**Checklist:**
-- A definição tem exceções escritas — ou só o caminho feliz?
-- O dono tem nome e sobrenome?
-- Existe um consumidor real apontando para a definição (não basta o documento)?
-- Eu conseguiria explicar em uma frase por que essa métrica importa para o negócio?
-
----
 
 ## Como responderia?
 
@@ -177,7 +145,7 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 7 trata da confiança: a alucinação analítica — o erro que chega bem-vestido — e o protocolo de verificação que separa número de chute.
+Com um número só e certificado, a próxima ameaça é a confiança cega. O Capítulo 7 trata da alucinação analítica — o erro que chega bem-vestido, com decimal e conclusão — e do protocolo de verificação que separa um número de um chute apresentável. No fim, a regra que a IA não revoga: máquina não assina, você assina.
 ## Referências
 
 [1] dbt Labs. *Why your AI will fail without a semantic layer*; *Announcing open source MetricFlow*. 2025. getdbt.com/blog.

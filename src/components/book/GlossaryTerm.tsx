@@ -80,10 +80,11 @@ export function GlossaryTerm({ display, entry, onOpenGlossary }: GlossaryTermPro
   );
 
   if (!entry) {
-    return <span>{display}</span>;
+    return <span>{display.replace(/\*$/, "").trim()}</span>;
   }
 
   const Icon = BookOpen;
+  const rotulo = display.replace(/\*$/, "").trim();
 
   return (
     <>
@@ -113,7 +114,7 @@ export function GlossaryTerm({ display, entry, onOpenGlossary }: GlossaryTermPro
           if (e.key === "Escape") hideNow();
         }}
       >
-        {display}
+        {rotulo}
       </span>
       {open &&
         coords &&

@@ -113,44 +113,12 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 
 ---
 
-## Caso Ilustrativo (Hipotético)
-
-**O problema:** Uma operação de varejo começou a publicar, automaticamente, um boletim diário com quarenta insights gerados por IA — um para cada categoria. A equipe comemorou a "cultura data-driven". Em dois meses, a taxa de abertura do boletim caiu para 9%.
-
-**O erro:** volume sem curadoria. Ninguém era responsável por decidir o que importava. A máquina preencheu o espaço com o que era fácil detectar, não com o que era caro ignorar.
-
-**A virada:** a equipe cortou o boletim para três itens por dia, cada um com uma recomendação e um dono — e criou uma regra: "se não muda nenhuma decisão, não entra". A taxa de abertura voltou a 61%, e a ruptura detectada com antecedência, que antes se afogava, passou a chegar ao gestor em destaque.
-
-**A lição:** atenção é estoque finito. Quem economiza a atenção do leitor compra a disposição dele para a próxima vez.
-
----
-
 ## IA em Ação — como a máquina acelera esta etapa
 
-- Rankeamento de achados: a máquina pode ordenar dezenas de achados por impacto estimado — desde que você defina o que "impacto" significa na sua empresa.
-- Resumo em uma tela: peça ao modelo a síntese de cinco relatórios em um painel de três itens, com uma recomendação cada.
-- Detector de redundância: agentes apontam relatórios que dizem a mesma coisa com palavras diferentes — candidatos naturais a corte.
-- Limite crítico: a máquina vai gerar volume com prazer. A curadoria — decidir o que não publicar — continua sendo seu ofício, e é ela que a diretoria está, sem saber, pagando para você fazer.
-
----
-
-## Na prática
-
-**Cenário:** Você vai auditar a produção da sua equipe sob a ótica da atenção.
-
-**Sua missão:**
-
-1. Liste tudo o que a sua equipe publicou nos últimos trinta dias (relatórios, boletins, dashboards).
-2. Marque cada item com uma pergunta honesta: "alguém tomou uma decisão por causa disso?"
-3. Escolha um item para cancelar e um para promover (mover para o topo da atenção).
-
-**Checklist:**
-- A taxa de "decisão tomada" foi medida de verdade, não estimada por educação?
-- O item promovido tem uma recomendação com dono?
-- A regra de curadoria é curta o suficiente para caber num post-it?
-- Existe alguém além de você aplicando a regra?
-
----
+- **Rankeamento de achados:** peça ao modelo para ordenar dezenas de achados por impacto estimado — desde que você defina o que "impacto" significa na sua empresa.
+- **Resumo em uma tela:** peça a síntese de cinco relatórios em um painel de três itens, com uma recomendação cada.
+- **Detector de redundância:** agentes apontam relatórios que dizem a mesma coisa com palavras diferentes — candidatos naturais a corte.
+- **Limite crítico:** a máquina vai gerar volume com prazer. A curadoria — decidir o que não publicar — continua sendo seu ofício, e é ela que a diretoria está, sem saber, pagando para você fazer.
 
 ## Como responderia?
 
@@ -173,7 +141,7 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 9 trata da soberania dos dados: o que você pode publicar, para quem e dentro de qual regra — LGPD, GDPR e AI Act.
+Se a curadoria define o que publicar, a soberania define o que você pode publicar. O Capítulo 9 trata da regra do jogo — LGPD, GDPR e AI Act — e de por que ela não é burocracia: é a régua que separa análise que sustenta decisão de análise que vira passivo. Inclui o teste de trinta segundos antes de colar qualquer dado numa ferramenta de IA.
 ## Referências
 
 [1] Merriam-Webster. "2025 Word of the Year: Slop". 12/2025. merriam-webster.com/wordplay/word-of-the-year. (Definição de "slop" e menção explícita aos "workslop reports that waste coworkers' time".)

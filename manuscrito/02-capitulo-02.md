@@ -84,30 +84,13 @@ Em 2025, já fora da Stanley Black & Decker (SBD), pedi a um modelo de IA que es
 Depois reli com atenção. O texto não tinha a coisa que faz a história funcionar — a tensão real do dia, a pergunta que ninguém fazia, o erro que eu cometi e aprendi. A máquina tinha a forma. Eu tinha o atrito. E atrito é o que faz decisão acontecer.
 **Conexão com o capítulo:** os líderes desta mesa não estão falando de ferramentas. Estão falando de julgamento, auditoria, velocidade e contexto. É o mesmo ofício. Só mudou o tamanho da aposta.
 ---
-## Caso Ilustrativo (Hipotético)
-**O problema:** Uma diretora comercial decide adotar um agente de IA para gerar semanalmente o relatório de performance dos vendedores. Em um mês, o tempo de produção cai de dois dias para duas horas.
-**O erro:** O agente foi treinado com o histórico de relatórios — que continha uma definição errada de "venda comissionável", acumulada havia três anos. A produção acelerou; o erro foi escalado. A campanha de incentivo do trimestre foi calculada sobre um número inflado.
-**A virada:** Um analista sênior comparou o número do relatório automático com o pagamento real das comissões. A divergência apareceu na primeira semana. O relatório foi suspenso, a métrica corrigida e o incentivo recalculado — com menos dinheiro perdido do que se a divergência tivesse sido descoberta no fechamento.
-**A lição:** velocidade sem auditoria é risco em escala — o erro também ganha velocidade. Quem aprova o número é o profissional. Quem assina embaixo também.
----
 ## IA em Ação — como a máquina acelera esta etapa
-- Leitura das fontes originais: peça ao modelo o resumo dos ensaios e entrevistas citados neste capítulo — e depois confira uma frase diretamente na fonte. O hábito de verificar é o que você está treinando.
-- Painel de fontes vivas: monte um agente para monitorar publicações de instituições como WEF, Gartner, Challenger, PwC e avisar quando sair relatório novo na sua área.
-- Mapa de discordâncias: peça ao modelo uma tabela comparando o que cada líder defende. O objetivo não é ter razão — é ver que o debate é aberto e que ninguém deve ser seguido cegamente.
-- Limite crítico: declaração de fundador é opinião de fundador — inclusive quando ele tem razão. Trate como insumo, não como verdade. Número você confere; opinião você avalia.
----
-## Na prática
-**Cenário:** Você vai apresentar à sua equipe um "painel dos doze" — o que cada voz da mesa diz e o que isso significa para o seu trabalho.
-**Sua missão:**
-1. Escolha uma voz da mesa e leia UM texto original dela (os links estão nas referências).
-2. Escreva, em três linhas, o que ela defende — sem usar a palavra "inteligência artificial" (force-se a explicar em português claro).
-3. Escreva uma ação concreta que a ideia dela sugere para a sua rotina de trabalho.
-**Checklist:**
-- Eu li a fonte original, não um resumo de rede social?
-- Consegui explicar a ideia sem jargão?
-- Minha ação concreta tem prazo e responsável?
-- Escolhi pelo menos uma voz que pensa diferente de mim?
----
+
+- **Leitura das fontes originais:** peça ao modelo o resumo dos ensaios e entrevistas citados neste capítulo — e depois confira uma frase diretamente na fonte.
+- **Painel de fontes vivas:** monte um agente para monitorar publicações de instituições como WEF, Gartner, Challenger e PwC e avisar quando sair relatório novo na sua área.
+- **Mapa de discordâncias:** peça ao modelo uma tabela comparando o que cada líder defende. O objetivo não é ter razão — é ver que o debate é aberto e que ninguém deve ser seguido cegamente.
+- **Limite crítico:** declaração de fundador é opinião de fundador — inclusive quando ele tem razão. Trate como insumo, não como verdade. Número você confere; opinião você avalia.
+
 ## Como responderia?
 *Pergunta para você: Qual é a diferença entre a profecia de um fundador e o pedido de auditoria que ele faz no mesmo parágrafo? (na seção "Se o alerta mais duro sobre o júnior vem de dentro da casa, o que ele está pedindo que você faça?")*
 *Pergunta para você: Se você lesse as doze vozes desta mesa, qual delas descreve melhor o seu trabalho — e qual delas você rejeitaria? (na seção "Se a mesa tinha seis, por que agora ela tem doze — e o que as cadeiras novas acrescentam?")*
@@ -122,7 +105,7 @@ Depois reli com atenção. O texto não tinha a coisa que faz a história funcio
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 3 desce à sua mesa: o que a máquina já absorveu do seu trabalho — e o que ela apenas pressupõe.
+Se ninguém lá dentro sabe ao certo o que vem pela frente, discutir profecia deixou de ser o melhor uso do seu tempo. O Capítulo 3 desce à sua mesa e abre o trabalho em tarefas: o que a máquina já absorveu da sua semana, o que ela apenas pressupõe que você sabe, e o fluxo de quatro portas que permite orquestrar sem terceirizar o seu julgamento.
 ## Referências
 [1] Amodei, Dario. *Machines of Loving Grace*. Anthropic, out/2024. darioamodei.com/essay/machines-of-loving-grace.
 [2] Amodei, Dario. *AI jobs danger: sleepwalking into a white-collar bloodbath*. Entrevista ao Axios, 28/05/2025. axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic.

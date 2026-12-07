@@ -77,29 +77,13 @@ Já aconteceu comigo, e não faz muito tempo. Pedi a um assistente de IA que ger
 Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pela coluna errada de produto, e os números vieram plausíveis — o que é o tipo de erro mais perigoso que existe. Se eu não tivesse passado anos "na raça", montando consulta na unha em 2013, teria entregado aquele resultado sem checar. E ele teria ido parar numa reunião.
 **Conexão com o capítulo:** a máquina erra bem. Erra de forma confiante, rápida e apresentável. O antídoto não é desconfiar dela sempre — é saber, com precisão, **onde ela errou.**
 ---
-## Caso Ilustrativo (Hipotético)
-**O problema:** Uma fabricante de bens de consumo implementou relatórios automáticos gerados por linguagem natural: o diretor digita "qual foi a margem do trimestre?" e recebe a resposta em segundos. A diretoria adora.
-**O erro:** A mesma pergunta, feita em dias diferentes, gerou números diferentes. Ninguém sabia por quê. O sistema escolhia, a cada pergunta, uma entre três definições de margem possíveis — bruta, líquida e com rateio. A reunião de resultado virou um debate sobre qual porcentagem era a "certa".
-**A virada:** O time de dados criou uma camada semântica com uma única definição certificada de margem, aprovada pelo financeiro, e a conectou ao gerador de relatórios. A partir daí, a mesma pergunta passou a devolver o mesmo número — sempre, com a mesma regra, auditável.
-**A lição:** quando qualquer um pergunta, alguém precisa ter definido o que a resposta significa. Esse alguém é o profissional de BI. Esse trabalho tem nome: camada semântica. E ele é o assunto de um capítulo inteiro deste livro.
----
 ## IA em Ação — como a máquina acelera esta etapa
-- Agentes de BI: plataformas como ThoughtSpot e Microsoft Fabric já oferecem agentes que consultam modelos semânticos e respondem em linguagem natural. A ThoughtSpot vende seu analista de IA, o Spotter, com uma promessa de fornecedor: responde sobre dados governados e "retorna o mesmo número toda vez" — mostrando cada passo do raciocínio. É marketing, sim — mas é o marketing que o mercado está comprando.
-- Agentes que constroem: o Power BI de 2025/2026 permite que agentes de IA construam e refinem modelos semânticos e relatórios por prompt. A modelagem continua sendo sua; a digitação, não.
-- Protocolos de contexto: o MCP (Model Context Protocol) permite que agentes consultem suas métricas governadas fora da plataforma de BI — dentro do ChatGPT, do Claude, do ambiente de trabalho. A camada semântica sai do servidor e vai para a boca do agente.
-- Limite crítico: toda essa automação pressupõe uma coisa que a máquina não cria: **definições corretas e certificadas.** Sem isso, você automatizou o erro.
----
-## Na prática
-**Cenário:** Você vai mapear a nova divisão do trabalho na sua própria equipe.
-**Sua missão:**
-1. Liste as dez tarefas mais frequentes do seu time nas últimas duas semanas.
-2. Classifique cada uma em: "a máquina já absorve", "absorve com supervisão", "só humano faz".
-3. Para a coluna "só humano faz", escreva o que seria necessário para treinar outra pessoa a fazê-la.
-**Checklist:**
-- A coluna "só humano faz" inclui auditoria e governança — ou só tarefas que ninguém quis automatizar?
-- Eu sei dizer onde a máquina erra no meu próprio trabalho?
-- A frase de reconhecimento descreve um resultado de negócio, não uma tarefa?
----
+
+- **Agentes de BI:** plataformas como ThoughtSpot e Microsoft Fabric já oferecem agentes que consultam modelos semânticos e respondem em linguagem natural — o entregador do capítulo 6.
+- **Agentes que constroem:** o Power BI de 2025/2026 permite que agentes de IA construam e refinem modelos semânticos e relatórios por prompt. A modelagem continua sendo sua — a digitação é que mudou de mão.
+- **Protocolos de contexto:** o MCP (Model Context Protocol) permite que agentes consultem suas métricas governadas fora da plataforma de BI — dentro do perímetro aprovado pela sua empresa.
+- **Limite crítico:** toda essa automação pressupõe uma coisa que a máquina não cria: definições corretas e certificadas. Sem isso, você automatizou o erro em escala.
+
 ## Como responderia?
 *Pergunta para você: Qual é a diferença entre a tarefa que a máquina absorveu e a tarefa que ela apenas pressupõe? (na seção "Quais tarefas já foram entregues à automação — e o que elas têm em comum?")*
 *Pergunta para você: Por que as vagas de auditoria e governança não preenchem o espaço das vagas de produção — e o que isso significa para quem está começando? (na seção "Se as vagas de auditoria crescem, por que elas não substituem as de produção?")*
@@ -112,7 +96,7 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 4 trata dos quatro fundamentos que nenhum prompt escreve por você: modelagem dimensional, SQL analítico, definição rigorosa de KPI e qualidade de dados.
+Se a produção foi para a máquina, o que sobrou na sua mesa exige alicerce. O Capítulo 4 trata dos quatro fundamentos que nenhum prompt escreve por você — modelagem dimensional, SQL analítico, definição rigorosa de KPI e qualidade de dados — e mostra por que a máquina os pressupõe em vez de substituí-los. Você vai saber reconhecer uma fundação podre em cinco minutos.
 ## Referências
 [1] Google / Sundar Pichai. "Google CEO says 75% of the company's code is AI-generated". Business Insider, 04/2026.
 [2] MIT (iniciativa NANDA). *The GenAI Divide: State of AI in Business 2025*. 08/2025. Cobertura: Fortune, 18/08/2025.

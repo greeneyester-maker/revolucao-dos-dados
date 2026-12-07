@@ -67,29 +67,13 @@ No fim de 2025 eu saí da Stanley Black & Decker; em 2026, fiz uma pausa estrat�
 Voltei enxergando a LGPD com outros olhos. Ela não é burocracia que atrasa a análise. É a régua que separa análise que sustenta decisão de análise que vira passivo.
 **Conexão com o capítulo:** soberania não é risco para a carreira de dados. É o argumento definitivo contra o "a IA faz tudo sozinha" — porque a parte que envolve dado real, gente e consequência exige governo. E governo se faz com gente.
 ---
-## Caso Ilustrativo (Hipotético)
-**O problema:** Um time de marketing colou uma base de 40 mil clientes — nome, e-mail, telefone, valor de compra — em uma ferramenta pública de IA para "encontrar padrões de churn". A análise foi excelente. O problema apareceu duas semanas depois, quando a política de segurança da empresa flagrou a operação.
-**O erro:** não havia base legal documentada para aquele tratamento, nem registro, nem avaliação de risco. O dado pessoal saiu do perímetro de controle — e a ferramenta pública, por termos de uso, podia reter o conteúdo.
-**A virada:** a empresa criou um ambiente interno governado: a base ficou em casa, o agente rodou dentro do perímetro, e a análise foi refeita com o mesmo resultado — sem exposição. O encarregado de dados (DPO) documentou o tratamento e a finalidade, e o caso virou o exemplo interno do que não fazer.
-**A lição:** o dado confidencial não é só ativo — é responsabilidade. E a alternativa segura existe; ela se chama BI governado.
----
 ## IA em Ação — como a máquina acelera esta etapa
-- **Ambiente empresarial:** plataformas corporativas de IA (com contrato, isolamento de dados e não uso para treinamento) permitem análise sem sair do perímetro. A primeira pergunta na sua empresa deveria ser: "temos isso, e quem aprova o uso?"
-- **Classificação e mascaramento:** agentes podem classificar bases por sensibilidade e sugerir mascaramento antes de qualquer análise colaborativa — com revisão humana.
+
+- **Ambiente empresarial:** plataformas corporativas de IA (com contrato, isolamento de dados e não uso para treinamento) permitem análise sem sair do perímetro da empresa.
+- **Classificação e mascaramento:** agentes podem classificar bases por sensibilidade e sugerir mascaramento antes de qualquer análise colaborativa.
 - **RIPD assistido:** a máquina ajuda a redigir o relatório de impacto a partir da descrição do tratamento. Ela organiza; você e o DPO respondem pelo conteúdo.
 - **Limite crítico:** a lei não distingue erro de boa-fé. Se o dado saiu, a responsabilidade é da empresa — e de quem assinou.
----
-## Na prática
-**Cenário:** Você vai mapear a fronteira de soberania do seu próprio trabalho.
-**Sua missão:**
-1. Liste as três bases de dados que você mais usa e classifique cada uma: pública, interna, confidencial/pessoal.
-2. Para cada base, responda: ela já passou por alguma ferramenta pública de IA? Se sim, registre o ocorrido.
-3. Escreva o fluxo seguro para a sua análise mais frequente (onde o dado vive, quem aprova, como a IA é usada).
-**Checklist:**
-- A classificação de sensibilidade foi feita com critério — ou com "acho que"?
-- O fluxo seguro tem um aprovador nomeado?
-- A frase final propõe uma ação concreta, não uma preocupação?
----
+
 ## Como responderia?
 
 *Pergunta para você: Quais são os princípios da LGPD que afetam o seu trabalho diário? (na seção "O que mudou no calendário europeu — e por que o RH está no meio da história?")*
@@ -106,7 +90,7 @@ Voltei enxergando a LGPD com outros olhos. Ela não é burocracia que atrasa a a
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 10 desenha o profissional que ninguém substitui barato: do perfil em T ao perfil em pente.
+Com as regras do jogo na mesa, volta a pergunta sobre você. O Capítulo 10 desenha o profissional que ninguém substitui barato: por que a barra horizontal deixou de bastar, quais são os três dentes que faltam na maioria dos perfis e como escolher os seus sem se dispersar em catálogo de cursos.
 ## Referências
 [1] Brasil. Lei 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados). planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm.
 [2] União Europeia. Regulation (EU) 2024/1689 (AI Act); Regulation (EU) 2026/1744 (Digital Omnibus on AI — adia as obrigações de alto risco de 02/08/2026 para 02/12/2027; transparência do Artigo 50 em vigor desde 02/08/2026). artificialintelligenceact.eu; whitecase.com.

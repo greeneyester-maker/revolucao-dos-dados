@@ -115,24 +115,12 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 
 ---
 
-## Caso Ilustrativo (Hipotético)
-
-**O problema:** Uma rede de supermercados implementou um assistente de IA para gerar relatórios automáticos de ruptura de estoque. Em seis semanas, a produção de relatório dobrou. A satisfação da diretoria subiu.
-
-**O erro:** Ninguém auditou. O assistente media "ruptura" por um critério diferente do critério usado pelo time comercial — itens com menos de 2 unidades na prateleira contavam como "em falta" em um sistema e não em outro. Os relatórios duplicaram em volume e erraram em qualidade.
-
-**A virada:** Uma analista sênior comparou o número do relatório automático com a contagem física de uma amostra de cinquenta lojas. Encontrou 23% de divergência. Recomendou suspender o relatório e reconstruir a métrica antes de escalar.
-
-**A lição:** produzir mais rápido sem auditar não é evolução — é escala do erro. Onde a produção fica barata, a auditoria vira o produto.
-
----
-
 ## IA em Ação — como a máquina acelera esta etapa
 
-- Varredura de notícias e relatórios: em minutos, um modelo lê dezenas de relatórios de mercado (Challenger, WEF, Gartner) e resume o que mudou no mês. Use como radar, não como verdade.
-- Monitoramento de vagas: agentes podem rastrear milhares de anúncios de emprego e mostrar quais competências estão subindo na sua região — é assim que você descobre que o perfil mudou antes de ser demitido.
-- Síntese de relatórios longos: peça ao modelo os "cinco números que importam" de um relatório de cem páginas. Confira os cinco antes de usar.
-- Limite crítico: a IA lê o que foi escrito, não o que foi vivido. Ela não sabe que a sua fábrica parou, que o seu diretor mudou, que a sua região tem comportamento diferente. Contexto continua sendo conversa humana.
+- **Varredura de mercado:** peça ao modelo o resumo dos relatórios do mês (Challenger, WEF, Gartner) em cinco linhas — o que mudou, o que repete, o que é ruído. Confira cada número na fonte antes de citar.
+- **Monitor de vagas:** monte um agente para rastrear os anúncios da sua região e sinalizar quando uma competência nova aparece em três ou mais vagas. É assim que você vê o perfil mudando antes de ser demitido.
+- **Síntese de relatório longo:** peça "os cinco números que importam" de um relatório de cem páginas. Use os cinco — e confira um deles na fonte antes de levar para a reunião.
+- **Limite crítico:** a IA lê o que foi escrito, não o que foi vivido. Ela não sabe que a sua fábrica parou, que o seu diretor mudou, que a sua região tem comportamento diferente. Contexto continua sendo conversa humana.
 
 ## Como responderia?
 

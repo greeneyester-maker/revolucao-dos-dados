@@ -60,35 +60,19 @@ Ninguém está pedindo que você viva em 2013 de novo. Estou pedindo três hábi
 Os três hábitos têm algo em comum: nenhum exige ferramenta nova, curso caro ou permissão do chefe. Existem trinta minutos e a decisão de usá-los. E o retorno é medível: em um mês, você começa a perceber que as perguntas que faz a um dashboard mudaram — de "onde clico?" para "de onde veio esse número?".
 ---
 ## Da Minha Trajetória
-**O QUE A RAÇA CONSTRUIU**
-Power Query, Power Pivot, Access, tudo na unha — sem ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Foi nessa raça que construí o músculo que ainda uso hoje: a suspeita metódica. Sei onde um número costuma se esconder quando está errado. E é esse músculo, e não a velocidade, que a máquina pede emprestado.
+**A MIGRAÇÃO QUE ATRASOU SEMANAS E ECONOMIZOU MESES**
+Na Stanley Black & Decker, a migração para o SAP S/4HANA e o Snowflake, com times nos Estados Unidos, na Índia e na América Latina, tinha um inimigo silencioso: a pressa de copiar a estrutura antiga e seguir. Paramos. Antes de mover um único registro, definimos o grão de cada tabela de fatos e a regra de cada métrica — quem é o dono, qual é a fórmula, o que está fora dela.
 
-Anos depois, na Stanley Black & Decker, esse músculo foi testado em escala. Na migração para o SAP S/4HANA e o Snowflake, com times nos Estados Unidos, na Índia e na América Latina, a tentação era a de sempre: copiar a estrutura antiga e seguir. Fizemos o contrário — paramos para definir o grão de cada tabela de fatos e a regra de cada métrica antes de mover um único registro. A migração atrasou semanas. E evitou meses de discussão, porque o número que chegou do outro lado já chegou com dono, fórmula e exceção.
-**Conexão com o capítulo:** eu não preciso desconfiar de tudo — preciso desconfiar com precisão. E essa precisão se constrói com fundamento, não com ferramenta.
----
-## Caso Ilustrativo (Hipotético)
-**O problema:** Uma rede varejista criou um KPI chamado "ticket médio" e distribuiu para todas as lojas. Em três meses, três relatórios mostravam três valores diferentes para a mesma métrica, no mesmo mês.
-**O erro:** cada relatório calculava de um jeito: um dividia pelo número de clientes, outro pelo número de vendas, o terceiro excluía devoluções — e ninguém sabia disso. A reunião de resultado gastou quarenta minutos discutindo qual número era "o certo".
-**A virada:** o time escreveu uma única definição, com dono, fórmula e exceções documentadas ("devoluções deduzem; descontos promocionais não"). Conectou os três relatórios a essa definição. O tópico saiu da pauta para sempre.
-**A lição:** KPI sem definição certificada não é indicador — é opinião com casa decimal. A barra vertical começa no dicionário.
+A migração atrasou semanas. E evitou meses de discussão: o número que chegou do outro lado já chegou com dono, fórmula e exceção. Ninguém precisou descobrir, depois do go-live, que a mesma palavra significava coisas diferentes em três países.
+**Conexão com o capítulo:** a máquina escreve a consulta. Quem assina o significado ainda é você — e essa assinatura vale mais quando o alicerce foi escrito antes.
 ---
 ## IA em Ação — como a máquina acelera esta etapa
-- Revisor de SQL: copilotos revisam sua consulta e apontam junções suspeitas, filtros ausentes e riscos de performance. Use como segundo par de olhos — a palavra final é sua.
-- Explicador de consulta alheia: cole uma query gigante e peça a explicação em português, linha por linha. Ótimo para herdar código de quem saiu da empresa.
-- Rascunho de modelo: descreva o processo de negócio e peça sugestões de star schema. Use como ponto de partida arquitetural — nunca como planta final.
-- Limite crítico: a máquina não conhece o grão do seu negócio. Ela não sabe que, na sua empresa, "venda" só existe depois que o faturamento é confirmado. Isso você ensina a ela — na camada semântica, que é o assunto do Capítulo 6.
----
-## Na prática
-**Cenário:** Você vai auditar a barra vertical da sua própria equipe.
-**Sua missão:**
-1. Escolha UM indicador que a sua diretoria usa em reunião. Escreva a definição dele como você a explicaria para um estagiário: fórmula, dono, exceções.
-2. Peça a uma pessoa do time para explicar o mesmo indicador sem olhar a sua resposta. Compare.
-3. Abra o modelo por trás do indicador e responda: qual é o grão da tabela de fatos?
-**Checklist:**
-- A definição do indicador sobrevive à explicação de uma segunda pessoa?
-- Eu sei dizer onde aquele número pode estar errado?
-- Minha frase de ação tem nome, prazo e algo mensurável?
----
+
+- **Revisor de SQL:** cole sua consulta num copiloto e peça a revisão: junções suspeitas, filtros ausentes, riscos de performance. Use como segundo par de olhos — a palavra final é sua.
+- **Explicador de consulta alheia:** cole uma query gigante e peça a explicação em português, linha por linha. É o atalho para herdar o código de quem saiu da empresa.
+- **Rascunho de modelo:** descreva o processo de negócio e peça sugestões de star schema. Use como ponto de partida arquitetural — nunca como planta final.
+- **Limite crítico:** a máquina não conhece o grão do seu negócio. Ela não sabe que, na sua empresa, "venda" só existe depois que o faturamento é confirmado. Isso você ensina a ela.
+
 ## Como responderia?
 *Pergunta para você: Quais são os quatro fundamentos da barra vertical — e por que a máquina os pressupõe em vez de substituí-los? (na seção "Quais fundamentos a máquina pressupõe — e por que nenhum prompt escreve por você?")*
 *Pergunta para você: Qual é o teste de bolso para descobrir se o seu modelo dimensional tem grão definido? (na seção "Quais fundamentos a máquina pressupõe — e por que nenhum prompt escreve por você?")*
@@ -100,7 +84,7 @@ Anos depois, na Stanley Black & Decker, esse músculo foi testado em escala. Na 
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 5 é a barra horizontal: como falar a língua de quem decide e traduzir o seu número em consequência.
+Com o alicerce em pé, falta a ponte. O Capítulo 5 é a barra horizontal: como falar a língua de quem decide, o que a diretoria está comprando quando pede o seu número, e a prática que quase ninguém faz — a conversa antes da reunião.
 ## Referências
 [1] dbt Labs. *Why your AI will fail without a semantic layer*; *Announcing open source MetricFlow: governed metrics to power trustworthy AI and agents*. 2025. getdbt.com/blog.
 [2] Gartner. "Gartner announces top predictions for data and analytics in 2026" ("desenvolver uma camada semântica universal é agora um must-do para líderes de D&A"). Press release, 03/2026.

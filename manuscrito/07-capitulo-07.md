@@ -64,30 +64,13 @@ Em 2022, na Stanley Black & Decker, apresentei ao board em três slides. Aprendi
 Por isso eu não levava um número sem a definição, a fonte e o limite escritos ao lado. Quando a pergunta vinha - e ela sempre vinha -, a resposta estava no próprio slide, e a reunião seguia para a decisão. Quando não estava, a reunião virava uma caça ao dado, e a confiança do grupo ia embora antes da conclusão.
 **Conexão com o capítulo:** confiança não nasce do número certo. Nasce de quem consegue explicar o número - fonte, método e limite - em trinta segundos, sem pedir ajuda a ninguém. E isso a máquina não faz por você.
 ---
-## Caso Ilustrativo (Hipotético)
-**O problema:** Uma rede de farmácias implementou um agente para gerar a previsão semanal de demanda por categoria. As previsões vinham impecáveis — gráficos, intervalo de confiança, recomendações de compra. O time de supply adotou.
-**O erro:** o agente ignorou o calendário promocional. Para a semana do dia dos pais, a categoria de presentes aparecia em queda — porque o modelo não sabia que existia campanha. A compra foi calculada pela previsão, e a prateleira furou no pico.
-**A virada:** a analista responsável rodou o protocolo de verificação: cruzou a previsão com o histórico do mesmo período do ano anterior (que incluía a campanha) e com o calendário de marketing. A divergência apareceu em uma hora. O agente passou a receber o calendário promocional como entrada — e a previsão, a contar.
-**A lição:** a máquina prevê com base no que você ensina. Se você não ensina o calendário, ela não adivinha a promoção. Confiança se constrói com entrada verificada, não com saída bonita.
----
 ## IA em Ação — como a máquina acelera esta etapa
-- **Cético de plantão:** peça ao modelo para atacar o seu número: "liste as dez razões pelas quais este resultado pode estar errado." Metade das razões será fraca — a outra metade vale a reunião.
+
+- **Cético de plantão:** peça ao modelo para atacar o seu número: "liste as dez razões pelas quais este resultado pode estar errado." Metade das razões será bobagem — a outra metade é o seu plano de checagem.
 - **Reconciliação entre sistemas:** agentes comparam automaticamente o mesmo indicador em dois sistemas e apontam divergência, definição e janela de tempo.
-- **Detector de mudança de resposta:** faça a mesma pergunta em dias diferentes e compare. Se a resposta muda, você encontrou um problema de definição, não de dado.
+- **Detector de mudança de resposta:** faça a mesma pergunta em dias diferentes e compare. Se a resposta muda, você encontrou um problema de definição — não de cálculo.
 - **Limite crítico:** a checagem final é humana. A máquina pode acelerar a dúvida; ela não pode carregar a responsabilidade.
----
-## Na prática
-**Cenário:** Você vai submeter um número da sua rotina ao protocolo de verificação de dez minutos.
-**Sua missão:**
-1. Escolha um número que você apresentou ou consumiu na última semana.
-2. Rode as quatro checagens (fonte e frescor; definição certificada; amostra manual; cruzamento) e anote o resultado de cada uma.
-3. Se alguma falhar, escreva a ação corretiva com dono e prazo.
-**Checklist:**
-- Eu consegui dizer a fonte e a data de carga sem pedir ajuda?
-- A amostra manual foi feita de verdade — ou apenas imaginada?
-- Se alguma checagem falhou, existe ação com nome e prazo?
-- A frase final seria compreensível por alguém de fora da área de dados?
----
+
 ## Como responderia?
 *Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo? (na seção "A desconfiança nos números nasceu com a IA — ou só ficou mais rápida?")*
 *Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos? (na seção "Como os quatro sinais da alucinação analítica aparecem no dia a dia?")*
@@ -98,7 +81,7 @@ Por isso eu não levava um número sem a definição, a fonte e o limite escrito
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 8 mostra o que destrói a confiança em escala: o BI slop e a economia da atenção da diretoria.
+Se confiança é o ativo, o que a destrói em escala é o volume. O Capítulo 8 mostra o BI slop — o lixo analítico com aparência de valor — e a economia da atenção da diretoria: publicar mais não aumenta a sua fatia, dilui ela. Você vai sair de lá com o teste de uma linha que decide o que merece ser lido.
 ## Referências
 [1] Precisely + Drexel University LeBow College of Business. *Data Integrity Trends and Insights — 2025 Outlook*. 09/2024. precisely.com.
 [2] Knaflic, Cole Nussbaumer. "Data storytelling in the age of AI: what humans still do best". storytelling with data, 23/04/2026.

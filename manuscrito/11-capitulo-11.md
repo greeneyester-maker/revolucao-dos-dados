@@ -93,34 +93,19 @@ Se esse é o seu caso, o plano acima precisa de uma camada extra. Três moviment
 ---
 
 ## Da Minha Trajetória
-**O CONVITE QUE VEIO DO TRABALHO, NÃO DO CURRÍCULO**
-Em 2013, ninguém me convidou para nada. Eu estava montando meu primeiro BI na raça, sem tutorial em português, sem IA, sem ninguém para explicar. Quando o trabalho chamou a atenção do VP Latam e o convite para atuar em toda a América Latina veio, não foi por eu ter o melhor currículo da sala. Foi por eu ter feito, com fundamento, uma coisa que ninguém mais tinha feito.
-**Conexão com o capítulo:** eu não planejei aquela porta. Planejei o fundamento. A porta apareceu porque o trabalho era sólido.
----
-## Caso Ilustrativo (Hipotético)
-**O problema:** Uma analista de BI, depois de ler um livro como este, monta seu plano de noventa dias. No dia 30, ela descobre que dois dos números que levava à diretoria nunca passaram por verificação. No dia 60, ela certifica as três métricas que mais geravam briga e cancela dois relatórios redundantes. No dia 90, ela roda seu primeiro agente interno governado e escreve a Grande Ideia que abre a reunião de resultado.
-**O erro:** nada disso foi pedido pelo chefe dela. Ela quase não faz, porque "ninguém mandou".
-**A virada:** ela faz assim mesmo — trinta minutos por dia, dentro do horário, sem alarde. Na avaliação semestral, o diretor não comenta os relatórios que ela entrega. Comenta que, pela primeira vez, a equipe para de discutir número e começa a discutir decisão.
-**A lição:** ninguém vai autorizar a sua adaptação. Ela acontece em trinta minutos por dia, sem pedir permissão — ou não acontece.
+**A PLANILHA QUE SAIU DO PAPEL DE PÃO**
+Muito antes de existir BI, existia um caderno. Na Kimberly-Clark, eu era assistente e registrava em uma planilha simples as amostras de produto que os vendedores levavam para as reuniões com clientes. Não havia fórmula sofisticada, não havia banco de dados — havia organização. Saímos do "papel de pão" para algo que qualquer pessoa podia consultar.
+
+Levei anos para entender a lição: o valor não estava na ferramenta, estava no hábito de registrar o que importa, do mesmo jeito, toda semana. É esse hábito que a máquina não tem — e é por ele que os seus trinta minutos por dia valem mais que qualquer curso.
+**Conexão com o capítulo:** ninguém vai autorizar a sua adaptação. Ela começa em trinta minutos por dia, com o fundamento — e o reconhecimento vem depois.
 ---
 ## IA em Ação — como a máquina acelera esta etapa
+
 - **Draft do seu plano:** dê ao modelo o seu diagnóstico e peça o plano de noventa dias. Ele organiza; você escolhe a ordem que respeita a sua realidade.
 - **Companheiro semanal:** um agente que toda segunda te pergunta os quatro indicadores e registra a resposta. Medir sozinho é difícil; medir com testemunha, menos.
 - **Caçador de vagas:** rastreamento semanal de anúncios na sua região com as competências do seu pente — o seu termômetro de mercado.
 - **Limite crítico:** o plano é seu, os indicadores são seus, e a execução é sua. A máquina lembra. Ela não faz.
----
-## Na prática — o último, e o mais importante
-**Cenário:** escreva o seu plano de noventa dias e comece hoje.
-**Sua missão:**
-1. Diagnóstico (30 dias): inventário de tarefas, teste de confiança em três números, mapa de definições, raio-X de perfil.
-2. Fundação (60 dias): uma página de definição por métrica, protocolo de verificação rodando, um relatório podado.
-3. Amplitude e orquestração (90 dias): uma conversa semanal fora do seu time, um termo de negócio por semana, um agente interno governado, uma Grande Ideia por análise.
-**Checklist:**
-- O plano cabe na sua semana real — com horário marcado?
-- Cada movimento tem uma entrega que outra pessoa consegue ver?
-- Os quatro indicadores têm meta e data?
-- A frase final descreve resultado de negócio, não tarefa?
----
+
 ## Como responderia?
 *Pergunta para você: Quais são os três movimentos do plano de noventa dias? (na seção "O que diagnosticar nos primeiros trinta dias — e por que diagnosticar antes de remediar?")*
 *Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa? (na seção "Se o plano não sobrevive ao primeiro mês, o que protege ele?")*
@@ -137,7 +122,7 @@ Em 2013, ninguém me convidou para nada. Eu estava montando meu primeiro BI na r
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo Final fecha com o compromisso: quatro passos para tirar o conhecimento do papel e a linha que você assina.
+O plano sem prática vira mais um PDF na sua pasta. O Capítulo Final fecha com o compromisso: quatro passos para tirar o conhecimento do papel, uma biblioteca mínima na ordem certa e a linha de uma frase que você assina hoje. É o que sobra quando o livro fecha.
 ## Referências
 [1] World Economic Forum. *The Future of Jobs Report 2025* (170 milhões de empregos criados e 92 milhões deslocados até 2030; 39% das competências transformadas).
 [2] Pesquisa Ford/Datafolha (cobertura Forbes Brasil, 04/2026): 98% das médias e grandes empresas brasileiras com dificuldade de encontrar profissionais de tecnologia.
