@@ -1,5 +1,9 @@
-import { RotateCcw, ArrowRight, BookMarked, Clock3, Headphones, LayoutGrid, Sparkles } from "lucide-react";
-import { ChapterAudioPlayer } from "./ChapterAudioPlayer";
+import { RotateCcw, ArrowRight, BookMarked, Clock3, LayoutGrid, Sparkles } from "lucide-react";
+import { ChapterAudioPlayer, EXTRA_AUDIO } from "./ChapterAudioPlayer";
+import { SimpleAudioPlayer } from "./SimpleAudioPlayer";
+
+/** Ilustração de fundo da capa (public/hero-bg.jpeg), ancorada à direita. */
+const HERO_BG = `${import.meta.env.BASE_URL}hero-bg.jpeg`;
 import type { Chapter } from "@/data/types";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -45,6 +49,7 @@ export function HeroCover({
     <div className="pb-16">
       {/* capa */}
       <section className="hero-capa overflow-hidden border-b border-border">
+        <img className="hero-capa-img" src={HERO_BG} alt="" aria-hidden="true" />
         <div className="relative z-10 mx-auto w-full max-w-3xl px-5 py-12 sm:py-16 lg:max-w-[52rem] lg:py-20">
           <div className="flex flex-wrap items-center gap-2">
             <Badge variant="accent">Livro · Business Intelligence · Dados · Estratégia</Badge>
@@ -105,25 +110,16 @@ export function HeroCover({
               Conheça o autor →
             </a>
           </div>
-        </div>
-      </section>
 
-      {/* boas-vindas em áudio — a ilustração do cristal é o fundo deste bloco */}
-      <section className="capa-audio relative">
-        <div className="relative z-10 mx-auto w-full max-w-3xl px-5 py-12 sm:py-14 lg:max-w-[52rem]">
-          <p className="mb-3 flex items-center gap-2 text-sm font-semibold text-primary">
-            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-primary/10">
-              <Headphones className="h-3.5 w-3.5" />
-            </span>
-            Ouça antes de começar
-          </p>
-          <h2 className="text-2xl font-extrabold tracking-tight sm:text-3xl">
-            Um minuto e meio com o autor
-          </h2>
-          <ChapterAudioPlayer
-            chapterId="capa"
-            subtitulo="Boas-vindas em áudio — o livro contado por quem escreveu"
-          />
+          {/* boas-vindas em áudio: depois dos botões, na área de leitura segura */}
+          <div className="mt-8 max-w-md">
+            <SimpleAudioPlayer
+              className="mt-0"
+              src={EXTRA_AUDIO.capa}
+              titulo="Boas-vindas do autor"
+              legenda="Mensagem de abertura — ouça antes de começar a leitura"
+            />
+          </div>
         </div>
       </section>
 
