@@ -99,19 +99,23 @@ Ordem fixa dos componentes, do início ao fim:
 11. **Ponte** — seção `## O que vamos ver no próximo capítulo?` com 3–4 linhas (menos no Capítulo Final)
 12. **Referências** — fontes numeradas com data e link; **recolhidas por padrão** (cabeçalho clicável "Referências (N fontes)" com chevron, `transition-all duration-300 ease-out`)
 
-**Quadros extintos em 07/12/2026:** `Na prática` e `Caso Ilustrativo (Hipotético)` foram removidos de todos os capítulos. As notas de rodapé saíram (`notes: []`) e o asterisco de glossário não é mais exibido — o termo fica sublinhado em verde com tooltip.
+**Quadros extintos em 07/12/2026:** `Na prática` e `Caso Ilustrativo (Hipotético)` foram removidos de todos os capítulos. As notas de rodapé saíram (`notes: []`) e o asterisco de glossário não é mais exibido — o termo fica sublinhado em azul com tooltip.
 
 ### Regras editoriais fixas (não quebrar)
 
 - **Tom:** conversacional, pé no chão, humor seco. Não suavizar para texto corporativo genérico.
 - **Nada de fato sem fonte** no dossiê. Casos ilustrativos são ficção marcada. Relatos do autor são reais.
 - **Ernesto** aparece só no prefácio e no fechamento do Estudo Final — em nenhum outro lugar.
-- **Asterisco:** só em termos que um leitor de fora da área teria dificuldade. Lista em `termos.py` (49 termos). Fora da lista de propósito: IA, BI, dashboard, métrica, copiloto, agente de IA, dado confidencial, Power BI, Power Query, piloto. O termo aparece **sublinhado em verde** com tooltip — o `*` não aparece na tela.
+- **Asterisco:** só em termos que um leitor de fora da área teria dificuldade. Lista em `termos.py` (49 termos). Fora da lista de propósito: IA, BI, dashboard, métrica, copiloto, agente de IA, dado confidencial, Power BI, Power Query, piloto. O termo aparece **sublinhado em azul** com tooltip — o `*` não aparece na tela.
 - **Etiquetas de empresa** (`empresas.py`): Stanley Black & Decker, dbt Labs, Gartner, Forrester, Microsoft, ThoughtSpot, Anthropic, Qlik, KDnuggets, Merriam-Webster — sublinhado + tooltip na 1ª aparição de cada estudo.
 - **Cronologia do autor:** 16 anos office boy na Bristol-Myers (2005) → Kimberly-Clark (2006-2012) → Newell (2012-2017, 1º BI na raça em 2013) → Stanley Black & Decker (2017-2025, 4 funções) → saída fim de 2025 → 3 meses em Portugal em 2026 → escrita em 2026.
 - **Memórias do "Da Minha Trajetória" não se repetem entre estudos.**
 - **Nota de datas:** onde o dado depende de tempo, o texto diz o ano da medição (ver "Uma nota sobre datas" no prefácio).
-- **Cores:** tudo na família do verde esmeralda `oklch(46% 0.095 164)`. Nada de amarelo/laranja/azul.
+- **Cores:** tudo na família do **azul cobalto** — primária `#154c79`, hover `#0f385a`, superfície
+suave `#eff6ff`, texto de destaque `#1e40af`, bordas e foco `#1d4ed8`. Modo escuro: primária
+`#60a5fa`, acento `#93c5fd`, superfície do hero `#0b132b`. Paleta trocada em 08/12/2026 — antes era o
+verde esmeralda `oklch(46% 0.095 164)`, alinhada ao cristal azul da capa. Nada de amarelo/laranja.
+O livro 1 (`desvendando-analise-de-dados`) continua no verde, de propósito, até decisão do autor.
 - **Rótulo é "Capítulo N"** (não "Estudo") — decisão do autor.
 - **iOS:** nenhum campo de digitação com fonte < 16px (regra global no CSS).
 

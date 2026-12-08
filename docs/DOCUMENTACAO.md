@@ -71,14 +71,14 @@ Cada capítulo segue esta anatomia, nesta ordem:
 **Regras editoriais fixas:**
 - Parágrafos densos e completos (unidade de pensamento, sem picotar frases soltas).
 - Quadros removidos em 07/12/2026 (decisão do autor): **"Na prática"** e **"Caso Ilustrativo (Hipotético)"** não existem mais. As explicações conceituais e os relatos reais permanecem no corpo do texto.
-- **Sem asteriscos de glossário no texto:** os termos ficam sublinhados em verde com tooltip (a marcação `*` continua no `bookData` apenas para o componente; a exibição omite o asterisco). Notas de rodapé foram removidas (`notes: []`).
+- **Sem asteriscos de glossário no texto:** os termos ficam sublinhados em azul com tooltip (a marcação `*` continua no `bookData` apenas para o componente; a exibição omite o asterisco). Notas de rodapé foram removidas (`notes: []`).
 - Empresas levam etiqueta (tooltip) via `empresas.py`.
 - Nenhum fato sem fonte no dossiê. Relatos do autor são reais; casos hipotéticos, quando aparecem no corpo, estão marcados no texto.
 - Ernesto aparece no prefácio e no fechamento do Capítulo Final. No prefácio, a cena de abertura é escrita na **2ª pessoa** — o leitor *é* o Ernesto.
 - Gancho de transição: cada capítulo fecha com a seção "O que vamos ver no próximo capítulo?" (resumo de 3–4 linhas).
 - Nomenclatura: sempre **"capítulo"** (nunca "estudo"). O último é **"Capítulo Final — Aprenda mais: da leitura à prática"**, e fecha com o convite ao podcast e aoapoio voluntário.
 - Botões têm micro-animação: `transition-all duration-300 ease-out hover:scale-[1.02] active:scale-[0.98]` (`src/components/ui/button.tsx`).
-- **Exceção — botão de apoio (Pix):** fica 100% estático (sem escala/ flutuação: `!scale-100` em todos os estados), com transição apenas de cor para um verde mais claro da mesma paleta (`transition-colors duration-300 ease-out hover:bg-primary/80`). Regra em `src/components/book/SupportButton.tsx`.
+- **Exceção — botão de apoio (Pix):** fica 100% estático (sem escala/ flutuação: `!scale-100` em todos os estados), com transição apenas de cor para um azul mais claro da mesma paleta (`transition-colors duration-300 ease-out hover:bg-primary/80`). Regra em `src/components/book/SupportButton.tsx`.
 - **Referências recolhidas:** lógica em `src/components/book/BoxCard.tsx` (`isRefs`); a contagem de fontes vem de `block.rows`.
 
 ---
@@ -199,12 +199,21 @@ Os 28 PDFs atuais estão em `Livros\impressao-atual\`.
 
 | Uso | Cor |
 |---|---|
-| Cor principal (destaque, links, bordas) | verde esmeralda `oklch(46% 0.095 164)` |
+| Cor principal (destaque, links, bordas) | azul cobalto `#154c79` |
 | Fundo | branco / cinza muito claro |
 | Texto | escuro de alto contraste |
-| Categorias dos quadros | todas na mesma família do verde 164, variando só a luminosidade |
-| Termo de glossário | verde + sublinhado pontilhado + tooltip (o asterisco aparece na impressão) |
+| Categorias dos quadros | família azul (`#1d4ed8`, `#154c79`, `#2563eb`, `#0f385a`, neutro) |
+| Termo de glossário | azul + sublinhado pontilhado + tooltip (o asterisco aparece na impressão) |
 | Etiqueta de empresa | mesmo estilo, ícone de prédio |
+| Modo escuro | primária `#60a5fa`, acento `#93c5fd`, superfície do hero `#0b132b` |
+
+**Capa (HeroCover):** a ilustração `public/hero-bg.png` (JPEG de 1344×756 salvo com extensão `.png`) é
+desenhada em duas camadas no `src/index.css` pela classe `.hero-capa` — `::before` com a imagem
+(`cover`, `right center`, ocupando a lateral direita de cima a baixo) e `::after` com o gradiente de
+fusão. No claro, o gradiente casa com `--hero-surface: #eceff1`; no escuro, o fundo claro da imagem
+desaparece no azul profundo (`brightness(0.32)` + overlay duplo), restando só o cristal. Tablet
+(768–1023px): `45% auto` ancorado em `right bottom`. Mobile (<768px): `60% auto`, `center bottom`,
+`opacity .4`, gradiente vertical.
 
 Funcionalidades do leitor: barra lateral com progresso (salvo no navegador), busca no livro
 (`Ctrl K`), tamanho de fonte P/M/G, tema claro/escuro, modo foco, checklists com persistência,
