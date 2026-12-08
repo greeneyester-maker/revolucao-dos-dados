@@ -43,16 +43,8 @@ export function HeroCover({
   return (
     <div className="pb-16">
       {/* capa */}
-      <section
-        className="relative overflow-hidden border-b border-border bg-hero bg-[url('/hero-bg.png')] bg-[length:auto_78%] bg-right-bottom bg-no-repeat
-          after:absolute after:inset-0 after:bg-[linear-gradient(to_right,#eceff1_0%,#eceff1_45%,rgba(236,239,241,0.55)_70%,rgba(236,239,241,0.15)_100%)]
-          after:content-['']
-          dark:bg-[url('/hero-bg.png')] dark:after:bg-[linear-gradient(to_right,#0f172a_0%,#0f172a_45%,rgba(15,23,42,0.7)_72%,rgba(15,23,42,0.25)_100%)]
-          max-md:bg-[length:64%] max-md:bg-[center_bottom_35%] max-md:bg-[url('/hero-bg.png')] max-md:opacity-95
-          max-md:after:bg-[linear-gradient(to_bottom,rgba(236,239,241,0.55)_0%,rgba(236,239,241,0.9)_55%,#eceff1_85%)]
-          max-md:dark:after:bg-[linear-gradient(to_bottom,rgba(15,23,42,0.35)_0%,rgba(15,23,42,0.88)_55%,#0f172a_85%)]"
-      >
-        <div className="relative z-10 mx-auto max-w-5xl px-5 py-16 sm:py-24">
+      <section className="hero-capa overflow-hidden border-b border-border">
+        <div className="relative z-10 mx-auto w-full max-w-3xl px-5 py-12 sm:py-16 lg:max-w-[52rem] lg:py-20">
           <div className="flex flex-wrap items-center gap-2">
             <Badge variant="accent">Livro · Business Intelligence · Dados · Estratégia</Badge>
             <Badge variant="outline">São Paulo, 2026</Badge>

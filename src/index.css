@@ -28,7 +28,7 @@
   --input: var(--border);
   --ring: #1d4ed8;
 
-  --hero-surface: oklch(94.2% 0.005 260);
+  --hero-surface: #eceff1;
   --header-surface: oklch(100% 0 0 / 0.88);
 
   --ink: oklch(19% 0.003 260);
@@ -66,7 +66,7 @@
   --ring: #60a5fa;
 
   /* superfície do hero deve acompanhar o tema (senão texto claro fica ilegível) */
-  --hero-surface: oklch(26% 0.005 260);
+  --hero-surface: #0b132b;
   --header-surface: oklch(19% 0.003 260 / 0.88);
 
   --cat-caso: #60a5fa;
@@ -75,6 +75,94 @@
   --cat-desafio: #3b82f6;
   --cat-plano90: #60a5fa;
   --cat-referencias: #94a3b8;
+}
+
+/* ============================================================
+   CAPA (Hero) — ilustração hero-bg.png
+   Imersiva: a ilustração cobre a lateral direita de cima a
+   baixo, funde com o fundo do card sem linha de corte e, no
+   modo escuro, o fundo claro da imagem desaparece no azul
+   profundo — so o cristal brilhando.
+   ============================================================ */
+@layer components {
+  .hero-capa {
+    position: relative;
+    isolation: isolate;
+    background-color: var(--hero-surface);
+  }
+
+  /* camada 1 — a ilustração */
+  .hero-capa::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-image: url("/hero-bg.png");
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: cover;
+    pointer-events: none;
+  }
+
+  /* camada 2 — fusão com o fundo + proteção do texto */
+  .hero-capa::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background-image: linear-gradient(
+      to right,
+      var(--hero-surface) 0%,
+      var(--hero-surface) 38%,
+      color-mix(in oklab, var(--hero-surface) 25%, transparent) 66%,
+      transparent 100%
+    );
+  }
+
+  /* Modo escuro: o fundo claro da imagem Some no azul profundo */
+  .dark .hero-capa::before {
+    filter: brightness(0.5) saturate(1.3);
+  }
+
+  .dark .hero-capa::after {
+    background-image: linear-gradient(
+      to right,
+      var(--hero-surface) 0%,
+      var(--hero-surface) 38%,
+      color-mix(in oklab, var(--hero-surface) 30%, transparent) 64%,
+      rgba(11, 19, 43, 0.3) 84%,
+      rgba(11, 19, 43, 0.22) 100%
+    );
+  }
+
+  /* Tablet: ilustração proporcional, ancorada embaixo */
+  @media (min-width: 768px) and (max-width: 1023px) {
+    .hero-capa::before {
+      background-size: 45% auto;
+      background-position: right bottom;
+    }
+  }
+
+  /* Mobile: sutil na base, sem competir com o texto */
+  @media (max-width: 767px) {
+    .hero-capa::before {
+      background-size: 60% auto;
+      background-position: center bottom;
+      opacity: 0.4;
+    }
+
+    .hero-capa::after,
+    .dark .hero-capa::after {
+      background-image: linear-gradient(
+        to bottom,
+        var(--hero-surface) 0%,
+        transparent 38%,
+        transparent 66%,
+        var(--hero-surface) 100%
+      );
+    }
+  }
 }
 
 @theme inline {
