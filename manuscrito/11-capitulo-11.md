@@ -55,7 +55,7 @@ Nenhuma dessas entregas pede orçamento, ferramenta nova ou aprovação de comit
 
 ---
 ## O plano não sobrevive ao primeiro mês sem proteção
-### Se o plano não sobrevive ao primeiro mês, o que protege ele?
+### O que faz um plano de noventa dias sobreviver ao primeiro mês?
 Plano de noventa dias morre por três causas, e nenhuma é falta de vontade. A primeira é a semana que explode: entra um projeto urgente, uma auditoria, uma mudança de diretoria, e a sua hora marcada some. A proteção é agendar a hora antes — trinta minutos, no mesmo horário, toda semana, como reunião de time. Hora não marcada é hora doada. A segunda causa é a solidão. Plano que ninguém sabe que existe é plano que ninguém defende. A proteção é contar a uma pessoa — um colega, o chefe, alguém do time — e pedir que pergunte dele daqui a trinta dias. Contar em voz alta transforma intenção em compromisso.
 
 A terceira causa é a métrica errada. Se você medir esforço ("fiz duas horas de curso"), vai colher esforço. Se medir resultado ("uma definição certificada e um consumidor apontado"), vai colher resultado. A proteção é escolher a medida antes de começar — e escrevê-la onde você veja todo dia. Nada disso é motivação. É proteção de projeto, que é o que separa um plano de uma promessa de ano novo.
@@ -108,7 +108,7 @@ Levei anos para entender a lição: o valor não estava na ferramenta, estava no
 
 ## Como responderia?
 *Pergunta para você: Quais são os três movimentos do plano de noventa dias? (na seção "O que diagnosticar nos primeiros trinta dias — e por que diagnosticar antes de remediar?")*
-*Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa? (na seção "Se o plano não sobrevive ao primeiro mês, o que protege ele?")*
+*Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa? (na seção "O que faz um plano de noventa dias sobreviver ao primeiro mês?")*
 *Pergunta para você: O que fazer primeiro se você for substituído amanhã? (na seção "Como medir se o plano está funcionando — sem enganar a si mesmo?")*
 ---
 

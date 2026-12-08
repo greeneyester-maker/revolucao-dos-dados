@@ -314,7 +314,7 @@ Imagine seis pessoas numa mesa. Uma delas admitiu, em maio de 2025, publicamente
 A resposta curta para a pergunta que abre o capítulo: você não deveria concluir nada de uma voz só — deveria concluir que **ninguém lá dentro sabe**, e que quem constrói a tecnologia discute entre si sobre o que ela vai fazer com o trabalho. Um profissional de BI não deveria estar mais calmo do que eles. Deveria estar mais atento.
 ---
 ## "Pare de adoçar a realidade" — Dario Amodei, Anthropic
-### Se o alerta mais duro sobre o júnior vem de dentro da casa, o que ele está pedindo que você faça?
+### De acordo com Dario Amodei, o que vai acontecer com as posições de analista júnior daqui pra frente?
 Em maio de 2025, em entrevista ao site Axios, Dario Amodei, CEO da Anthropic, disse algo que ninguém esperava de quem constrói a tecnologia: a IA poderia eliminar **metade dos empregos júnior de colarinho branco** e levar o desemprego a 10% ou 20% dentro de um a cinco anos. Ele citou tecnologia, finanças, direito e consultoria. E pediu uma coisa específica: que a indústria e os governos **parem de "adoçar"** o que está por vir. No mesmo ano, no ensaio *Machines of Loving Grace*, Amodei descreveu o futuro potencial da IA como "um país de gênios em um datacenter" — e propôs pensar em "retornos marginais à inteligência": por mais inteligente que o sistema seja, ele esbarra na velocidade do mundo físico, na memória, na complexidade e nas leis.
 
 E em 2026, no ensaio *We Must Pace the Frontier* ("Precisamos dar o ritmo à fronteira"), ele foi mais longe: propôs que a própria indústria desacelere — com avaliadores independentes, auditoria de modelos e limites de velocidade para o autoaperfeiçoamento recursivo. A Anthropic atrasou o treinamento do seu próximo modelo para reforçar segurança. Três leituras saem dessa postura. Primeira: o alerta mais duro sobre o júnior vem de dentro da casa, não de fora. Segunda: até quem acelera sabe que velocidade sem controle quebra. Terceira — e essa é a sua: **a régua dele é a sua.** Auditoria, avaliação, governança. É exatamente o que você faz, ou deveria fazer, com um número.
@@ -327,7 +327,7 @@ Sam Altman, CEO da OpenAI, escreveu em junho de 2025 o ensaio *The Gentle Singul
 Em agosto de 2025, Altman ainda disse algo inesperado num mercado eufórico: admitiu que existe uma bolha de IA e que "alguém vai se queimar". Quem constrói o hype também alerta sobre o hype — e essa é a justificativa para você apostar em fundamento, não em ferramenta da moda.
 ---
 ## "Estamos nas encostas" — Demis Hassabis, Google DeepMind
-### O que o CEO de um dos maiores laboratórios do mundo recomenda que você faça com a máquina?
+### O que Demis Hassabis recomendou que você faça com a máquina?
 Em junho de 2026, numa conversa pública na Stanford Graduate School of Business, Demis Hassabis, CEO do Google DeepMind, disse que "daqui a dez anos, vamos perceber que estávamos nas encostas da singularidade". Ele estima a AGI para algo próximo de 2030, mais ou menos um ano, e quantifica o impacto como "dez vezes o da Revolução Industrial, dez vezes mais rápido". Mas a parte que interessa a você não é a profecia. É o resto da conversa. Hassabis observou que as ferramentas de hoje são muito mais capazes do que a maioria extrai delas — um excedente de capacidade que ele chama de *capability overhang*. E deu um conselho direto ao público: **combine as ferramentas com outro domínio no qual você já é especialista.**
 
 Leia de novo essa frase. O CEO de um dos maiores laboratórios de IA do mundo não disse "aprenda a programar agentes". Disse: junte a máquina com o que você já domina. É a receita do profissional deste livro, assinada por quem entende do riscado.
@@ -386,7 +386,7 @@ Depois reli com atenção. O texto não tinha a coisa que faz a história funcio
 - **Limite crítico:** declaração de fundador é opinião de fundador — inclusive quando ele tem razão. Trate como insumo, não como verdade. Número você confere; opinião você avalia.
 
 ## Como responderia?
-*Pergunta para você: Qual é a diferença entre a profecia de um fundador e o pedido de auditoria que ele faz no mesmo parágrafo? (na seção "Se o alerta mais duro sobre o júnior vem de dentro da casa, o que ele está pedindo que você faça?")*
+*Pergunta para você: Qual é a diferença entre a profecia de um fundador e o pedido de auditoria que ele faz no mesmo parágrafo? (na seção "De acordo com Dario Amodei, o que vai acontecer com as posições de analista júnior daqui pra frente?")*
 *Pergunta para você: Se você lesse as doze vozes desta mesa, qual delas descreve melhor o seu trabalho — e qual delas você rejeitaria? (na seção "Se a mesa tinha seis, por que agora ela tem doze — e o que as cadeiras novas acrescentam?")*
 *Pergunta para você: O que fazer, na prática, quando o líder que você admira e o líder que você descrê dizem coisas opostas sobre o mesmo futuro? (na seção "Se os fundadores estiverem certos, qual é o seu papel num mundo onde pensar ficou barato?")*
 ---
@@ -1395,7 +1395,7 @@ Nenhuma dessas entregas pede orçamento, ferramenta nova ou aprovação de comit
 
 ---
 ## O plano não sobrevive ao primeiro mês sem proteção
-### Se o plano não sobrevive ao primeiro mês, o que protege ele?
+### O que faz um plano de noventa dias sobreviver ao primeiro mês?
 Plano de noventa dias morre por três causas, e nenhuma é falta de vontade. A primeira é a semana que explode: entra um projeto urgente, uma auditoria, uma mudança de diretoria, e a sua hora marcada some. A proteção é agendar a hora antes — trinta minutos, no mesmo horário, toda semana, como reunião de time. Hora não marcada é hora doada. A segunda causa é a solidão. Plano que ninguém sabe que existe é plano que ninguém defende. A proteção é contar a uma pessoa — um colega, o chefe, alguém do time — e pedir que pergunte dele daqui a trinta dias. Contar em voz alta transforma intenção em compromisso.
 
 A terceira causa é a métrica errada. Se você medir esforço ("fiz duas horas de curso"), vai colher esforço. Se medir resultado ("uma definição certificada e um consumidor apontado"), vai colher resultado. A proteção é escolher a medida antes de começar — e escrevê-la onde você veja todo dia. Nada disso é motivação. É proteção de projeto, que é o que separa um plano de uma promessa de ano novo.
@@ -1448,7 +1448,7 @@ Levei anos para entender a lição: o valor não estava na ferramenta, estava no
 
 ## Como responderia?
 *Pergunta para você: Quais são os três movimentos do plano de noventa dias? (na seção "O que diagnosticar nos primeiros trinta dias — e por que diagnosticar antes de remediar?")*
-*Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa? (na seção "Se o plano não sobrevive ao primeiro mês, o que protege ele?")*
+*Pergunta para você: Como medir se o plano está funcionando — e qual é a métrica que importa? (na seção "O que faz um plano de noventa dias sobreviver ao primeiro mês?")*
 *Pergunta para você: O que fazer primeiro se você for substituído amanhã? (na seção "Como medir se o plano está funcionando — sem enganar a si mesmo?")*
 ---
 
