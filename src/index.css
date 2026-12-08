@@ -16,17 +16,17 @@
   --card-foreground: var(--foreground);
   --popover: oklch(100% 0 0);
   --popover-foreground: var(--foreground);
-  --primary: oklch(46% 0.095 164);
-  --primary-foreground: oklch(100% 0 0);
+  --primary: #154c79;
+  --primary-foreground: #ffffff;
   --secondary: oklch(95% 0.003 260);
   --secondary-foreground: var(--foreground);
   --muted: oklch(96.9% 0.003 260);
   --muted-foreground: oklch(51% 0.008 260);
-  --accent: oklch(94.5% 0.019 164);
-  --accent-foreground: var(--primary);
+  --accent: #eff6ff;
+  --accent-foreground: #1e40af;
   --border: oklch(90% 0.004 260);
   --input: var(--border);
-  --ring: var(--primary);
+  --ring: #1d4ed8;
 
   --hero-surface: oklch(94.2% 0.005 260);
   --header-surface: oklch(100% 0 0 / 0.88);
@@ -34,16 +34,16 @@
   --ink: oklch(19% 0.003 260);
   --ink-foreground: oklch(98% 0.002 260);
   --ink-muted: oklch(74% 0.006 260);
-  --ink-accent: oklch(81% 0.093 164);
+  --ink-accent: #93c5fd;
   --ink-border: oklch(34% 0.004 260);
 
-  /* paleta de categorias — derivada dos chart tokens do portfólio */
-  --cat-caso: oklch(58% 0.075 164);
-  --cat-trajetoria: oklch(46% 0.095 164);
-  --cat-ia: oklch(52% 0.085 164);
-  --cat-desafio: oklch(39% 0.09 164);
-  --cat-plano90: oklch(46% 0.095 164);
-  --cat-referencias: oklch(51% 0.008 260);
+  /* paleta de categorias — azul cobalto (alinha ao cristal da capa) */
+  --cat-caso: #1d4ed8;
+  --cat-trajetoria: #154c79;
+  --cat-ia: #2563eb;
+  --cat-desafio: #0f385a;
+  --cat-plano90: #154c79;
+  --cat-referencias: #64748b;
 }
 
 .dark {
@@ -53,28 +53,28 @@
   --card-foreground: var(--foreground);
   --popover: oklch(24% 0.004 260);
   --popover-foreground: var(--foreground);
-  --primary: oklch(78% 0.1 164);
-  --primary-foreground: oklch(19% 0.003 260);
+  --primary: #60a5fa;
+  --primary-foreground: #0f385a;
   --secondary: oklch(23% 0.004 260);
   --secondary-foreground: var(--foreground);
   --muted: oklch(23% 0.004 260);
   --muted-foreground: oklch(73% 0.006 260);
-  --accent: oklch(30% 0.03 164);
-  --accent-foreground: oklch(81% 0.093 164);
+  --accent: rgba(29, 78, 216, 0.18);
+  --accent-foreground: #93c5fd;
   --border: oklch(34% 0.004 260);
   --input: var(--border);
-  --ring: var(--primary);
+  --ring: #60a5fa;
 
   /* superfície do hero deve acompanhar o tema (senão texto claro fica ilegível) */
   --hero-surface: oklch(26% 0.005 260);
   --header-surface: oklch(19% 0.003 260 / 0.88);
 
-  --cat-caso: oklch(72% 0.09 164);
-  --cat-trajetoria: oklch(78% 0.1 164);
-  --cat-ia: oklch(76% 0.09 164);
-  --cat-desafio: oklch(66% 0.1 164);
-  --cat-plano90: oklch(78% 0.1 164);
-  --cat-referencias: oklch(73% 0.006 260);
+  --cat-caso: #60a5fa;
+  --cat-trajetoria: #93c5fd;
+  --cat-ia: #60a5fa;
+  --cat-desafio: #3b82f6;
+  --cat-plano90: #60a5fa;
+  --cat-referencias: #94a3b8;
 }
 
 @theme inline {

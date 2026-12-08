@@ -20,7 +20,7 @@ export function SupportButton({ onSupport, compact = false, className }: Support
       size={compact ? "sm" : "default"}
       className={cn(
         // sem escala/flutuação: apenas transição de cor (verde mais claro no hover,
-        // mesma paleta 164). Sobrepõe o hover:scale do Button base.
+        // mesma paleta azul). Sobrepõe o hover:scale do Button base.
         "gap-2 !scale-100 transition-colors duration-300 ease-out hover:!scale-100 hover:bg-primary/80 active:!scale-100",
         className,
       )}
