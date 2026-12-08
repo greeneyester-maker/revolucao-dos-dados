@@ -27,7 +27,7 @@ E em 2026, no ensaio *We Must Pace the Frontier* ("Precisamos dar o ritmo à fro
 
 ---
 ## "Estamos além do horizonte de eventos" — Sam Altman, OpenAI
-### Se o expert com as mesmas ferramentas sai melhor que o novato, o que exatamente o expert tem?
+### O que Sam Altman previu para 2026 e 2027 — e o que ele admitiu sobre a bolha da IA?
 Sam Altman, CEO da OpenAI, escreveu em junho de 2025 o ensaio *The Gentle Singularity* ("A singularidade gentil"). A tese: os agentes com trabalho cognitivo real chegaram em 2025; 2026 traria sistemas capazes de descobertas novas; 2027, robôs no mundo físico. Ele projeta que, em 2030, uma pessoa conseguirá fazer muito mais do que conseguia em 2020. Duas frases merecem atenção especial. A primeira é honesta: "haverá partes muito difíceis, como **classes inteiras de empregos desaparecendo**". A segunda é a mais importante deste capítulo: ele escreveu que, de modo geral, quem já é expert e abraçar as novas ferramentas provavelmente seguirá **muito melhor** do que o novato com as mesmas ferramentas.
 
 Em agosto de 2025, Altman ainda disse algo inesperado num mercado eufórico: admitiu que existe uma bolha de IA e que "alguém vai se queimar". Quem constrói o hype também alerta sobre o hype — e essa é a justificativa para você apostar em fundamento, não em ferramenta da moda.
