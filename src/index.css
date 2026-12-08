@@ -156,28 +156,28 @@
     }
   }
 
-  /* Mobile: vídeo em tela cheia, com véu para o texto manter contraste */
+  /* Mobile: vídeo em tela cheia, com véu para o texto manter contraste.
+     rgba literal (sem color-mix) para valer em qualquer navegador. */
   @media (max-width: 767px) {
-    .hero-capa::after,
-    .dark .hero-capa::after {
+    .hero-capa::after {
       background-image: linear-gradient(
         to bottom,
-        var(--hero-surface) 0%,
-        color-mix(in oklab, var(--hero-surface) 78%, transparent) 26%,
-        color-mix(in oklab, var(--hero-surface) 52%, transparent) 54%,
-        color-mix(in oklab, var(--hero-surface) 78%, transparent) 78%,
-        var(--hero-surface) 100%
+        #eceff1 0%,
+        rgba(236, 239, 241, 0.78) 26%,
+        rgba(236, 239, 241, 0.52) 54%,
+        rgba(236, 239, 241, 0.78) 78%,
+        #eceff1 100%
       );
     }
 
     .dark .hero-capa::after {
       background-image: linear-gradient(
         to bottom,
-        var(--hero-surface) 0%,
+        #0b132b 0%,
         rgba(11, 19, 43, 0.74) 28%,
         rgba(11, 19, 43, 0.5) 54%,
         rgba(11, 19, 43, 0.74) 78%,
-        var(--hero-surface) 100%
+        #0b132b 100%
       );
     }
   }
