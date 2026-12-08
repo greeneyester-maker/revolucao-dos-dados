@@ -87,7 +87,13 @@ export function ChapterView({
         <ShareButton chapterId={chapter.id} chapterLabel={chapter.label} chapterTitle={chapter.title} />
       </div>
       {CHAPTER_AUDIO[chapter.id] && (
-        <ChapterAudioPlayer key={chapter.id} chapterId={chapter.id} />
+        <ChapterAudioPlayer
+          key={chapter.id}
+          chapterId={chapter.id}
+          subtitulo={
+            chapter.id === "aprenda-mais" ? "Palavras finais em áudio, na voz do autor" : undefined
+          }
+        />
       )}
       <div
         className="mt-8 space-y-6"

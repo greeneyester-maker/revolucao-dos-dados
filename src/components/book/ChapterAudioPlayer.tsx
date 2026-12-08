@@ -25,6 +25,10 @@ void BASE;
 // Livro 2: áudios ainda não produzidos. Sem entrada, a pílula do capítulo fica
 // desabilitada sozinha ("Áudio resumo em breve") — basta preencher quando existir.
 export const CHAPTER_AUDIO: Record<string, ChapterAudioEntry> = {
+  // Capa: boas-vindas em áudio. Uma faixa só, sem podcast.
+  capa: {
+    resumo: `${BASE}audios/capa_boas_vindas.m4a`,
+  },
   prefacio: {
     resumo: `${BASE}audios/resumo_revolucao_dados_cap00_prefacio.m4a`,
     podcast: `${BASE}audios/podcast_revolucao_dados_cap00_prefacio.m4a`,
@@ -73,7 +77,10 @@ export const CHAPTER_AUDIO: Record<string, ChapterAudioEntry> = {
     resumo: `${BASE}audios/resumo_revolucao_dados_cap11.m4a`,
     podcast: `${BASE}audios/podcast_revolucao_dados_cap11.m4a`,
   },
-  // Capítulo Final (Aprenda Mais): sem áudio — decisão do autor.
+  // Capítulo Final (Aprenda Mais): palavras finais em áudio. Uma faixa só.
+  "aprenda-mais": {
+    resumo: `${BASE}audios/encerramento.m4a`,
+  },
 };
 
 /** Legenda de apoio exibida abaixo do seletor de faixas. */
@@ -103,9 +110,11 @@ const PILL_BASE =
 
 interface ChapterAudioPlayerProps {
   chapterId: string;
+  /** Legenda customizada; usada nos blocos de uma faixa só (capa e encerramento). */
+  subtitulo?: string;
 }
 
-export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
+export function ChapterAudioPlayer({ chapterId, subtitulo }: ChapterAudioPlayerProps) {
   const entry = CHAPTER_AUDIO[chapterId];
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const primeira = useRef(true);
@@ -204,6 +213,8 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
 
   const podcastIndisponivel = !entry?.podcast || falhaEm === "podcast";
   const resumoIndisponivel = !entry?.resumo || falhaEm === "resumo";
+  // Capa e encerramento têm uma faixa só: o seletor perde o sentido e sai.
+  const faixaUnica = !entry?.podcast;
 
   // só esconde o player quando NENHUMA das duas faixas está disponível.
   if (!entry || (resumoIndisponivel && podcastIndisponivel)) {
@@ -220,48 +231,57 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
 
   return (
     <section className="mt-6 rounded-lg border border-border bg-card/60 px-4 py-3">
-      <div className="grid grid-cols-2 gap-1.5" role="group" aria-label="Formato do áudio">
-        <button
-          type="button"
-          onClick={() => setFaixa("resumo")}
-          aria-pressed={!isPodcast}
-          disabled={resumoIndisponivel}
-          title={resumoIndisponivel ? "Áudio resumo em breve" : "Ouvir o resumo do capítulo"}
-          className={cn(
-            PILL_BASE,
-            resumoIndisponivel &&
-              "cursor-not-allowed border border-dashed border-border text-muted-foreground/50 opacity-60",
-            !resumoIndisponivel &&
-              (isPodcast
-                ? "border border-border bg-transparent text-muted-foreground hover:bg-accent hover:text-accent-foreground"
-                : "bg-primary text-primary-foreground"),
-          )}
-        >
-          <Headphones className="h-3.5 w-3.5" />
-          Resumo
-        </button>
-        <button
-          type="button"
-          onClick={() => setFaixa("podcast")}
-          aria-pressed={isPodcast}
-          disabled={podcastIndisponivel}
-          title={podcastIndisponivel ? "Podcast deste capítulo em breve" : "Ouvir o podcast do capítulo"}
-          className={cn(
-            PILL_BASE,
-            podcastIndisponivel &&
-              "cursor-not-allowed border border-dashed border-border text-muted-foreground/50 opacity-60",
-            !podcastIndisponivel &&
-              (isPodcast
-                ? "bg-primary text-primary-foreground"
-                : "border border-border bg-transparent text-muted-foreground hover:bg-accent hover:text-accent-foreground"
-              ),
-          )}
-        >
-          <Mic className="h-3.5 w-3.5" />
-          Podcast
-        </button>
-      </div>
-      <p className="mt-2 text-[11px] leading-snug text-muted-foreground">{SUBTITULO[faixa]}</p>
+      {!faixaUnica && (
+        <div className="grid grid-cols-2 gap-1.5" role="group" aria-label="Formato do áudio">
+          <button
+            type="button"
+            onClick={() => setFaixa("resumo")}
+            aria-pressed={!isPodcast}
+            disabled={resumoIndisponivel}
+            title={resumoIndisponivel ? "Áudio resumo em breve" : "Ouvir o resumo do capítulo"}
+            className={cn(
+              PILL_BASE,
+              resumoIndisponivel &&
+                "cursor-not-allowed border border-dashed border-border text-muted-foreground/50 opacity-60",
+              !resumoIndisponivel &&
+                (isPodcast
+                  ? "border border-border bg-transparent text-muted-foreground hover:bg-accent hover:text-accent-foreground"
+                  : "bg-primary text-primary-foreground"),
+            )}
+          >
+            <Headphones className="h-3.5 w-3.5" />
+            Resumo
+          </button>
+          <button
+            type="button"
+            onClick={() => setFaixa("podcast")}
+            aria-pressed={isPodcast}
+            disabled={podcastIndisponivel}
+            title={podcastIndisponivel ? "Podcast deste capítulo em breve" : "Ouvir o podcast do capítulo"}
+            className={cn(
+              PILL_BASE,
+              podcastIndisponivel &&
+                "cursor-not-allowed border border-dashed border-border text-muted-foreground/50 opacity-60",
+              !podcastIndisponivel &&
+                (isPodcast
+                  ? "bg-primary text-primary-foreground"
+                  : "border border-border bg-transparent text-muted-foreground hover:bg-accent hover:text-accent-foreground"
+                ),
+            )}
+          >
+            <Mic className="h-3.5 w-3.5" />
+            Podcast
+          </button>
+        </div>
+      )}
+      <p
+        className={cn(
+          "text-[11px] leading-snug text-muted-foreground",
+          faixaUnica ? "mb-3" : "mt-2",
+        )}
+      >
+        {subtitulo ?? SUBTITULO[faixa]}
+      </p>
       <div className="mt-3 flex items-center gap-3">
         <button
           type="button"

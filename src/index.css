@@ -85,14 +85,21 @@
    profundo — so o cristal brilhando.
    ============================================================ */
 @layer components {
+  /* Capa: superfície lisa, sem ilustração dentro do card. */
   .hero-capa {
-    position: relative;
-    isolation: isolate;
     background-color: var(--hero-surface);
   }
 
-  /* camada 1 — o vídeo (o cristal estático fica como poster) */
-  .hero-capa-video {
+  /* Bloco de áudio da capa: o cristal em vídeo é o fundo. */
+  .capa-audio {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border);
+    background-color: var(--hero-surface);
+  }
+
+  .capa-audio-video {
     position: absolute;
     inset: 0;
     z-index: 0;
@@ -103,8 +110,8 @@
     pointer-events: none;
   }
 
-  /* camada 2 — fusão com o fundo + proteção do texto */
-  .hero-capa::after {
+  /* Véu: funde o vídeo com o fundo e protege o texto do título/player. */
+  .capa-audio::after {
     content: "";
     position: absolute;
     inset: 0;
@@ -112,71 +119,71 @@
     pointer-events: none;
     background-image: linear-gradient(
       to right,
-      var(--hero-surface) 0%,
-      var(--hero-surface) 38%,
-      color-mix(in oklab, var(--hero-surface) 25%, transparent) 66%,
+      #eceff1 0%,
+      #eceff1 42%,
+      rgba(236, 239, 241, 0.62) 62%,
+      rgba(236, 239, 241, 0.3) 78%,
       transparent 100%
     );
   }
 
-  /* Modo escuro: o fundo claro do vídeo Some no azul profundo,
-     mas a base do quadro — onde fica o boneco — continua luminosa */
-  .dark .hero-capa-video {
+  /* Modo escuro: o fundo claro do vídeo se dissolve no azul profundo,
+     mas a base do quadro — onde fica o boneco — continua luminosa. */
+  .dark .capa-audio-video {
     filter: brightness(0.62) saturate(1.15);
   }
 
-  .dark .hero-capa::after {
+  .dark .capa-audio::after {
     background-image:
       linear-gradient(
         to right,
-        var(--hero-surface) 0%,
-        var(--hero-surface) 36%,
-        color-mix(in oklab, var(--hero-surface) 40%, transparent) 62%,
-        rgba(11, 19, 43, 0.6) 80%,
-        rgba(11, 19, 43, 0.55) 100%
+        #0b132b 0%,
+        #0b132b 40%,
+        rgba(11, 19, 43, 0.66) 62%,
+        rgba(11, 19, 43, 0.34) 80%,
+        rgba(11, 19, 43, 0.28) 100%
       ),
       linear-gradient(
         to top,
-        rgba(11, 19, 43, 0.06) 0%,
-        rgba(11, 19, 43, 0.06) 34%,
+        rgba(11, 19, 43, 0.05) 0%,
+        rgba(11, 19, 43, 0.05) 34%,
         rgba(11, 19, 43, 0.5) 52%,
         rgba(11, 19, 43, 0.86) 80%,
         rgba(11, 19, 43, 0.84) 100%
       );
   }
 
-  /* Tablet: vídeo proporcional, ancorado no canto inferior direito */
+  /* Tablet: vídeo recuado para o canto inferior direito. */
   @media (min-width: 768px) and (max-width: 1023px) {
-    .hero-capa-video {
+    .capa-audio-video {
       top: auto;
       left: auto;
-      width: 45%;
-      height: 78%;
+      width: 46%;
+      height: 84%;
       object-position: right bottom;
     }
   }
 
-  /* Mobile: vídeo em tela cheia, com véu para o texto manter contraste.
-     rgba literal (sem color-mix) para valer em qualquer navegador. */
+  /* Mobile: vídeo em tela cheia sob o texto, com véu mais firme. */
   @media (max-width: 767px) {
-    .hero-capa::after {
+    .capa-audio::after {
       background-image: linear-gradient(
         to bottom,
         #eceff1 0%,
-        rgba(236, 239, 241, 0.78) 26%,
-        rgba(236, 239, 241, 0.52) 54%,
-        rgba(236, 239, 241, 0.78) 78%,
+        rgba(236, 239, 241, 0.86) 22%,
+        rgba(236, 239, 241, 0.66) 50%,
+        rgba(236, 239, 241, 0.9) 82%,
         #eceff1 100%
       );
     }
 
-    .dark .hero-capa::after {
+    .dark .capa-audio::after {
       background-image: linear-gradient(
         to bottom,
         #0b132b 0%,
-        rgba(11, 19, 43, 0.74) 28%,
-        rgba(11, 19, 43, 0.5) 54%,
-        rgba(11, 19, 43, 0.74) 78%,
+        rgba(11, 19, 43, 0.82) 22%,
+        rgba(11, 19, 43, 0.62) 50%,
+        rgba(11, 19, 43, 0.86) 82%,
         #0b132b 100%
       );
     }
