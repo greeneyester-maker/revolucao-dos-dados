@@ -282,7 +282,7 @@ export function Sidebar({
         <button
           type="button"
           onClick={onOpenPix}
-          className="inline-flex w-full items-center justify-center gap-2 rounded-md bg-[#0B5D3B] px-3 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#08472D]"
+          className="inline-flex w-full items-center justify-center gap-2 rounded-md bg-[#154c79] px-3 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#08472D]"
         >
           <HeartHandshake className="h-3.5 w-3.5" />
           Apoiar o autor (Pix)
