@@ -87,8 +87,8 @@ export function HeroCover({
         <video
           ref={videoRef}
           className="hero-capa-video"
-          src="/hero-bg.mp4"
-          poster="/hero-bg.png"
+          src="./hero-bg.mp4"
+          poster="./hero-bg.png"
           autoPlay
           muted
           loop
