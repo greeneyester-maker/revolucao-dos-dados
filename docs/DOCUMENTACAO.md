@@ -29,7 +29,10 @@ C:\Users\Note HP\OneDrive\Documents\Livros\
 │   ├── site-livro-2\                              O SITE (repo: revolucao-dos-dados)
 │   │   ├── manuscrito\                            espelho dos markdowns (versionado = backup)
 │   │   ├── docs\                                  dossiê, exports, prompts, ABRIR-O-LIVRO-2-AQUI.html
-│   │   ├── public\audios\                         pasta dos áudios (resumo + podcast) + README
+│   │   ├── public\audios\                         áudios (resumo + podcast + capa/encerramento) + README
+│   │   ├── public\hero-bg.jpeg                    ilustração da capa (JPEG 1344×756)
+│   │   ├── src\lib\audioBus.ts                    registro "um áudio por vez", compartilhado
+│   │   └── src\components\book\SimpleAudioPlayer.tsx   player de faixa única (capa e encerramento)
 │   │   └── src\                                   código React do site
 │   │
 │   ├── ABRIR-O-LIVRO-2-AQUI.html                  livro inteiro num arquivo só (duplo-clique)
@@ -160,9 +163,18 @@ Texto da memória real...
 **Links** usam sintaxe markdown `[texto](https://...)` — o renderizador (`src/lib/richText.ts`)
 converte em link clicável; nos exports `.txt` viram `texto (url)`.
 
-**Áudios:** os caminhos ficam em `CHAPTER_AUDIO` (`src/components/book/ChapterAudioPlayer.tsx`);
-nomes de arquivo e pasta em `public/audios/README.md`. Sem o arquivo, o player mostra
+**Áudios:** os caminhos dos capítulos ficam em `CHAPTER_AUDIO` e os de faixa única (capa e
+encerramento) em `EXTRA_AUDIO`, ambos em `src/components/book/ChapterAudioPlayer.tsx`; nomes de
+arquivo e pasta em `public/audios/README.md`. Sem o arquivo, o player mostra
 "Áudio resumo em breve" / "Podcast em breve" — a interface não quebra.
+
+**Três players, dois componentes:**
+- `ChapterAudioPlayer` — Resumo/Podcast, no prefácio e nos 11 capítulos. Falha **por faixa**:
+  o podcast indisponível não derruba o resumo.
+- `SimpleAudioPlayer` — faixa única, sem seletor. Na capa (depois dos botões, em `max-w-md`)
+  e no Capítulo Final (abaixo do título).
+- `src/lib/audioBus.ts` — registro compartilhado "um áudio por vez" entre os dois componentes;
+  ao iniciar uma faixa, a anterior pausa.
 
 ---
 
@@ -207,18 +219,27 @@ Os 28 PDFs atuais estão em `Livros\impressao-atual\`.
 | Etiqueta de empresa | mesmo estilo, ícone de prédio |
 | Modo escuro | primária `#60a5fa`, acento `#93c5fd`, superfície do hero `#0b132b` |
 
-**Capa (HeroCover):** a ilustração `public/hero-bg.png` (JPEG de 1344×756 salvo com extensão `.png`) é
-desenhada em duas camadas no `src/index.css` pela classe `.hero-capa` — `::before` com a imagem
-(`cover`, `right center`, ocupando a lateral direita de cima a baixo) e `::after` com o gradiente de
-fusão. No claro, o gradiente casa com `--hero-surface: #eceff1`; no escuro, o fundo claro da imagem
-desaparece no azul profundo (`brightness(0.32)` + overlay duplo), restando só o cristal. Tablet
-(768–1023px): `45% auto` ancorado em `right bottom`. Mobile (<768px): `60% auto`, `center bottom`,
-`opacity .4`, gradiente vertical.
+**Capa (HeroCover):** a ilustração é um `<img className="hero-capa-img" src={HERO_BG}>` dentro da
+`<section className="hero-capa">`, com `HERO_BG = ${import.meta.env.BASE_URL}hero-bg.jpeg`
+(JPEG de 1344×756, 384 KB). Duas camadas no `src/index.css`:
+
+| Camada | O que faz |
+|---|---|
+| `.hero-capa-img` | `position:absolute; inset:0; object-fit:cover; object-position:right center` — a imagem cobre a lateral direita de cima a baixo |
+| `.hero-capa::after` | véu de fusão: no claro, gradiente para a direita casando com `--hero-surface: #eceff1`; no escuro, `brightness(0.62) saturate(1.15)` na imagem mais dois gradientes sobrepostos que dissolvem o fundo claro no `#0b132b`, preservando a base onde fica o boneco |
+
+Tablet (768–1023px): imagem recua para `45% × 78%`, ancorada em `right bottom`. Mobile (<768px):
+tela cheia com véu **vertical**, para o texto nunca competir com a ilustração.
+
+O mesmo `brightness(0.62) saturate(1.15)` foi validado no livro 1 — os dois livros chegaram ao
+mesmo número por caminhos independentes.
 
 Funcionalidades do leitor: barra lateral com progresso (salvo no navegador), busca no livro
 (`Ctrl K`), tamanho de fonte P/M/G, tema claro/escuro, modo foco, checklists com persistência,
-glossário completo, apoio via Pix, **player de áudio** (Resumo/Podcast) no prefácio, nos 11
-capítulos e no Capítulo Final, **botão Compartilhar** no topo e no fim de cada capítulo
+glossário completo, apoio via Pix, **player de áudio** (Resumo/Podcast) no prefácio e nos 11
+capítulos, **boas-vindas em áudio** na capa (depois dos botões) e **encerramento em áudio** no
+Capítulo Final — ambos de faixa única via `SimpleAudioPlayer`, **botão Compartilhar** no topo e no
+fim de cada capítulo
 (link do capítulo, copiar, LinkedIn, WhatsApp, e-mail, compartilhamento nativo e QR Code) e
 **Cloudflare Web Analytics** (beacon sem cookies, sem banner de consentimento).
 
