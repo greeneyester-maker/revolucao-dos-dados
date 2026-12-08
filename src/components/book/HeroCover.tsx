@@ -1,5 +1,4 @@
-import { useEffect, useRef } from "react";
-import { RotateCcw, ArrowRight, BookMarked, Clock3, LayoutGrid, Sparkles } from "lucide-react";
+import { RotateCcw, ArrowRight, BookMarked, Clock3, Headphones, LayoutGrid, Sparkles } from "lucide-react";
 import { ChapterAudioPlayer } from "./ChapterAudioPlayer";
 import type { Chapter } from "@/data/types";
 import { Badge } from "@/components/ui/badge";
@@ -34,66 +33,6 @@ export function HeroCover({
     0,
   );
   const capCount = chapters.filter((c) => c.kind === "capitulo").length;
-
-  // O cristal agora é o fundo do bloco de áudio da capa (fora do card do
-  // herói). Autoplay à prova de bloqueio: além do atributo autoPlay, o vídeo
-  // volta a tentar em loadeddata, quando a aba ganha foco e na primeira
-  // interação do leitor — assim ele começa mesmo se o navegador segurar.
-  const videoRef = useRef<HTMLVideoElement>(null);
-
-  useEffect(() => {
-    const video = videoRef.current;
-    if (!video) return;
-    const menosMovimento = window.matchMedia("(prefers-reduced-motion: reduce)");
-    let interagiu = false;
-
-    const tocar = () => {
-      if (menosMovimento.matches) {
-        video.pause();
-        try {
-          video.currentTime = 0;
-        } catch {
-          /* alguns navegadores não deixam setar antes de carregar */
-        }
-        return;
-      }
-      video.play().catch(() => {
-        /* autoplay negado: o poster fica na tela até a primeira interação */
-      });
-    };
-
-    const aoMudarVisibilidade = () => {
-      if (document.hidden) video.pause();
-      else if (!menosMovimento.matches) video.play().catch(() => {});
-    };
-
-    // Primeira interação real: clique, toque ou tecla.
-    const aoInteragir = () => {
-      if (interagiu) return;
-      interagiu = true;
-      tocar();
-      window.removeEventListener("pointerdown", aoInteragir);
-      window.removeEventListener("keydown", aoInteragir);
-      window.removeEventListener("wheel", aoInteragir);
-      window.removeEventListener("touchstart", aoInteragir);
-    };
-
-    tocar();
-    menosMovimento.addEventListener("change", tocar);
-    document.addEventListener("visibilitychange", aoMudarVisibilidade);
-    window.addEventListener("pointerdown", aoInteragir);
-    window.addEventListener("keydown", aoInteragir);
-    window.addEventListener("wheel", aoInteragir, { passive: true });
-    window.addEventListener("touchstart", aoInteragir, { passive: true });
-    return () => {
-      menosMovimento.removeEventListener("change", tocar);
-      document.removeEventListener("visibilitychange", aoMudarVisibilidade);
-      window.removeEventListener("pointerdown", aoInteragir);
-      window.removeEventListener("keydown", aoInteragir);
-      window.removeEventListener("wheel", aoInteragir);
-      window.removeEventListener("touchstart", aoInteragir);
-    };
-  }, []);
 
   const stats = [
     { value: String(capCount), label: "Capítulos", hint: "Prefácio + 11 capítulos + glossário" },
@@ -169,25 +108,12 @@ export function HeroCover({
         </div>
       </section>
 
-      {/* boas-vindas em áudio — o cristal do vídeo é o fundo deste bloco */}
+      {/* boas-vindas em áudio — a ilustração do cristal é o fundo deste bloco */}
       <section className="capa-audio relative">
-        <video
-          ref={videoRef}
-          className="capa-audio-video"
-          src="./hero-bg.mp4"
-          poster="./hero-bg.png"
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="auto"
-          onLoadedData={() => videoRef.current?.play().catch(() => {})}
-          aria-hidden="true"
-        />
         <div className="relative z-10 mx-auto w-full max-w-3xl px-5 py-12 sm:py-14 lg:max-w-[52rem]">
           <p className="mb-3 flex items-center gap-2 text-sm font-semibold text-primary">
             <span className="flex h-7 w-7 items-center justify-center rounded-full bg-primary/10">
-              <Sparkles className="h-3.5 w-3.5" />
+              <Headphones className="h-3.5 w-3.5" />
             </span>
             Ouça antes de começar
           </p>

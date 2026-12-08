@@ -90,7 +90,7 @@
     background-color: var(--hero-surface);
   }
 
-  /* Bloco de áudio da capa: o cristal em vídeo é o fundo. */
+  /* Bloco de áudio da capa: o cristal é a imagem de fundo. */
   .capa-audio {
     position: relative;
     isolation: isolate;
@@ -99,18 +99,20 @@
     background-color: var(--hero-surface);
   }
 
-  .capa-audio-video {
+  /* camada 1 — a ilustração */
+  .capa-audio::before {
+    content: "";
     position: absolute;
     inset: 0;
     z-index: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: right center;
+    background-image: url("./hero-bg.png");
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: cover;
     pointer-events: none;
   }
 
-  /* Véu: funde o vídeo com o fundo e protege o texto do título/player. */
+  /* camada 2 — fusão com o fundo + proteção do texto */
   .capa-audio::after {
     content: "";
     position: absolute;
@@ -120,16 +122,16 @@
     background-image: linear-gradient(
       to right,
       #eceff1 0%,
-      #eceff1 42%,
+      #eceff1 40%,
       rgba(236, 239, 241, 0.62) 62%,
       rgba(236, 239, 241, 0.3) 78%,
       transparent 100%
     );
   }
 
-  /* Modo escuro: o fundo claro do vídeo se dissolve no azul profundo,
+  /* Modo escuro: o fundo claro da imagem se dissolve no azul profundo,
      mas a base do quadro — onde fica o boneco — continua luminosa. */
-  .dark .capa-audio-video {
+  .dark .capa-audio::before {
     filter: brightness(0.62) saturate(1.15);
   }
 
@@ -153,19 +155,21 @@
       );
   }
 
-  /* Tablet: vídeo recuado para o canto inferior direito. */
+  /* Tablet: ilustração proporcional, ancorada embaixo */
   @media (min-width: 768px) and (max-width: 1023px) {
-    .capa-audio-video {
-      top: auto;
-      left: auto;
-      width: 46%;
-      height: 84%;
-      object-position: right bottom;
+    .capa-audio::before {
+      background-size: 46% auto;
+      background-position: right bottom;
     }
   }
 
-  /* Mobile: vídeo em tela cheia sob o texto, com véu mais firme. */
+  /* Mobile: tela cheia, com véu vertical mais firme */
   @media (max-width: 767px) {
+    .capa-audio::before {
+      background-size: cover;
+      background-position: center bottom;
+    }
+
     .capa-audio::after {
       background-image: linear-gradient(
         to bottom,
