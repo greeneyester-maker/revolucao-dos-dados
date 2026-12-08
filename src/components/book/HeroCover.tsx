@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import { RotateCcw, ArrowRight, BookMarked, Clock3, LayoutGrid, Sparkles } from "lucide-react";
 import type { Chapter } from "@/data/types";
 import { Badge } from "@/components/ui/badge";
@@ -33,6 +34,45 @@ export function HeroCover({
   );
   const capCount = chapters.filter((c) => c.kind === "capitulo").length;
 
+  // O cristal da capa é um vídeo em loop. Dois cuidados:
+  // 1. quem prefere menos movimento ganha o primeiro frame parado;
+  // 2. quando a aba sai de foco, o vídeo pausa (não decodifica no vácuo).
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    const menosMovimento = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    const aplicar = () => {
+      if (menosMovimento.matches) {
+        video.pause();
+        try {
+          video.currentTime = 0;
+        } catch {
+          /* alguns navegadores não deixam setar antes de carregar */
+        }
+      } else {
+        video.play().catch(() => {
+          /* autoplay negado: o poster continua na tela, sem quebrar nada */
+        });
+      }
+    };
+
+    const aoMudarVisibilidade = () => {
+      if (document.hidden) video.pause();
+      else if (!menosMovimento.matches) video.play().catch(() => {});
+    };
+
+    aplicar();
+    menosMovimento.addEventListener("change", aplicar);
+    document.addEventListener("visibilitychange", aoMudarVisibilidade);
+    return () => {
+      menosMovimento.removeEventListener("change", aplicar);
+      document.removeEventListener("visibilitychange", aoMudarVisibilidade);
+    };
+  }, []);
+
   const stats = [
     { value: String(capCount), label: "Capítulos", hint: "Prefácio + 11 capítulos + glossário" },
     { value: String(boxCount), label: "Quadros especiais", hint: "Casos, trajetória real, IA em ação" },
@@ -44,6 +84,18 @@ export function HeroCover({
     <div className="pb-16">
       {/* capa */}
       <section className="hero-capa overflow-hidden border-b border-border">
+        <video
+          ref={videoRef}
+          className="hero-capa-video"
+          src="/hero-bg.mp4"
+          poster="/hero-bg.png"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          aria-hidden="true"
+        />
         <div className="relative z-10 mx-auto w-full max-w-3xl px-5 py-12 sm:py-16 lg:max-w-[52rem] lg:py-20">
           <div className="flex flex-wrap items-center gap-2">
             <Badge variant="accent">Livro · Business Intelligence · Dados · Estratégia</Badge>

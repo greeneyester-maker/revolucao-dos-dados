@@ -91,16 +91,15 @@
     background-color: var(--hero-surface);
   }
 
-  /* camada 1 — a ilustração */
-  .hero-capa::before {
-    content: "";
+  /* camada 1 — o vídeo (o cristal estático fica como poster) */
+  .hero-capa-video {
     position: absolute;
     inset: 0;
     z-index: 0;
-    background-image: url("/hero-bg.png");
-    background-repeat: no-repeat;
-    background-position: right center;
-    background-size: cover;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right center;
     pointer-events: none;
   }
 
@@ -120,9 +119,10 @@
     );
   }
 
-  /* Modo escuro: o fundo claro da imagem Some no azul profundo */
-  .dark .hero-capa::before {
-    filter: brightness(0.32) saturate(1.4);
+  /* Modo escuro: o fundo claro do vídeo Some no azul profundo,
+     mas a base do quadro — onde fica o boneco — continua luminosa */
+  .dark .hero-capa-video {
+    filter: brightness(0.62) saturate(1.15);
   }
 
   .dark .hero-capa::after {
@@ -137,36 +137,46 @@
       ),
       linear-gradient(
         to top,
-        rgba(11, 19, 43, 0.04) 0%,
-        rgba(11, 19, 43, 0.04) 42%,
-        rgba(11, 19, 43, 0.75) 78%,
-        rgba(11, 19, 43, 0.7) 100%
+        rgba(11, 19, 43, 0.06) 0%,
+        rgba(11, 19, 43, 0.06) 34%,
+        rgba(11, 19, 43, 0.5) 52%,
+        rgba(11, 19, 43, 0.86) 80%,
+        rgba(11, 19, 43, 0.84) 100%
       );
   }
 
-  /* Tablet: ilustração proporcional, ancorada embaixo */
+  /* Tablet: vídeo proporcional, ancorado no canto inferior direito */
   @media (min-width: 768px) and (max-width: 1023px) {
-    .hero-capa::before {
-      background-size: 45% auto;
-      background-position: right bottom;
+    .hero-capa-video {
+      top: auto;
+      left: auto;
+      width: 45%;
+      height: 78%;
+      object-position: right bottom;
     }
   }
 
-  /* Mobile: sutil na base, sem competir com o texto */
+  /* Mobile: vídeo em tela cheia, com véu para o texto manter contraste */
   @media (max-width: 767px) {
-    .hero-capa::before {
-      background-size: 60% auto;
-      background-position: center bottom;
-      opacity: 0.4;
-    }
-
     .hero-capa::after,
     .dark .hero-capa::after {
       background-image: linear-gradient(
         to bottom,
         var(--hero-surface) 0%,
-        transparent 38%,
-        transparent 66%,
+        color-mix(in oklab, var(--hero-surface) 78%, transparent) 26%,
+        color-mix(in oklab, var(--hero-surface) 52%, transparent) 54%,
+        color-mix(in oklab, var(--hero-surface) 78%, transparent) 78%,
+        var(--hero-surface) 100%
+      );
+    }
+
+    .dark .hero-capa::after {
+      background-image: linear-gradient(
+        to bottom,
+        var(--hero-surface) 0%,
+        rgba(11, 19, 43, 0.74) 28%,
+        rgba(11, 19, 43, 0.5) 54%,
+        rgba(11, 19, 43, 0.74) 78%,
         var(--hero-surface) 100%
       );
     }
