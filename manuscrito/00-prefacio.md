@@ -59,7 +59,7 @@ Meu primeiro livro, [Desvendando o Mundo da Análise de Dados](https://greeneyes
 
 ## O mapa desta viagem
 
-Onze capítulos, uma pergunta central: o que fazer, na prática, quando a máquina passa a executar o que você fazia? Em vez de teoria solta, este livro funciona como uma trilha em quatro etapas — cada passo responde à dúvida deixada pelo anterior.
+Onze capítulos, um bônus e uma pergunta central: o que fazer, na prática, quando a máquina passa a executar o que você fazia? Em vez de teoria solta, este livro funciona como uma trilha em quatro etapas — cada passo responde à dúvida deixada pelo anterior.
 
 Primeiro, o diagnóstico do terreno: os números reais do mercado brasileiro (Capítulo 1) e o que os criadores da IA realmente pedem longe do hype (Capítulo 2).
 
@@ -67,7 +67,7 @@ Depois, a anatomia do ofício: o que a automação absorveu da sua semana (Capí
 
 Em seguida, o chão de fábrica: como criar uma fonte única da verdade (Capítulo 6), auditar números antes da reunião (Capítulo 7), vencer a guerra pela atenção da diretoria (Capítulo 8) e proteger dados sensíveis dentro da lei (Capítulo 9).
 
-Por último, você no controle: o novo perfil profissional que o mercado valoriza (Capítulo 10), o plano de noventa dias para começar na segunda-feira (Capítulo 11) e o compromisso final que tira o conhecimento do papel (Capítulo Final).
+Por último, você no controle: o novo perfil profissional que o mercado valoriza (Capítulo 10), o plano de noventa dias para começar na segunda-feira (Capítulo 11), o retrato medido do mercado brasileiro em 1.244 anúncios de vaga (Capítulo Bônus) e o compromisso final que tira o conhecimento do papel (Capítulo Final).
 
 Nada aqui é artigo solto: cada capítulo abre dizendo de onde você vem e fecha dizendo para onde vai.
 

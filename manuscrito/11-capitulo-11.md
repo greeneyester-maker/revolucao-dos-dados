@@ -122,7 +122,7 @@ Levei anos para entender a lição: o valor não estava na ferramenta, estava no
 
 ## O que vamos ver no próximo capítulo?
 
-O plano sem prática vira mais um PDF na sua pasta. O Capítulo Final fecha com o compromisso: quatro passos para tirar o conhecimento do papel, uma biblioteca mínima na ordem certa e a linha de uma frase que você assina hoje. É o que sobra quando o livro fecha.
+O plano sem prática vira mais um PDF na sua pasta. Antes de fechar, um desvio que vale a leitura: o Capítulo Bônus mede o mercado brasileiro em 1.244 anúncios de vaga e mostra o que cada degrau exige de você — do júnior ao diretor. O Capítulo Final, em seguida, fecha com o compromisso: quatro passos para tirar o conhecimento do papel, uma biblioteca mínima na ordem certa e a linha de uma frase que você assina hoje. É o que sobra quando o livro fecha.
 ## Referências
 [1] World Economic Forum. *The Future of Jobs Report 2025* (170 milhões de empregos criados e 92 milhões deslocados até 2030; 39% das competências transformadas).
 [2] Pesquisa Ford/Datafolha (cobertura Forbes Brasil, 04/2026): 98% das médias e grandes empresas brasileiras com dificuldade de encontrar profissionais de tecnologia.

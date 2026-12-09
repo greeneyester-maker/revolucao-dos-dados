@@ -96,7 +96,13 @@ Faltou justamente o que decide a contratação: o julgamento. Nenhum anúncio es
 
 ## Da Minha Trajetória
 
-**[MEMÓRIA A PREENCHER PELO AUTOR — sugestão: uma mudança de função real dentro da mesma empresa (a cronologia do livro tem quatro funções na Stanley Black & Decker), contando o que a vaga/convite exigia na prática e o que ninguém tinha escrito no papel.]**
+**O CONVITE QUE NÃO ESTAVA NO PORTAL**
+
+ Entrei na Stanley Black & Decker em 2017 como analista de BI. Sete anos ali dentro, três funções — analista sênior, coordenador de inteligência de mercado e, por último, coordenador de BI, Analytics e Data Delivery. Nenhuma das três passou por um portal de vagas. A primeira foi uma contratação direta. A segunda e a terceira foram convites: alguém que já tinha visto meu trabalho abrir a porta antes de existir qualquer anúncio.
+
+ A virada mais difícil não foi a técnica. Foi aprender a parar de ser o melhor SQL do time. Quando virei coordenador, continuei sendo um dos mais rápidos na query — e foi justamente esse o erro. Enquanto eu resolvia sozinho, ninguém da equipe aprendia a resolver. Levei um tempo para entender que o cargo tinha mudado de verbo: eu deixei de entregar análise e passei a entregar gente que entrega análise. O SQL não desapareceu — ele mudou de endereço. Passou a servir para eu auditar o que a equipe entregava, não para eu entregar no lugar dela.
+
+ Se eu olhasse hoje a matriz deste capítulo, não me surpreenderia com o número: do sênior para o coordenador, o SQL cai de 62% para 30%. Eu vivo exatamente essa queda. O que o anúncio não escreve — e nenhum escreve — é que o coordenador que continua sendo o melhor SQL do time não subiu de nível. Virou o gargalo do time.
 **Conexão com o capítulo:** cada degrau que se sobe de verdade começa por um convite que não estava anunciado em lugar nenhum — e a preparação para ele é o que este mapa permite medir.
 
 ---
