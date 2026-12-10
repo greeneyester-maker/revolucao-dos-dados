@@ -100,7 +100,9 @@
     background-color: var(--hero-surface);
   }
 
-  /* camada 1 — a ilustração (decorativa: alt vazio, sem leitor de tela) */
+  /* camada 1 — a ilustração (decorativa: alt vazio, sem leitor de tela).
+     right bottom: com `cover`, a imagem é cortada verticalmente — ancorar
+     pela base preserva o boneco, que vive na parte de baixo do quadro. */
   .hero-capa-img {
     position: absolute;
     inset: 0;
@@ -108,7 +110,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: right center;
+    object-position: right bottom;
     pointer-events: none;
   }
 
