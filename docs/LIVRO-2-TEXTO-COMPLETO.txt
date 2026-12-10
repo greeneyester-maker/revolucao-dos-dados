@@ -2,7 +2,7 @@ LIVRO 2 — A REVOLUÇÃO DOS DADOS NA ERA DA IA
 Análise de Dados, IA e o Novo Profissional de BI
 Autor: José Cabral · São Paulo, 2026
 
-Exportado em 09/12/2026 a partir de livro-2/texto/ (fonte do site-livro-2).
+Exportado em 10/12/2026 a partir de livro-2/texto/ (fonte do site-livro-2).
 Estrutura: prefácio + 11 capítulos + Capítulo Final (Aprenda Mais) + Glossário (63 termos) + Sobre o Autor.
 Total aproximado: 35647 palavras.
 
