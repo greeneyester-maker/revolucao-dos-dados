@@ -38,15 +38,15 @@
   --ink-border: oklch(34% 0.004 260);
 
   /* Botao de apoio (cabecalho): pilula com borda de degradê girando.
-     Claro: interior gelo, texto marinho, feixe royal -> ceu -> profundo. */
+     Claro: interior gelo, texto marinho, feixe dourado -> azul royal. */
   --apoio-fundo: #f8fafc;
   --apoio-hover: #eff6ff;
   --apoio-texto: #1e3a8a;
   --apoio-icone: #1e3a8a;
   --apoio-sombra: 0 0 12px rgba(37, 99, 235, 0.22);
-  --apoio-brilho-a: #2563eb;
-  --apoio-brilho-b: #0ea5e9;
-  --apoio-brilho-c: #1d4ed8;
+  --apoio-brilho-a: #f59e0b;
+  --apoio-brilho-b: #2563eb;
+  --apoio-brilho-c: #0ea5e9;
 
   /* paleta de categorias — azul cobalto (alinha ao cristal da capa) */
   --cat-caso: #1d4ed8;
@@ -77,14 +77,14 @@
   --ring: #60a5fa;
 
   /* Botao de apoio: escuro — interior limpo, texto claro,
-     feixe ciano -> royal -> índigo. */
+     feixe dourado claro -> ciano -> índigo. */
   --apoio-fundo: #0f172a;
   --apoio-hover: #1e293b;
   --apoio-texto: #f8fafc;
   --apoio-icone: #93c5fd;
   --apoio-sombra: 0 0 12px rgba(56, 189, 248, 0.25);
-  --apoio-brilho-a: #38bdf8;
-  --apoio-brilho-b: #3b82f6;
+  --apoio-brilho-a: #fbbf24;
+  --apoio-brilho-b: #38bdf8;
   --apoio-brilho-c: #818cf8;
 
   /* superfície do hero deve acompanhar o tema (senão texto claro fica ilegível) */
