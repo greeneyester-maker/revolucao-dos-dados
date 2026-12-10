@@ -131,7 +131,7 @@
   /* Modo escuro: a imagem clara perde brilho e ganha véus que a
      aproximam da superfície escura da capa. */
   .dark .hero-capa-img {
-    filter: brightness(0.62) saturate(1.15);
+    filter: brightness(0.68) saturate(1.2);
   }
 
   .dark .hero-capa::after {
@@ -140,14 +140,22 @@
         to right,
         #0b132b 0%,
         #0b132b 36%,
-        rgba(11, 19, 43, 0.45) 62%,
-        rgba(11, 19, 43, 0.8) 100%
+        rgba(11, 19, 43, 0.5) 62%,
+        rgba(11, 19, 43, 0.72) 100%
       ),
       linear-gradient(
         to top,
-        rgba(11, 19, 43, 0.35) 0%,
-        rgba(11, 19, 43, 0.55) 45%,
-        rgba(11, 19, 43, 0.9) 100%
+        rgba(11, 19, 43, 0.12) 0%,
+        rgba(11, 19, 43, 0.12) 30%,
+        rgba(11, 19, 43, 0.6) 52%,
+        rgba(11, 19, 43, 0.9) 82%,
+        rgba(11, 19, 43, 0.88) 100%
+      ),
+      radial-gradient(
+        circle at 74% 76%,
+        rgba(226, 240, 255, 0.18) 0%,
+        rgba(226, 240, 255, 0.11) 26%,
+        transparent 52%
       );
   }
 
