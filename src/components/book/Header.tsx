@@ -1,9 +1,10 @@
-import { ExternalLink, Eye, EyeOff, Linkedin, Menu, Moon, Search, Sun, Type } from "lucide-react";
+import { ExternalLink, Eye, EyeOff, Menu, Moon, Search, Sun, Type } from "lucide-react";
 import { BookLogo } from "@/components/book/BookLogo";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
 import { Progress } from "@/components/ui/progress";
 import { SupportButton } from "@/components/book/SupportButton";
+import { LinkedInIcon } from "@/components/book/LinkedInIcon";
 import { cn } from "@/lib/utils";
 import { toggleFocusMode, useFocusMode } from "@/lib/focusMode";
 
@@ -165,7 +166,7 @@ export function Header({
             "shrink-0 text-muted-foreground hover:text-primary",
           )}
         >
-          <Linkedin className="h-4 w-4" />
+          <LinkedInIcon className="h-4 w-4" />
         </a>
       </div>
       <Progress value={progress} className="absolute bottom-0 left-0 h-0.5 rounded-none" />

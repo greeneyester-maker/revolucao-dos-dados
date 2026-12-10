@@ -1,4 +1,5 @@
-import { ExternalLink, Linkedin } from "lucide-react";
+import { ExternalLink } from "lucide-react";
+import { LinkedInIcon } from "@/components/book/LinkedInIcon";
 
 const PORTFOLIO_URL = "https://greeneyester-maker.github.io/jose-cabral";
 const LINKEDIN_URL = "https://www.linkedin.com/in/jos%C3%A9-cabral-81721a8a";
@@ -36,7 +37,7 @@ export function Footer() {
             title="LinkedIn"
             className="text-muted-foreground transition-colors hover:text-primary"
           >
-            <Linkedin className="h-4 w-4" />
+            <LinkedInIcon className="h-4 w-4" />
           </a>
         </div>
       </div>
