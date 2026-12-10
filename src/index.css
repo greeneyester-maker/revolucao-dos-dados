@@ -152,10 +152,10 @@
         rgba(11, 19, 43, 0.92) 100%
       ),
       radial-gradient(
-        ellipse 58% 54% at 74% 78%,
-        rgba(226, 240, 255, 0.32) 0%,
-        rgba(226, 240, 255, 0.2) 32%,
-        transparent 64%
+        ellipse 58% 62% at 74% 66%,
+        rgba(226, 240, 255, 0.34) 0%,
+        rgba(226, 240, 255, 0.22) 32%,
+        transparent 66%
       );
   }
 
