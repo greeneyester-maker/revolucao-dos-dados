@@ -77,7 +77,7 @@ export function ShareButton({ chapterId, chapterLabel, chapterTitle }: ShareButt
         createPortal(
           <div className="fixed inset-0 z-50 flex items-end justify-center p-4 sm:items-center">
             <div
-              className="animate-fade-in absolute inset-0 bg-ink/60 backdrop-blur-sm"
+              className="animate-fade-in absolute inset-0 bg-ink/75"
               onClick={() => setOpen(false)}
             />
             <div

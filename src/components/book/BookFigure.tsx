@@ -165,7 +165,7 @@ function Lightbox({ number, title, src, alt, onClose }: LightboxProps) {
   return createPortal(
     <div className="fixed inset-0 z-50 flex flex-col">
       <div
-        className="animate-fade-in absolute inset-0 bg-ink/80 backdrop-blur-sm"
+        className="animate-fade-in absolute inset-0 bg-ink/90"
         onClick={onClose}
       />
       <header className="relative flex items-center justify-between gap-3 border-b border-white/10 bg-ink/90 px-4 py-3 text-ink-foreground">

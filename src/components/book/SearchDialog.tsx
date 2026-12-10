@@ -62,7 +62,7 @@ export function SearchDialog({ open, onClose, onSelect }: SearchDialogProps) {
 
   return createPortal(
     <div className="fixed inset-0 z-50 flex items-start justify-center p-4 pt-[8vh]">
-      <div className="animate-fade-in absolute inset-0 bg-ink/60 backdrop-blur-sm" onClick={onClose} />
+      <div className="animate-fade-in absolute inset-0 bg-ink/75" onClick={onClose} />
       <div className="animate-slide-up relative w-full max-w-2xl overflow-hidden rounded-xl border border-border bg-popover shadow-2xl">
         <div className="flex items-center gap-2 border-b border-border px-4">
           <Search className="h-4 w-4 shrink-0 text-muted-foreground" />

@@ -50,7 +50,7 @@ export function MobileDrawer({
   return createPortal(
     <div className="fixed inset-0 z-50 lg:hidden">
       <div
-        className="animate-fade-in absolute inset-0 bg-ink/60 backdrop-blur-sm"
+        className="animate-fade-in absolute inset-0 bg-ink/75"
         onClick={onClose}
       />
       <div className="animate-slide-up absolute inset-y-0 left-0 w-[19rem] max-w-[88vw] border-r border-border bg-background shadow-2xl">
