@@ -239,7 +239,7 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
             !resumoIndisponivel &&
               (isPodcast
                 ? "border border-border bg-transparent text-muted-foreground hover:bg-accent hover:text-accent-foreground"
-                : "bg-primary text-primary-foreground"),
+                : "bg-primary text-primary-foreground hover:bg-primary/90"),
           )}
         >
           <Headphones className="h-3.5 w-3.5" />
@@ -257,7 +257,7 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
               "cursor-not-allowed border border-dashed border-border text-muted-foreground/50 opacity-60",
             !podcastIndisponivel &&
               (isPodcast
-                ? "bg-primary text-primary-foreground"
+                ? "bg-primary text-primary-foreground hover:bg-primary/90"
                 : "border border-border bg-transparent text-muted-foreground hover:bg-accent hover:text-accent-foreground"
               ),
           )}
@@ -272,7 +272,7 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
           type="button"
           onClick={toggle}
           aria-label={playing ? `Pausar ${labelFaixa}` : `Ouvir ${labelFaixa}`}
-          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground transition-colors duration-150 hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           {playing ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4 translate-x-px" />}
         </button>
