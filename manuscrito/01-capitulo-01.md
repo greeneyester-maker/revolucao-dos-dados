@@ -23,7 +23,7 @@ Ao final destas páginas você terá três coisas: a prova de que o paradoxo é 
 
 Esta é uma cena composta — montada a partir do que vejo no mercado brasileiro, com nomes e números trocados. Em agosto de 2026, uma operação de varejo em São Paulo enxugou doze pessoas do time de relatórios. O comunicado interno trazia a justificativa da moda: "reestruturação orientada por inteligência artificial". Duas semanas depois, o mesmo departamento de RH publicou uma vaga de analista de dados sênior. O anúncio pedia SQL, modelagem dimensional, leitura de margem e — a gota de ironia — "experiência em auditoria de indicadores e construção de agentes de IA".
 
-A vaga ficou aberta noventa dias. Ninguém foi contratado. A resposta curta para a pergunta que abre o capítulo: a vaga não ficou aberta por falta de candidatos — ficou aberta porque pedia, numa só linha, duas coisas que raramente vêm juntas. Quem sabe escrever a query e montar o modelo dimensional não necessariamente sabe auditar o número antes de ele virar decisão. E quem sabe auditar, em geral, não monta o modelo. A diretoria aprendeu a pedir os dois na mesma frase; o mercado de trabalho ainda não aprendeu a entregar os dois na mesma pessoa.
+A vaga ficou aberta noventa dias. Ninguém foi contratado. E não foi por falta de candidatos: a vaga pedia, numa só linha, duas coisas que raramente vêm juntas. Quem sabe escrever a query e montar o modelo dimensional não necessariamente sabe auditar o número antes de ele virar decisão. E quem sabe auditar, em geral, não monta o modelo. A diretoria aprendeu a pedir os dois na mesma frase; o mercado de trabalho ainda não aprendeu a entregar os dois na mesma pessoa.
 
 E é justamente por isso que começamos por aqui. Antes de falar de ferramenta, de agente, de prompt, de carreira, precisamos enxergar com clareza o que está acontecendo no mercado brasileiro em 2026. Não a versão dramaticamente resumida das redes sociais. A versão com números.
 
@@ -87,7 +87,7 @@ A segunda é que a média esconde a sua cadeira. O saldo positivo de 78 milhões
 
 A terceira é a mais incômoda — e é onde este capítulo quer chegar: a vaga que sobrou exige as duas coisas. A mesma oportunidade que paga mais pede, no mesmo anúncio, a técnica que a máquina agora ajuda a escrever e o julgamento que a máquina não tem. É por isso que o paradoxo deste capítulo não é um enigma de mercado — é um espelho. A pergunta que ele faz não é "onde estão as vagas?", mas "qual das duas metades da vaga você já tem, e qual está construindo?"
 
-E a resposta curta, para fechar: a metade que a máquina escreve você terá de graça, cada vez mais rápido. A metade que a máquina não escreve — auditar, definir, decidir, explicar — é a que está com déficit de 530 mil pessoas no Brasil. É nessa metade que o resto deste livro vai trabalhar.
+E a conta fecha simples: a metade que a máquina escreve você terá de graça, cada vez mais rápido. A metade que a máquina não escreve — auditar, definir, decidir, explicar — é a que está com déficit de 530 mil pessoas no Brasil. É nessa metade que o resto deste livro vai trabalhar.
 
 ---
 

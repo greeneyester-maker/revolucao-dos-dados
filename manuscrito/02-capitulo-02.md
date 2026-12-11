@@ -17,7 +17,7 @@ A leitura termina com uma pergunta desconfortável: se os fundadores estiverem c
 ### Se quem constrói a tecnologia discorda sobre o que ela vai fazer, o que um profissional de BI deveria concluir?
 Imagine seis pessoas numa mesa. Uma delas admitiu, em maio de 2025, publicamente, que a inteligência artificial pode eliminar metade dos empregos júnior de colarinho branco. Outra diz que estamos "nas encostas da singularidade". Uma terceira afirma que 75% de todo o código novo da sua empresa é escrito por máquina. E uma quarta chama de "absurdo completo" a ideia de que escalar os modelos atuais leva à inteligência humana. Parece ficção? Não. É a mesa dos fundadores e líderes das maiores empresas de IA do mundo — e nenhum dos seis concorda inteiramente com os outros cinco.
 
-A resposta curta para a pergunta que abre o capítulo: você não deveria concluir nada de uma voz só — deveria concluir que **ninguém lá dentro sabe**, e que quem constrói a tecnologia discute entre si sobre o que ela vai fazer com o trabalho. Um profissional de BI não deveria estar mais calmo do que eles. Deveria estar mais atento.
+Você não deveria concluir nada de uma voz só — deveria concluir que **ninguém lá dentro sabe**, e que quem constrói a tecnologia discute entre si sobre o que ela vai fazer com o trabalho. Um profissional de BI não deveria estar mais calmo do que eles. Deveria estar mais atento.
 ---
 ## "Pare de adoçar a realidade" — Dario Amodei, Anthropic
 ### De acordo com Dario Amodei, o que vai acontecer com as posições de analista júnior daqui pra frente?

@@ -155,7 +155,7 @@ Ao final destas páginas você terá três coisas: a prova de que o paradoxo é 
 
 Esta é uma cena composta — montada a partir do que vejo no mercado brasileiro, com nomes e números trocados. Em agosto de 2026, uma operação de varejo em São Paulo enxugou doze pessoas do time de relatórios. O comunicado interno trazia a justificativa da moda: "reestruturação orientada por inteligência artificial". Duas semanas depois, o mesmo departamento de RH publicou uma vaga de analista de dados sênior. O anúncio pedia SQL, modelagem dimensional, leitura de margem e — a gota de ironia — "experiência em auditoria de indicadores e construção de agentes de IA".
 
-A vaga ficou aberta noventa dias. Ninguém foi contratado. A resposta curta para a pergunta que abre o capítulo: a vaga não ficou aberta por falta de candidatos — ficou aberta porque pedia, numa só linha, duas coisas que raramente vêm juntas. Quem sabe escrever a query e montar o modelo dimensional não necessariamente sabe auditar o número antes de ele virar decisão. E quem sabe auditar, em geral, não monta o modelo. A diretoria aprendeu a pedir os dois na mesma frase; o mercado de trabalho ainda não aprendeu a entregar os dois na mesma pessoa.
+A vaga ficou aberta noventa dias. Ninguém foi contratado. E não foi por falta de candidatos: a vaga pedia, numa só linha, duas coisas que raramente vêm juntas. Quem sabe escrever a query e montar o modelo dimensional não necessariamente sabe auditar o número antes de ele virar decisão. E quem sabe auditar, em geral, não monta o modelo. A diretoria aprendeu a pedir os dois na mesma frase; o mercado de trabalho ainda não aprendeu a entregar os dois na mesma pessoa.
 
 E é justamente por isso que começamos por aqui. Antes de falar de ferramenta, de agente, de prompt, de carreira, precisamos enxergar com clareza o que está acontecendo no mercado brasileiro em 2026. Não a versão dramaticamente resumida das redes sociais. A versão com números.
 
@@ -219,7 +219,7 @@ A segunda é que a média esconde a sua cadeira. O saldo positivo de 78 milhões
 
 A terceira é a mais incômoda — e é onde este capítulo quer chegar: a vaga que sobrou exige as duas coisas. A mesma oportunidade que paga mais pede, no mesmo anúncio, a técnica que a máquina agora ajuda a escrever e o julgamento que a máquina não tem. É por isso que o paradoxo deste capítulo não é um enigma de mercado — é um espelho. A pergunta que ele faz não é "onde estão as vagas?", mas "qual das duas metades da vaga você já tem, e qual está construindo?"
 
-E a resposta curta, para fechar: a metade que a máquina escreve você terá de graça, cada vez mais rápido. A metade que a máquina não escreve — auditar, definir, decidir, explicar — é a que está com déficit de 530 mil pessoas no Brasil. É nessa metade que o resto deste livro vai trabalhar.
+E a conta fecha simples: a metade que a máquina escreve você terá de graça, cada vez mais rápido. A metade que a máquina não escreve — auditar, definir, decidir, explicar — é a que está com déficit de 530 mil pessoas no Brasil. É nessa metade que o resto deste livro vai trabalhar.
 
 ---
 
@@ -311,7 +311,7 @@ A leitura termina com uma pergunta desconfortável: se os fundadores estiverem c
 ### Se quem constrói a tecnologia discorda sobre o que ela vai fazer, o que um profissional de BI deveria concluir?
 Imagine seis pessoas numa mesa. Uma delas admitiu, em maio de 2025, publicamente, que a inteligência artificial pode eliminar metade dos empregos júnior de colarinho branco. Outra diz que estamos "nas encostas da singularidade". Uma terceira afirma que 75% de todo o código novo da sua empresa é escrito por máquina. E uma quarta chama de "absurdo completo" a ideia de que escalar os modelos atuais leva à inteligência humana. Parece ficção? Não. É a mesa dos fundadores e líderes das maiores empresas de IA do mundo — e nenhum dos seis concorda inteiramente com os outros cinco.
 
-A resposta curta para a pergunta que abre o capítulo: você não deveria concluir nada de uma voz só — deveria concluir que **ninguém lá dentro sabe**, e que quem constrói a tecnologia discute entre si sobre o que ela vai fazer com o trabalho. Um profissional de BI não deveria estar mais calmo do que eles. Deveria estar mais atento.
+Você não deveria concluir nada de uma voz só — deveria concluir que **ninguém lá dentro sabe**, e que quem constrói a tecnologia discute entre si sobre o que ela vai fazer com o trabalho. Um profissional de BI não deveria estar mais calmo do que eles. Deveria estar mais atento.
 ---
 ## "Pare de adoçar a realidade" — Dario Amodei, Anthropic
 ### De acordo com Dario Amodei, o que vai acontecer com as posições de analista júnior daqui pra frente?
@@ -447,7 +447,7 @@ Você sai daqui com um mapa de tarefas, um fluxo de quatro portas para orquestra
 ### Se a máquina aperta o botão melhor, o que aconteceu com o trabalho que havia por trás dele?
 Durante anos, existiu — e em muitas empresas ainda existe — um personagem silencioso na sala de reuniões. Não é o analista que decide. É o analista que **busca**: "me traz o dado de vendas do mês", "atualiza o relatório até amanhã", "junta essas três planilhas". Ele é competente, rápido, conhece os atalhos do Excel de cor. E, sem culpa nenhuma, virou o tirador de pedido do título — e, na mesa de reunião, um botão com crachá. A máquina aperta esse botão melhor. Mais rápido, sem reclamar, de madrugada, em qualquer país, a qualquer hora. E agora a parte que ninguém conta: quando o botão sai de cena, descobre-se algo constrangedor — o trabalho não desapareceu. Ele **mudou de endereço**. Alguém precisa conferir se o número está certo, se a métrica significa a mesma coisa, se a recomendação faz sentido. Esse alguém, em 2026, é você. Ou deveria ser.
 
-A resposta curta para a pergunta que abre o capítulo: o trabalho de produzir foi para a máquina, e o trabalho de responder pelo que foi produzido ficou na sua mesa — normalmente sem ser convidado, e sem aumento de salário à altura. É aí que este capítulo entra.
+O trabalho de produzir foi para a máquina; o de responder pelo que foi produzido ficou na sua mesa — normalmente sem ser convidado, e sem aumento de salário à altura. É aí que este capítulo entra.
 ---
 ## O que a máquina absorveu (e vai absorver)
 ### Quais tarefas já foram entregues à automação — e o que elas têm em comum?
@@ -554,7 +554,7 @@ Você vai sair daqui sabendo reconhecer uma fundação podre em cinco minutos, c
 ---
 ## A cena que se repete em toda empresa
 ### Quando você recebe um dashboard pronto, qual é a primeira pergunta que você faz sobre a base?
-A reunião de resultado começa com um dashboard impecável. Três cards, duas linhas de tendência, um número em destaque: faturamento do mês, 4% acima do plano. O painel é bonito, carrega rápido e foi montado por um agente em uma tarde. Ninguém discute o visual. Discutem o número — porque o diretor comercial tem outra planilha, e ela não bate. A resposta curta para a pergunta que abre o capítulo: a primeira pergunta é sempre *"qual é o grão dessa tabela?"* — uma linha representa o quê? Quem não pergunta isso, pergunta pela cor do gráfico. A origem da divergência não é erro de cálculo. É a base: o painel lê uma tabela plana, sem grão definido, em que cada linha de pedido se repete para cada item da nota fiscal. Some uma vez, some três. O faturamento aparece inflado — e ninguém percebe, porque o número continua plausível e o dashboard continua bonito.
+A reunião de resultado começa com um dashboard impecável. Três cards, duas linhas de tendência, um número em destaque: faturamento do mês, 4% acima do plano. O painel é bonito, carrega rápido e foi montado por um agente em uma tarde. Ninguém discute o visual. Discutem o número — porque o diretor comercial tem outra planilha, e ela não bate. A primeira pergunta é sempre *"qual é o grão dessa tabela?"* — uma linha representa o quê? Quem não pergunta isso, pergunta pela cor do gráfico. A origem da divergência não é erro de cálculo. É a base: o painel lê uma tabela plana, sem grão definido, em que cada linha de pedido se repete para cada item da nota fiscal. Some uma vez, some três. O faturamento aparece inflado — e ninguém percebe, porque o número continua plausível e o dashboard continua bonito.
 
 O júnior não foi preguiçoso. Ele foi moderno. O problema é que ele não tinha o que este capítulo inteiro defende: **músculo próprio.**
 ---
@@ -753,7 +753,7 @@ Você vai sair daqui sabendo por que a fonte da verdade não é um sistema, o qu
 
 Terça-feira, nove da manhã, reunião de fechamento. O diretor comercial abre o novo assistente de IA da empresa, digita no chat: "qual foi a margem do trimestre?" e, em três segundos, lê na tela: 22,7%. Ele sorri, aliviado. Na quarta-feira, preparando a apresentação para o conselho, faz exatamente a mesma pergunta no mesmo sistema — e recebe 19,4%. Desconfiado, liga para o gerente financeiro, que abre a planilha oficial da área e crava um terceiro número: 21,1%.
 
-Ninguém estava agindo de má-fé, e nenhum sistema quebrou. O que aconteceu foi mais simples e mais perigoso: cada ponta da empresa usou uma regra diferente para responder à mesma palavra. O assistente puxou margem bruta na terça, considerou devoluções na quarta, e o financeiro aplicou o rateio logístico na planilha dele. Quando o diretor comercial pergunta qual dos três usar, o analista diz que o do sistema, porque é o oficial — e o financeiro responde que o oficial é o dele, porque é o que foi para o fechamento. A reunião de uma hora, que deveria servir para decidir como recuperar a rentabilidade, morreu inteira discutindo qual porcentagem era "a verdadeira". A resposta curta para a pergunta que abre esta seção: nenhuma das três. Cada número está certo dentro de uma regra diferente — e nenhuma dessas regras foi assinada por ninguém. O problema nunca foi a porcentagem; é a ausência de acordo sobre o que a palavra "margem" significa.
+Ninguém estava agindo de má-fé, e nenhum sistema quebrou. O que aconteceu foi mais simples e mais perigoso: cada ponta da empresa usou uma regra diferente para responder à mesma palavra. O assistente puxou margem bruta na terça, considerou devoluções na quarta, e o financeiro aplicou o rateio logístico na planilha dele. Quando o diretor comercial pergunta qual dos três usar, o analista diz que o do sistema, porque é o oficial — e o financeiro responde que o oficial é o dele, porque é o que foi para o fechamento. A reunião de uma hora, que deveria servir para decidir como recuperar a rentabilidade, morreu inteira discutindo qual porcentagem era "a verdadeira" — e nenhuma das três está errada: cada uma está certa dentro da sua regra, e nenhuma dessas regras tinha sido assinada por ninguém. O problema nunca foi a porcentagem; é a ausência de acordo sobre o que a palavra "margem" significa.
 
 Se você já viveu essa cena, conhece o problema. E se ainda não viveu, vai viver — porque a era dos agentes multiplica perguntas, e perguntas sem definição única multiplicam respostas. Um humano que não sabe a definição pergunta. Um agente que não sabe a definição escolhe uma — e escolhe com confiança, em voz alta, na frente da diretoria. A diferença é que o humano erra devagar, e a máquina erra na velocidade da luz.
 
@@ -795,7 +795,7 @@ Os fabricantes de software correram atrás dessa demanda. A Microsoft passou a p
 
 ### Como se escreve, na prática, a primeira definição certificada?
 
-A resposta curta: uma página, seis campos, uma tarde de trabalho. A página de definição não é burocracia: é um documento de uma página, com seis campos, que qualquer pessoa da empresa consegue ler em dois minutos.
+A página de definição não é burocracia: é um documento de uma página, com seis campos, que qualquer pessoa da empresa consegue ler em dois minutos — e que se escreve numa tarde de trabalho.
 
 - **Métrica:** margem bruta.
 - **Dono:** controladoria.
@@ -822,7 +822,7 @@ Essa é a pergunta que todo profissional de BI faz no segundo mês de convivênc
 
 Pense num armazém. Durante décadas, o cliente ia ao balcão ver o que existia, e o balconista organizava a prateleira para ele achar. Depois chegou o entregador: você pede pelo celular e recebe em casa. Quem anunciou o fim do balcão se esqueceu de uma coisa — sem o armazém organizado, o entregador entrega caixa vazia, ou pior, entrega a caixa errada, com etiqueta bonita e produto trocado. O dashboard é o armazém. O agente é o entregador. E o profissional de BI, o armazenista que decide o que existe, onde está e com que etiqueta. Note que o armazenista não ficou mais visível para o cliente final — mas ficou mais poderoso: é ele que determina o que o entregador pode oferecer. Quando o armazém é bagunçado, o entregador passa a inventar o que não tem, e o cliente recebe o que não pediu.
 
-O que isso muda na sua mesa, em concreto? Trocamos uma função por outra, não por nenhuma. Antes, o profissional entregava telas; agora entrega o estoque certificado que as telas e os agentes leem — definição, dono, frescor, linhagem, regra de exceção. É menos glamouroso? É. É mais escasso? Muito. E escassez, neste livro, você já sabe onde dá. A régua da sua relevância deixou de ser quantas telas você entrega e passou a ser quantas definições sobrevivem com a sua assinatura. A resposta curta para a pergunta que abre a seção: a tela continua existindo — como vitrine de um produto que passou a ser o número certificado. Quem olha só a vitrine acha que o produto morreu. Quem olha o estoque entende por que o mercado está com fome. É a mesma empresa, o mesmo dado, o mesmo profissional — com uma mudança de endereço que separa quem será substituído de quem será disputado.
+O que isso muda na sua mesa, em concreto? Trocamos uma função por outra, não por nenhuma. Antes, o profissional entregava telas; agora entrega o estoque certificado que as telas e os agentes leem — definição, dono, frescor, linhagem, regra de exceção. É menos glamouroso? É. É mais escasso? Muito. E escassez, neste livro, você já sabe onde dá. A régua da sua relevância deixou de ser quantas telas você entrega e passou a ser quantas definições sobrevivem com a sua assinatura. A tela, ela continua existindo — mas como vitrine de um produto que passou a ser o número certificado. Quem olha só a vitrine acha que o produto morreu. Quem olha o estoque entende por que o mercado está com fome. É a mesma empresa, o mesmo dado, o mesmo profissional — com uma mudança de endereço que separa quem será substituído de quem será disputado.
 
 ## Como começar na segunda-feira?
 
@@ -910,7 +910,7 @@ Você vai sair daqui com quatro sinais para reconhecer o erro plausível, quatro
 ---
 ## Duas telas, dois números
 ### Se dois sistemas dão dois números para a mesma pergunta, qual deles você levaria para a reunião?
-O diretor financeiro abre o painel gerado pelo novo assistente de IA. Está bonito: dois gráficos, uma conclusão em destaque, atualizado em tempo real. Ele olha o número da margem. Depois abre a planilha mestra dele, a mesma que usa há seis anos. O número é outro — 3,4 pontos de diferença. A resposta curta para a pergunta que abre o capítulo: nenhum dos dois está provado, e provar qual deles sobrevive é o seu ofício. Ele faz a pergunta que toda diretoria vai fazer na era dos agentes: "qual dos dois está certo?" Ninguém na sala sabe responder na hora. E é exatamente esse o problema. Não a máquina errada — a **confiança** sem base.
+O diretor financeiro abre o painel gerado pelo novo assistente de IA. Está bonito: dois gráficos, uma conclusão em destaque, atualizado em tempo real. Ele olha o número da margem. Depois abre a planilha mestra dele, a mesma que usa há seis anos. O número é outro — 3,4 pontos de diferença. Nenhum dos dois está provado, e provar qual deles sobrevive é o seu ofício. Ele faz a pergunta que toda diretoria vai fazer na era dos agentes: "qual dos dois está certo?" Ninguém na sala sabe responder na hora. E é exatamente esse o problema. Não a máquina errada — a **confiança** sem base.
 ---
 ## O custo da confiança quebrada
 ### Se ninguém confia no número, quanto a empresa perde por isso?
@@ -1009,7 +1009,7 @@ Você vai sair daqui com quatro movimentos para filtrar antes de publicar, um te
 
 Considere um gestor de uma rede de supermercados — pessoas reais, cena montada. Ele recebe quarenta "insights automáticos" por dia. Quarenta. Gerados por agentes, com gráfico, com texto, com recomendação padronizada. Ele abre um ou dois — os que conhece o remetente. O resto vai direto para a pasta de arquivamento. Certo dia, um desses quarenta trazia a informação que salvou o trimestre: uma ruptura silenciosa em duas regiões, detectada com três dias de antecedência. Ninguém leu. O sinal estava lá — afogado em trinta e nove outros.
 
-A resposta curta para a pergunta que abre o capítulo: o sinal não estava perdido, estava **enterrado**. Enterrar sinal em ruído deixou de ser descuido e virou rotina de produção. Em dezembro de 2025, o dicionário Merriam-Webster escolheu "slop" como a palavra do ano — definida como "conteúdo digital de baixa qualidade produzido geralmente em quantidade por meio de inteligência artificial". E sabe onde os próprios editores encontraram exemplo dessa praga? Nos relatos de trabalho: os "workslop reports" — relatórios gerados por IA que desperdiçam o tempo dos colegas. No nosso mundo, a praga merece nome próprio: **BI slop**. Lixo analítico. Volume com aparência de valor.
+O sinal não estava perdido — estava **enterrado**. Enterrar sinal em ruído deixou de ser descuido e virou rotina de produção. Em dezembro de 2025, o dicionário Merriam-Webster escolheu "slop" como a palavra do ano — definida como "conteúdo digital de baixa qualidade produzido geralmente em quantidade por meio de inteligência artificial". E sabe onde os próprios editores encontraram exemplo dessa praga? Nos relatos de trabalho: os "workslop reports" — relatórios gerados por IA que desperdiçam o tempo dos colegas. No nosso mundo, a praga merece nome próprio: **BI slop**. Lixo analítico. Volume com aparência de valor.
 
 Ela não chega com cara de lixo. Chega com cara de relatório: gráfico limpo, título com verbo de ação, número na casa dos decimais, recomendação padronizada no fim. É exatamente por isso que passa. O lixo analítico não compete com a boa análise — ele a imita. E existe um motivo estrutural para a praga se espalhar tão rápido: produzir quarenta peças é mais fácil e mais visível do que decidir qual das quarenta importa. Gerar dá para medir, contabilizar e colocar no relatório de produtividade do time. Curar não aparece em lugar nenhum — até o dia em que a diretoria percebe que o time entrega tudo e ninguém lê nada. Até lá, a máquina de slop tem vento a favor: ela recompensa exatamente o comportamento que parece trabalho.
 
@@ -1484,7 +1484,7 @@ Tem uma pergunta que todo profissional de dados faz em silêncio, geralmente num
 
 Este capítulo responde com a coisa que o mercado não entrega de graça: um mapa. Não um mapa de opinião — um mapa medido. Eu e minha equipe de scripts levantamos **1.244 anúncios de vaga** publicados nos últimos trinta dias em portais brasileiros (LinkedIn, Gupy e boards de contratação), classificamos cada um dos sete níveis da carreira e contamos o que cada nível pede. O resultado está no dossiê que acompanha este capítulo, com data de coleta — 8 de dezembro de 2026 — e todas as ressalvas no lugar.
 
-A resposta curta: a escada existe, os degraus são visíveis, e eles não são o que a maioria imagina. **O júnior ainda vive na planilha. O pleno é o passaporte do SQL. O sênior não se diferencia do pleno por nenhuma ferramenta — e a virada de verdade acontece na coordenação, quando o SQL cai e a liderança sobe.** O resto deste capítulo é a régua completa.
+A escada existe, os degraus são visíveis, e eles não são o que a maioria imagina. **O júnior ainda vive na planilha. O pleno é o passaporte do SQL. O sênior não se diferencia do pleno por nenhuma ferramenta — e a virada de verdade acontece na coordenação, quando o SQL cai e a liderança sobe.** O resto deste capítulo é a régua completa.
 
 ---
 
@@ -1506,7 +1506,7 @@ O anúncio de júnior, em 159 casos analisados, pede na frente: **Excel (50%), P
 
 ### O que o júnior precisa ter hoje?
 
-A resposta curta: organização antes de sofisticação. A planilha que não quebra, o relatório que confere, o SQL que junta duas tabelas sem explodir. Python entrou no piso — mas como expectativa de crescimento, não como pré-requisito de entrada. Quem chega sabendo Excel a sério (Tabela Dinâmica sem medo, PROCV só quando não há alternativa) e SQL básico está dentro do jogo. O resto se constrói.
+Organização antes de sofisticação. A planilha que não quebra, o relatório que confere, o SQL que junta duas tabelas sem explodir. Python entrou no piso — mas como expectativa de crescimento, não como pré-requisito de entrada. Quem chega sabendo Excel a sério (Tabela Dinâmica sem medo, PROCV só quando não há alternativa) e SQL básico está dentro do jogo. O resto se constrói.
 
 ---
 
@@ -1526,7 +1526,7 @@ Aqui o mapa entrega o achado mais interessante — e o mais incômodo. **Nenhuma
 
 ### Qual é a diferença entre o pleno e o sênior?
 
-A resposta curta: não é ferramenta. É profundidade, escopo e julgamento — as três coisas que um anúncio não escreve. O sênior é quem decide *o que* medir, não só como medir; quem olha o número e pergunta "isso é comparável?"; quem recusa a query fácil porque ela mente. Nada disso cabe na linha de requisitos. Por isso a matriz não mostra degrau: o degrau está no que não aparece.
+Não é ferramenta. É profundidade, escopo e julgamento — as três coisas que um anúncio não escreve. O sênior é quem decide *o que* medir, não só como medir; quem olha o número e pergunta "isso é comparável?"; quem recusa a query fácil porque ela mente. Nada disso cabe na linha de requisitos. Por isso a matriz não mostra degrau: o degrau está no que não aparece.
 
 ---
 

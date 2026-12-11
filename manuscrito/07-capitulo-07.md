@@ -15,7 +15,7 @@ Você vai sair daqui com quatro sinais para reconhecer o erro plausível, quatro
 ---
 ## Duas telas, dois números
 ### Se dois sistemas dão dois números para a mesma pergunta, qual deles você levaria para a reunião?
-O diretor financeiro abre o painel gerado pelo novo assistente de IA. Está bonito: dois gráficos, uma conclusão em destaque, atualizado em tempo real. Ele olha o número da margem. Depois abre a planilha mestra dele, a mesma que usa há seis anos. O número é outro — 3,4 pontos de diferença. A resposta curta para a pergunta que abre o capítulo: nenhum dos dois está provado, e provar qual deles sobrevive é o seu ofício. Ele faz a pergunta que toda diretoria vai fazer na era dos agentes: "qual dos dois está certo?" Ninguém na sala sabe responder na hora. E é exatamente esse o problema. Não a máquina errada — a **confiança** sem base.
+O diretor financeiro abre o painel gerado pelo novo assistente de IA. Está bonito: dois gráficos, uma conclusão em destaque, atualizado em tempo real. Ele olha o número da margem. Depois abre a planilha mestra dele, a mesma que usa há seis anos. O número é outro — 3,4 pontos de diferença. Nenhum dos dois está provado, e provar qual deles sobrevive é o seu ofício. Ele faz a pergunta que toda diretoria vai fazer na era dos agentes: "qual dos dois está certo?" Ninguém na sala sabe responder na hora. E é exatamente esse o problema. Não a máquina errada — a **confiança** sem base.
 ---
 ## O custo da confiança quebrada
 ### Se ninguém confia no número, quanto a empresa perde por isso?

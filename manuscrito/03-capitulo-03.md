@@ -17,7 +17,7 @@ Você sai daqui com um mapa de tarefas, um fluxo de quatro portas para orquestra
 ### Se a máquina aperta o botão melhor, o que aconteceu com o trabalho que havia por trás dele?
 Durante anos, existiu — e em muitas empresas ainda existe — um personagem silencioso na sala de reuniões. Não é o analista que decide. É o analista que **busca**: "me traz o dado de vendas do mês", "atualiza o relatório até amanhã", "junta essas três planilhas". Ele é competente, rápido, conhece os atalhos do Excel de cor. E, sem culpa nenhuma, virou o tirador de pedido do título — e, na mesa de reunião, um botão com crachá. A máquina aperta esse botão melhor. Mais rápido, sem reclamar, de madrugada, em qualquer país, a qualquer hora. E agora a parte que ninguém conta: quando o botão sai de cena, descobre-se algo constrangedor — o trabalho não desapareceu. Ele **mudou de endereço**. Alguém precisa conferir se o número está certo, se a métrica significa a mesma coisa, se a recomendação faz sentido. Esse alguém, em 2026, é você. Ou deveria ser.
 
-A resposta curta para a pergunta que abre o capítulo: o trabalho de produzir foi para a máquina, e o trabalho de responder pelo que foi produzido ficou na sua mesa — normalmente sem ser convidado, e sem aumento de salário à altura. É aí que este capítulo entra.
+O trabalho de produzir foi para a máquina; o de responder pelo que foi produzido ficou na sua mesa — normalmente sem ser convidado, e sem aumento de salário à altura. É aí que este capítulo entra.
 ---
 ## O que a máquina absorveu (e vai absorver)
 ### Quais tarefas já foram entregues à automação — e o que elas têm em comum?

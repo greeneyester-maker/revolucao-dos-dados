@@ -8,7 +8,7 @@ Tem uma pergunta que todo profissional de dados faz em silêncio, geralmente num
 
 Este capítulo responde com a coisa que o mercado não entrega de graça: um mapa. Não um mapa de opinião — um mapa medido. Eu e minha equipe de scripts levantamos **1.244 anúncios de vaga** publicados nos últimos trinta dias em portais brasileiros (LinkedIn, Gupy e boards de contratação), classificamos cada um dos sete níveis da carreira e contamos o que cada nível pede. O resultado está no dossiê que acompanha este capítulo, com data de coleta — 8 de dezembro de 2026 — e todas as ressalvas no lugar.
 
-A resposta curta: a escada existe, os degraus são visíveis, e eles não são o que a maioria imagina. **O júnior ainda vive na planilha. O pleno é o passaporte do SQL. O sênior não se diferencia do pleno por nenhuma ferramenta — e a virada de verdade acontece na coordenação, quando o SQL cai e a liderança sobe.** O resto deste capítulo é a régua completa.
+A escada existe, os degraus são visíveis, e eles não são o que a maioria imagina. **O júnior ainda vive na planilha. O pleno é o passaporte do SQL. O sênior não se diferencia do pleno por nenhuma ferramenta — e a virada de verdade acontece na coordenação, quando o SQL cai e a liderança sobe.** O resto deste capítulo é a régua completa.
 
 ---
 
@@ -30,7 +30,7 @@ O anúncio de júnior, em 159 casos analisados, pede na frente: **Excel (50%), P
 
 ### O que o júnior precisa ter hoje?
 
-A resposta curta: organização antes de sofisticação. A planilha que não quebra, o relatório que confere, o SQL que junta duas tabelas sem explodir. Python entrou no piso — mas como expectativa de crescimento, não como pré-requisito de entrada. Quem chega sabendo Excel a sério (Tabela Dinâmica sem medo, PROCV só quando não há alternativa) e SQL básico está dentro do jogo. O resto se constrói.
+Organização antes de sofisticação. A planilha que não quebra, o relatório que confere, o SQL que junta duas tabelas sem explodir. Python entrou no piso — mas como expectativa de crescimento, não como pré-requisito de entrada. Quem chega sabendo Excel a sério (Tabela Dinâmica sem medo, PROCV só quando não há alternativa) e SQL básico está dentro do jogo. O resto se constrói.
 
 ---
 
@@ -50,7 +50,7 @@ Aqui o mapa entrega o achado mais interessante — e o mais incômodo. **Nenhuma
 
 ### Qual é a diferença entre o pleno e o sênior?
 
-A resposta curta: não é ferramenta. É profundidade, escopo e julgamento — as três coisas que um anúncio não escreve. O sênior é quem decide *o que* medir, não só como medir; quem olha o número e pergunta "isso é comparável?"; quem recusa a query fácil porque ela mente. Nada disso cabe na linha de requisitos. Por isso a matriz não mostra degrau: o degrau está no que não aparece.
+Não é ferramenta. É profundidade, escopo e julgamento — as três coisas que um anúncio não escreve. O sênior é quem decide *o que* medir, não só como medir; quem olha o número e pergunta "isso é comparável?"; quem recusa a query fácil porque ela mente. Nada disso cabe na linha de requisitos. Por isso a matriz não mostra degrau: o degrau está no que não aparece.
 
 ---
 
