@@ -98,6 +98,10 @@ export function RichText({
           >
             {p.value}
           </a>
+        ) : p.kind === "bold" ? (
+          <strong key={i} className="font-bold text-foreground">
+            {p.value}
+          </strong>
         ) : (
           <span key={i}>{p.value}</span>
         ),

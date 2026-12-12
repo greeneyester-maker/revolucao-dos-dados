@@ -1,5 +1,7 @@
 # PROMPT DE AUDITORIA — LIVRO 2 (para colar no Claude)
 
+> ⚖️ **Cânon ativo (11/12/2026):** bios, anos de experiência, cargo e cronologia do autor são decididos em `Livros\_CANON\BIO-CANONICA.md`. Leia-o antes de editar qualquer um desses temas.
+
 ---
 
 ## PAPEL
@@ -82,7 +84,7 @@ Para **cada** número, porcentagem, data, citação e atribuição do livro:
 
 ### C. AUDITORIA DE CONTINUIDADE E COERÊNCIA INTERNA
 
-- **Linha do tempo do autor:** Bristol-Myers (16 anos, office boy) → Kimberly-Clark (estagiário →
+- **Linha do tempo do autor:** Bristol-Myers Squibb (2005–2006, office boy) → Kimberly-Clark (estagiário →
   assistente, primeiros controles em Excel) → 2013 (primeiro BI com milhões de registros, sem IA e sem
   tutorial em português) → convite do VP Latam / Business Review → Stanley Black & Decker (o "salto":
   Snowflake, SQL, Power BI) → saída em 2025 → 3 meses em Portugal → escrita dos livros. **A narrativa

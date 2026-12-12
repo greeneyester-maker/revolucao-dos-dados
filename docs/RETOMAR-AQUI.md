@@ -1,5 +1,7 @@
 # RETOMAR AQUI — Livro 2 "A Revolução dos Dados na Era da IA"
 
+> ⚖️ **Cânon ativo (11/12/2026):** bios, anos de experiência, cargo e cronologia do autor são decididos em `Livros\_CANON\BIO-CANONICA.md`. Leia-o antes de editar qualquer um desses temas.
+
 > Documento de handoff escrito em 05/12/2026 e atualizado em 07/12/2026. Ele existe para
 > que uma nova conversa sobre este livro comece sem precisar redescobrir nada. Leia primeiro.
 
@@ -108,7 +110,7 @@ Ordem fixa dos componentes, do início ao fim:
 - **Ernesto** aparece só no prefácio e no fechamento do Estudo Final — em nenhum outro lugar.
 - **Asterisco:** só em termos que um leitor de fora da área teria dificuldade. Lista em `termos.py` (49 termos). Fora da lista de propósito: IA, BI, dashboard, métrica, copiloto, agente de IA, dado confidencial, Power BI, Power Query, piloto. O termo aparece **sublinhado em azul** com tooltip — o `*` não aparece na tela.
 - **Etiquetas de empresa** (`empresas.py`): Stanley Black & Decker, dbt Labs, Gartner, Forrester, Microsoft, ThoughtSpot, Anthropic, Qlik, KDnuggets, Merriam-Webster — sublinhado + tooltip na 1ª aparição de cada estudo.
-- **Cronologia do autor:** 16 anos office boy na Bristol-Myers (2005) → Kimberly-Clark (2006-2012) → Newell (2012-2017, 1º BI na raça em 2013) → Stanley Black & Decker (2017-2025, 4 funções) → saída fim de 2025 → 3 meses em Portugal em 2026 → escrita em 2026.
+- **Cronologia do autor:** office boy na Bristol-Myers Squibb (2005–2006) → Kimberly-Clark (2006-2012) → Newell (2012-2017, 1º BI na raça em 2013) → Stanley Black & Decker (2017-2025, 4 funções) → saída fim de 2025 → 3 meses em Portugal em 2026 → escrita em 2026.
 - **Memórias do "Da Minha Trajetória" não se repetem entre estudos.**
 - **Nota de datas:** onde o dado depende de tempo, o texto diz o ano da medição (ver "Uma nota sobre datas" no prefácio).
 - **Cores:** tudo na família do **azul cobalto** — primária `#154c79`, hover `#0f385a`, superfície

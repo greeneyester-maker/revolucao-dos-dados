@@ -424,6 +424,12 @@ function BlockRenderer({
                   onOpenGlossary={onOpenGlossary}
                   boldLead={false}
                 />
+              <Badge
+                  variant="outline"
+                  className="ml-2 align-middle text-[9px] font-bold uppercase tracking-wider text-primary border-primary/40"
+                >
+                  PERGUNTA-CHAVE
+                </Badge>
               </h3>
               <AnswerBox storageKey={chapterId + "-" + block.id} />
             </div>
@@ -441,6 +447,12 @@ function BlockRenderer({
               onOpenGlossary={onOpenGlossary}
               boldLead={false}
             />
+            <Badge
+              variant="outline"
+              className="ml-2 align-middle text-[9px] font-bold uppercase tracking-wider text-primary border-primary/40"
+            >
+              PERGUNTA-CHAVE
+            </Badge>
           </h2>
         );
       }

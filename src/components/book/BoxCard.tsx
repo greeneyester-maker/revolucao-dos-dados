@@ -189,7 +189,9 @@ export function BoxCard({ block, glossary, checked, onToggleCheck, onOpenGlossar
               )}
             </h4>
             {block.subtitle && (
-              <p className={cn("text-xs font-medium", cat.ring)}>{block.subtitle}</p>
+              <p className={cn("text-xs font-medium", cat.ring)}>
+                <RichText text={block.subtitle} glossary={glossary} onOpenGlossary={onOpenGlossary} boldLead={false} />
+              </p>
             )}
             {isRefs && !refsAberto && (
               <p className="mt-0.5 text-xs text-muted-foreground">

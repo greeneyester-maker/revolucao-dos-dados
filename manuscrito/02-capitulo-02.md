@@ -57,19 +57,30 @@ Por que isso importa para você? Porque desmonta a pressa. Se um dos maiores cie
 ## A mesa cresceu
 ### Se a mesa tinha seis, por que agora ela tem doze — e o que as cadeiras novas acrescentam?
 A mesa dos seis é de 2025. Desde então, novas vozes puxaram cadeira para essa conversa — e algumas delas dizem em voz alta o que nenhum dos seis primeiros teve coragem de dizer.
+
 De um lado sentaram os pesquisadores de risco, trazendo a conta do que pode dar errado quando a velocidade passa à frente do controle:
-Jaan Tallinn, investidor que financiou a Anthropic e o Google DeepMind mas alerta que ambos podem nos destruir, estima a chance de catástrofe em quase 70% e define a corrida atual como uma roleta russa com o planeta.
-Stuart Russell, de Berkeley e coautor do principal livro-texto de IA, é ainda mais seco: não vê futuro para seres humanos ao lado de uma superinteligência insegura.
-Nate Soares, do MIRI, trouxe um fato concreto sobre opacidade: uma empresa de avaliação independente escreveu sessenta páginas sobre a Anthropic — e a própria Anthropic impediu a publicação.
-Roman Yampolskiy, cientista que cunhou o termo AI safety em 2010, projeta um cenário extremo: em cinco anos, o desemprego pode chegar a 99%, e 60% das funções já poderiam ser substituídas hoje com os modelos existentes.
+
+**Jaan Tallinn**, investidor que financiou a Anthropic e o Google DeepMind mas alerta que ambos podem nos destruir, estima a chance de catástrofe em quase 70% e define a corrida atual como uma roleta russa com o planeta.
+
+**Stuart Russell**, de Berkeley e coautor do principal livro-texto de IA, é ainda mais seco: não vê futuro para seres humanos ao lado de uma superinteligência insegura.
+
+**Nate Soares**, do MIRI, trouxe um fato concreto sobre opacidade: uma empresa de avaliação independente escreveu sessenta páginas sobre a Anthropic — e a própria Anthropic impediu a publicação.
+
+**Roman Yampolskiy**, cientista que cunhou o termo AI safety em 2010, projeta um cenário extremo: em cinco anos, o desemprego pode chegar a 99%, e 60% das funções já poderiam ser substituídas hoje com os modelos existentes.
+
 Do outro lado da mesa está a conta econômica — menos sobre fim do mundo e mais sobre o que acontece com o seu salário e com o caixa das empresas:
-Shane Legg, cofundador do DeepMind e criador do termo AGI, revisou em novembro de 2026 uma previsão que mantinha desde 2009: agora vê mais de 50% de chance de surgir uma "AGI mínima" — capaz de fazer o que uma pessoa típica faz — antes de 2028. O ensaio econômico do instituto que ele dirige resume a tese deste livro: quem tiver suas habilidades igualadas pela IA terá o salário puxado para baixo, em direção ao custo do computador; já especialistas e coordenadores humanos poderão exigir mais.
-Mustafa Suleyman, CEO de IA da Microsoft, previu que a maioria das tarefas de escritório no computador estará totalmente automatizada em doze a dezoito meses — embora admita que os modelos atuais ainda são "motores de completamento de sequência, internamente vazados".
-Alex Hormozi, empresário e autor da série US$ 100M, mostra o custo real fora das manchetes: documentou o caso de uma empresa que trocou onze assistentes virtuais de US$ 11 mil por mês por um sistema de IA de US$ 350 mil — o equivalente a três anos de folha para resolver um problema que nem era o gargalo do negócio.
-Ed Zitron, crítico de tecnologia e CEO da EZPR, traz o contraponto que esfria a euforia: segundo ele, um estudo da própria OpenAI não encontrou correlação entre gastar mais com tokens de IA e aumentar a receita por funcionário.
+
+**Shane Legg**, cofundador do DeepMind e criador do termo AGI, revisou em novembro de 2026 uma previsão que mantinha desde 2009: agora vê mais de 50% de chance de surgir uma "AGI mínima" — capaz de fazer o que uma pessoa típica faz — antes de 2028. O ensaio econômico do instituto que ele dirige resume a tese deste livro: quem tiver suas habilidades igualadas pela IA terá o salário puxado para baixo, em direção ao custo do computador; já especialistas e coordenadores humanos poderão exigir mais.
+
+**Mustafa Suleyman**, CEO de IA da Microsoft, previu que a maioria das tarefas de escritório no computador estará totalmente automatizada em doze a dezoito meses — embora admita que os modelos atuais ainda são "motores de completamento de sequência, internamente vazados".
+
+**Alex Hormozi**, empresário e autor da série US$ 100M, mostra o custo real fora das manchetes: documentou o caso de uma empresa que trocou onze assistentes virtuais de US$ 11 mil por mês por um sistema de IA de US$ 350 mil — o equivalente a três anos de folha para resolver um problema que nem era o gargalo do negócio.
+
+**Ed Zitron**, crítico de tecnologia e CEO da EZPR, traz o contraponto que esfria a euforia: segundo ele, um estudo da própria OpenAI não encontrou correlação entre gastar mais com tokens de IA e aumentar a receita por funcionário.
+
 O que essas vozes novas provam juntas? Que quanto mais a mesa cresce, menor é o consenso sobre o prazo da revolução — e maior é a certeza sobre o papel de quem audita, coordena e responde pelo resultado.
 
-E há uma prova recente de que essa disposição de reconsiderar não é fraqueza — é grandeza. Em dezembro de 2026, Donald Knuth, uma das maiores referências da história da computação, dedicou sua tradicional Christmas Lecture anual à relação entre a inteligência artificial e sua obra monumental, The Art of Computer Programming. Segundo o relato publicado após a palestra, ferramentas de IA passaram a auxiliar pesquisadores na descoberta de uma quantidade impressionante de erros na obra dele. Aos 88 anos, em vez de tratar a capacidade da máquina como ameaça ao seu legado, Knuth a tratou como chance de revisitar problemas, aprofundar o entendimento e continuar exercendo o ofício. Como escreveu o engenheiro Fabio Galuppo sobre o episódio: a verdadeira grandeza intelectual não está em nunca estar errado, mas na disposição permanente de aprender, reconsiderar e evoluir.
+E há uma prova recente de que essa disposição de reconsiderar não é fraqueza — é grandeza. Em dezembro de 2026, **Donald Knuth**, uma das maiores referências da história da computação, dedicou sua tradicional Christmas Lecture anual à relação entre a inteligência artificial e sua obra monumental, The Art of Computer Programming. Segundo o relato publicado após a palestra, ferramentas de IA passaram a auxiliar pesquisadores na descoberta de uma quantidade impressionante de erros na obra dele. Aos 88 anos, em vez de tratar a capacidade da máquina como ameaça ao seu legado, Knuth a tratou como chance de revisitar problemas, aprofundar o entendimento e continuar exercendo o ofício. Como escreveu o engenheiro **Fabio Galuppo** sobre o episódio: a verdadeira grandeza intelectual não está em nunca estar errado, mas na disposição permanente de aprender, reconsiderar e evoluir.
 
 Se o homem que escreveu a bíblia da programação revisa as próprias convicções sem drama, você pode rever a sua opinião sobre a máquina sem medo de parecer perdido.
 ---

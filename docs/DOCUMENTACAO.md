@@ -1,5 +1,7 @@
 # Documentação do Livro 2 — "A Revolução dos Dados na Era da IA"
 
+> ⚖️ **Cânon ativo (11/12/2026):** bios, anos de experiência, cargo e cronologia do autor são decididos em `Livros\_CANON\BIO-CANONICA.md`. Leia-o antes de editar qualquer um desses temas.
+
 > José Cabral · São Paulo, 2026 · edição digital interativa
 > Última atualização desta documentação: 07/12/2026
 

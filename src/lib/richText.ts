@@ -9,7 +9,8 @@ export type RichPart =
   | { kind: "text"; value: string }
   | { kind: "term"; value: string; entry: GlossaryEntry | null }
   | { kind: "company"; value: string; label: string | null }
-  | { kind: "link"; value: string; href: string };
+  | { kind: "link"; value: string; href: string }
+  | { kind: "bold"; value: string };
 
 let cachedKey = "";
 let cachedRegex: RegExp | null = null;
@@ -96,6 +97,22 @@ export function parseRichText(
     }
     parts.push({ kind: "link", value: lm[1], href: lm[2] });
     consumido = lm.index + lm[0].length;
+  }
+  if (consumido > 0) {
+    if (consumido >= text.length) return parts;
+    text = text.slice(consumido);
+    consumido = 0;
+  }
+
+  // <strong>negrito</strong> — marcador ** do markdown, convertido pelo gerador
+  const boldRe = /<strong>([^<>\n]+)<\/strong>/g;
+  let bm: RegExpExecArray | null;
+  while ((bm = boldRe.exec(text)) !== null) {
+    if (bm.index > consumido) {
+      parts.push(...parseRichText(text.slice(consumido, bm.index), glossary, companies));
+    }
+    parts.push({ kind: "bold", value: bm[1] });
+    consumido = bm.index + bm[0].length;
   }
   if (consumido > 0) {
     if (consumido >= text.length) return parts;

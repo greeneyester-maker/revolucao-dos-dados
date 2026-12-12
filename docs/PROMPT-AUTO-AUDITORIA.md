@@ -1,7 +1,12 @@
 # PROMPT DE AUTOAUDITORIA — LIVRO 2 (uso interno, para a próxima rodada)
 
-> Cole este prompt no início de uma sessão nova, junto com os anexos:
-> `LIVRO-2-TEXTO-COMPLETO.md` (ou .txt), `dossie-fontes-pesquisa.md` e `REVISAO-PERSONAS.md`.
+> ⚖️ **Cânon ativo (11/12/2026):** bios, anos de experiência, cargo e cronologia do autor são decididos em `Livros\_CANON\BIO-CANONICA.md`. Leia-o antes de editar qualquer um desses temas.
+
+> Cole este prompt no início de uma sessão nova.
+> **MODO LEVE — NÃO anexe arquivos gigantes** (causa "Timed out waiting for response headers"
+> no provedor): `LIVRO-2-TEXTO-COMPLETO.md` tem 212 KB. Leia sob demanda, um capítulo por vez:
+> `livro-2\texto\*.md` (15 arquivos pequenos). Complementos leves que podem ser anexados:
+> `dossie-fontes-pesquisa.md` (45 KB) e `REVISAO-PERSONAS.md` (11 KB).
 
 ---
 
