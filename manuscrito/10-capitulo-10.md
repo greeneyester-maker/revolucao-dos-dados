@@ -84,7 +84,7 @@ Se o perfil está desenhado, falta o caminho. O Capítulo 11 é o mapa: um plano
 ## Referências
 [1] Conceito de David Guest (The Independent, 1991), popularizado por Tim Brown (IDEO) — rastreado via Wikipedia, verbete *T-shaped skills*.
 [2] PwC. *Barômetro de Empregos de IA 2025* (prêmio salarial de 56% para habilidades de IA; competências mudando 66% mais rápido). 08/2025. pwc.com.br.
-[3] Gupy. *Panorama da Empregabilidade 2025/2026* (vagas com menção a IA +110,7% em um ano; IA transforma funções antes de criar cargos).
+[3] Gupy. *Mercado de Trabalho no Brasil 2027* (vagas com menção a IA +110,7% em um ano; IA transforma funções antes de criar cargos).
 [4] Anthropic. *The Anthropic Economic Index* (57% de usos aumentativos; ~4% das ocupações com 75%+ das tarefas em IA; entrada por tarefas). 2025.
 [5] LinkedIn. *Skills on the Rise 2025* (letramento em IA no topo das habilidades em ascensão).
 [6] DataCamp. *The State of Data & AI Literacy 2025*.

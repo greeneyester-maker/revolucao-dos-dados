@@ -127,7 +127,7 @@ O plano sem prática vira mais um PDF na sua pasta. Antes de fechar, um desvio q
 [1] World Economic Forum. *The Future of Jobs Report 2025* (170 milhões de empregos criados e 92 milhões deslocados até 2030; 39% das competências transformadas).
 [2] Pesquisa Ford/Datafolha (cobertura Forbes Brasil, 04/2026): 98% das médias e grandes empresas brasileiras com dificuldade de encontrar profissionais de tecnologia.
 [3] PwC. *Barômetro de Empregos de IA 2025* (prêmio salarial de 56% para habilidades de IA).
-[4] Gupy. *Panorama da Empregabilidade 2025/2026* (vagas com menção a IA +110,7% em um ano).
+[4] Gupy. *Mercado de Trabalho no Brasil 2027* (vagas com menção a IA +110,7% em um ano).
 [5] Anthropic. *The Anthropic Economic Index* (a IA entra por tarefas, não por cargos).
 [6] dbt Labs. *Why your AI will fail without a semantic layer*. 2025.
 [7] Precisely + Drexel University LeBow. *Data Integrity Trends and Insights — 2025 Outlook*. 2024.
