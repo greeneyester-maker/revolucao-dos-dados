@@ -167,7 +167,7 @@ E é justamente por isso que começamos por aqui. Antes de falar de ferramenta, 
 
 Comecemos pelo mundo, porque o Brasil não é uma ilha: o Fórum Econômico Mundial, no relatório *Future of Jobs 2025* — uma pesquisa com mais de mil empregadores globais, representando 14 milhões de trabalhadores —, projetou que até 2030 serão criados **170 milhões de empregos** e deslocados **92 milhões**, num saldo positivo de 78 milhões. Ao mesmo tempo, **39% das competências** existentes serão transformadas ou ficarão obsoletas. Ou seja: a roda não para — ela muda de eixo.
 
-Nos Estados Unidos, uma das trackers mais antigas do mercado de trabalho, a Challenger, Gray & Christmas, mostrou em novembro de 2026 um dado que a manchete não conta: os cortes anunciados no ano caíram 44% em relação ao ano anterior — mas o **setor de tecnologia lidera todos os cortes**, com 171.501 vagas eliminadas e um aumento de 21% sobre o mesmo período do ano passado. E a inteligência artificial? Foi citada formalmente em 121.401 comunicados de corte — cerca de um em cada cinco. Vale, porém, a verdade inteira: em 2026, as condições de mercado e da economia (130.531 cortes) passaram à frente da IA como principal motivo declarado.
+Nos Estados Unidos, uma das trackers mais antigas do mercado de trabalho, a Challenger, Gray & Christmas, publicou em 5 de novembro de 2026, no relatório de outubro, um dado que a manchete não conta: os cortes anunciados no ano caíram 44% em relação ao ano anterior — mas o **setor de tecnologia lidera todos os cortes**, com 171.501 vagas eliminadas e um aumento de 21% sobre o mesmo período do ano passado. E a inteligência artificial? Foi citada formalmente em 121.401 comunicados de corte — cerca de um em cada cinco. Vale, porém, a verdade inteira: em 2026, as condições de mercado e da economia (130.531 cortes) passaram à frente da IA como principal motivo declarado.
 
 Agora a evidência mais desconfortável. Pesquisadores do Laboratório de Economia Digital de Stanford — Erik Brynjolfsson, Bharat Chandar e Ruyu Chen — mostraram, no estudo *Canaries in the Coal Mine?* (2025, atualizado em 2026), que nas ocupações mais expostas à IA o emprego caiu 13% em termos relativos, já descontado o efeito de cada empresa. E o dado específico: o emprego de **desenvolvedores de 22 a 25 anos caiu quase 20%** desde o pico de final de 2022 — o lançamento do ChatGPT. Em ocupações pouco expostas, como auxiliares de saúde, os mais jovens estão crescendo.
 
@@ -282,7 +282,7 @@ O Capítulo 2 reúne as vozes que constroem essa tecnologia — os fundadores e 
 
 [5] Impulso. *CTO Insights 2025*; Brasscom/Google for Startups (déficit de profissionais de TI no Brasil, 2021–2025).
 
-[6] Gupy. *Panorama da Empregabilidade 2025/2026*.
+[6] Gupy. *Mercado de Trabalho no Brasil 2027* (vagas com menção a IA +110,7% em um ano: de 7.111 a 14.984).
 
 [7] MIT (iniciativa NANDA). *The GenAI Divide: State of AI in Business 2025*. 08/2025. Cobertura: Fortune, 18/08/2025.
 
@@ -366,7 +366,7 @@ Do outro lado da mesa está a conta econômica — menos sobre fim do mundo e ma
 
 **Shane Legg**, cofundador do DeepMind e criador do termo AGI, revisou em novembro de 2026 uma previsão que mantinha desde 2009: agora vê mais de 50% de chance de surgir uma "AGI mínima" — capaz de fazer o que uma pessoa típica faz — antes de 2028. O ensaio econômico do instituto que ele dirige resume a tese deste livro: quem tiver suas habilidades igualadas pela IA terá o salário puxado para baixo, em direção ao custo do computador; já especialistas e coordenadores humanos poderão exigir mais.
 
-**Mustafa Suleyman**, CEO de IA da Microsoft, previu que a maioria das tarefas de escritório no computador estará totalmente automatizada em doze a dezoito meses — embora admita que os modelos atuais ainda são "motores de completamento de sequência, internamente vazados".
+**Mustafa Suleyman**, CEO de IA da Microsoft, previu em entrevista à Financial Times (02/2026) que a maioria das tarefas de escritório no computador estará totalmente automatizada em doze a dezoito meses. Meses depois, no ensaio *A warning about model welfare* (09/2026), ele admitiu que os modelos atuais ainda são "motores de completamento de sequência, internamente vazados".
 
 **Alex Hormozi**, empresário e autor da série US$ 100M, mostra o custo real fora das manchetes: documentou o caso de uma empresa que trocou onze assistentes virtuais de US$ 11 mil por mês por um sistema de IA de US$ 350 mil — o equivalente a três anos de folha para resolver um problema que nem era o gargalo do negócio.
 
@@ -424,7 +424,7 @@ Se ninguém lá dentro sabe ao certo o que vem pela frente, discutir profecia de
 [12] Tallinn, Jaan. Entrevistas e palestras em 2026 sobre risco de IA e o "P(doom)" revisado para baixa de 70%. The Generalist, 08/10/2026; Tallinn Digital Summit, 09/11/2026.
 [13] Legg, Shane. "Over 50% de chance de AGI mínima antes de 2028" (post no X, 25/11/2026, reportado pela Al Jazeera em 26/11/2026); University of Auckland, perfil, 11/11/2026.
 [14] Imas, Alex; Koh, Andrew; Legg, Shane. *The Economics of Intelligence: How and when does AGI lead to economic transformation?* DeepMind Institute, 29/10/2026. institute.deepmind.com/essays/the-economics-of-intelligence.
-[15] Russell, Stuart. Declarações de 2026 sobre risco existencial e controle; compilacao pelo Noema Magazine, 2026; Hindustan Times Leadership Summit, 11/2026.
+[15] Russell, Stuart. Declarações de 2026 sobre risco existencial e controle; compiladas em ensaio do editor do Noema Magazine sobre um podcast, 2026; Hindustan Times Leadership Summit, 11/2026.
 [16] Soares, Nate. Entrevistas de 2026 sobre o relatório da METR censurado pela Anthropic e a janela de 6 a 18 meses. CEOInterviews.AI, 26/11/2026; The Diary of a CEO, 30/11/2026.
 [17] Suleyman, Mustafa. Previsão de automação de tarefas white-collar em 12 a 18 meses (Financial Times, 02/2026) e ensaio *A warning about model welfare*, 16/09/2026.
 [18] Yampolskiy, Roman. "Em cinco anos, 99% de desemprego; 60% dos empregos substituíveis hoje". The Diary of a CEO, 04/09/2025. youtube.com/watch?v=UclrVWafRAI.
@@ -488,7 +488,7 @@ O que separa quem orquestra de quem é orquestrado é a quarta porta. Qualquer u
 ### Se as vagas de auditoria crescem, por que elas não substituem as de produção?
 Aqui a honestidade precisa ser completa. Se a produção encolhe, as vagas de auditoria e governança crescem — **mas são menos vagas do que as de produção.** A máquina produz em escala; aprovar exige gente, e gente custa. O jogo, portanto, não é "continuar produzindo": é subir na escada — de produtor a revisor, de revisor a governante, de governante a tradutor. E a base da escada pede atenção. O júnior que aprendia produzindo — montando relatório, errando, conferindo — perdeu o degrau mais baixo. A automação começa exatamente por ali. Quem está começando precisa saber disso cedo: o atalho agora é entrar pela **auditoria** (conferir o que a máquina fez) e pela **tradução** (explicar o que a máquina devolveu), não pela produção.
 
-Um caso real de 2026 mostra o mecanismo com clareza cruel. A Klarna, empresa de pagamentos sueca, contou em público que estava encolhendo — de 7.400 pessoas no pico para cerca de 3.000 — e que a IA respondia 70% das conversas de atendimento. A receita havia dobrado com metade das pessoas. Só que a jornalista Karen Hao, que cobriu o caso, acrescentou a parte que a manchete não conta: parte do corte não aconteceu porque o modelo era capaz, mas porque o modelo era **bom o suficiente** — e alguém, numa sala, decidiu que isso bastava. Cortar por capacidade e cortar por decisão são coisas diferentes, e a diferença está no seu currículo.
+Um caso real de 2026 mostra o mecanismo com clareza cruel. A Klarna, empresa de pagamentos sueca, contou em público que estava encolhendo — de 7.400 pessoas no pico para cerca de 3.000 — e que a IA respondia 70% das conversas de atendimento. A receita havia dobrado com metade das pessoas. Só que a jornalista Karen Hao, que cobriu o caso, separa as duas coisas: no caso Klarna, o corte passou além do que o modelo entregava. Sua observação sobre o mercado em geral é outra — e é ela que serve ao seu currículo: em muitos cortes, o motivo não é a capacidade do modelo, mas ele ser **bom o suficiente** — e alguém, numa sala, decidir que isso bastava. Cortar por capacidade e cortar por decisão são coisas diferentes, e a diferença está no seu currículo.
 
 Os números do caso ajudam a dimensionar: a empresa dobrou a receita com metade das pessoas, sem demissão em massa — a saída foi por atrito natural, de 10% a 15% ao ano. Ou seja: a transformação aconteceu, mas aconteceu por **escolha de ritmo**, não por avalanche. É a diferença entre a empresa que corta porque pode e a que corta porque o modelo já faz — e a segunda costuma manter, de pé, a camada que confere.
 ---
@@ -522,7 +522,7 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 
 - **Agentes de BI:** plataformas como ThoughtSpot e Microsoft Fabric já oferecem agentes que consultam modelos semânticos e respondem em linguagem natural — o entregador do capítulo 6.
 - **Agentes que constroem:** o Power BI de 2025/2026 permite que agentes de IA construam e refinem modelos semânticos e relatórios por prompt. A modelagem continua sendo sua — a digitação é que mudou de mão.
-- **Protocolos de contexto:** o MCP (Model Context Protocol) permite que agentes consultem suas métricas governadas fora da plataforma de BI — dentro do perímetro aprovado pela sua empresa.
+- **Protocolos de contexto:** o MCP (Model Context Protocol) padroniza a conexão de agentes a fontes de dados e modelos; no ecossistema Microsoft, é o Fabric IQ MCP que permite consultar métricas governadas fora da plataforma de BI — dentro do perímetro aprovado pela sua empresa.
 - **Limite crítico:** toda essa automação pressupõe uma coisa que a máquina não cria: definições corretas e certificadas. Sem isso, você automatizou o erro em escala.
 
 ## Como responderia?
@@ -542,7 +542,7 @@ Se a produção foi para a máquina, o que sobrou na sua mesa exige alicerce. O 
 [2] MIT (iniciativa NANDA). *The GenAI Divide: State of AI in Business 2025*. 08/2025. Cobertura: Fortune, 18/08/2025.
 [3] Gartner. "Gartner identifies 4 shifts shaping the future of work" (previsão: até 2029, 30% dos demitidos por substituição por IA serão recontratados). Press release, 09/2026.
 [4] Gartner. "Gartner unveils top predictions for IT organizations and users in 2025 and beyond" (20% das organizações achatarão a estrutura até 2026). Press release, 10/2024.
-[5] ThoughtSpot. "ThoughtSpot launches four BI agents that work as a team to deliver modern analytics". 2025.
+[5] ThoughtSpot. "ThoughtSpot launches four BI agents that work as a team to deliver modern analytics". 2025. A frase "retornar o mesmo número toda vez" está em thoughtspot.com/product/agents/spotter.
 [6] Microsoft. "Building in the Agentic Era with Power BI and Fabric" (Agent Skills para Power BI; Power BI Modeling MCP). 2026.
 [7] Hao, Karen. Caso Klarna (7.400 para ~3.000 pessoas; IA em 70% do atendimento; cortes por decisão, não só por capacidade). The Diary of a CEO, 26/03/2026. youtube.com/watch?v=Cn8HBj8QAbk.
 
@@ -636,8 +636,8 @@ A migração atrasou semanas. E evitou meses de discussão: o número que chegou
 
 Com o alicerce em pé, falta a ponte. O Capítulo 5 é a barra horizontal: como falar a língua de quem decide, o que a diretoria está comprando quando pede o seu número, e a prática que quase ninguém faz — a conversa antes da reunião.
 ## Referências
-[1] dbt Labs. *Why your AI will fail without a semantic layer*; *Announcing open source MetricFlow: governed metrics to power trustworthy AI and agents*. 2025. getdbt.com/blog.
-[2] Gartner. "Gartner announces top predictions for data and analytics in 2026" ("desenvolver uma camada semântica universal é agora um must-do para líderes de D&A"). Press release, 03/2026.
+[1] dbt Labs. *Why your AI will fail without a semantic layer* (23/01/2025); *Announcing open source MetricFlow: governed metrics to power trustworthy AI and agents* (14/10/2025). getdbt.com/blog/open-source-metricflow-governed-metrics.
+[2] Gartner. "Gartner announces top predictions for data and analytics in 2026" ("desenvolver uma camada semântica universal é agora um must-do para líderes de D&A"). Press release, 11/03/2026.
 [3] KDnuggets. *AI and Data Science Salaries in 2026*; *Senior data science skills in 2026 job postings*. 2026. kdnuggets.com.
 [4] MIT (iniciativa NANDA). *The GenAI Divide: State of AI in Business 2025*. 08/2025. Cobertura: Fortune, 18/08/2025.
 [5] Kimball, Ralph; Ross, Margy. *The Data Warehouse Toolkit*. Wiley, 2013.
@@ -890,17 +890,17 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 Com um número só e certificado, a próxima ameaça é a confiança cega. O Capítulo 7 trata da alucinação analítica — o erro que chega bem-vestido, com decimal e conclusão — e do protocolo de verificação que separa um número de um chute apresentável. No fim, a regra que a IA não revoga: máquina não assina, você assina.
 ## Referências
 
-[1] dbt Labs. *Why your AI will fail without a semantic layer*; *Announcing open source MetricFlow*. 2025. getdbt.com/blog.
+[1] dbt Labs. *Why your AI will fail without a semantic layer* (23/01/2025); *Announcing open source MetricFlow* (14/10/2025). getdbt.com/blog/open-source-metricflow-governed-metrics.
 
-[2] Gartner. "Gartner announces top predictions for data and analytics in 2026". Press release, 03/2026. ("Desenvolver uma camada semântica universal é agora um must-do para líderes de D&A"; projeção de infraestrutura crítica até 2030.)
+[2] Gartner. "Gartner announces top predictions for data and analytics in 2026". Press release, 11/03/2026. ("Desenvolver uma camada semântica universal é agora um must-do para líderes de D&A"; projeção de infraestrutura crítica até 2030.)
 
-[3] Gartner. *Top Trends in D&A for 2026: Making Composite Semantic Layers Interoperable*. 2026. gartner.com.
+[3] Gartner. *Top Trends in D&A for 2026: Making Composite Semantic Layers Interoperable*. 17/02/2026. gartner.com/en/documents/7440462.
 
-[4] Forrester Research. *Make Data AI Ready Via Semantic Layer Platforms*. 06/2026. forrester.com.
+[4] Forrester Research (Boris Evelson). *Make Data AI Ready Via Semantic Layer Platforms*. 02/06/2026. forrester.com/report/RES195853.
 
-[5] Microsoft. *Building in the Agentic Era with Power BI and Fabric* (Agent Skills para Power BI; Power BI Modeling MCP). 2026.
+[5] Microsoft. *Building in the Agentic Era with Power BI and Fabric* (Agent Skills para Power BI, 02/06/2026; Power BI Modeling MCP, 11/2025). A consulta de métricas governadas por agentes fora da plataforma é o Fabric IQ MCP: learn.microsoft.com/fabric/iq/mcp-servers-overview.
 
-[6] ThoughtSpot. *ThoughtSpot launches four BI agents that work as a team to deliver modern analytics*. 2025.
+[6] ThoughtSpot. *ThoughtSpot launches four BI agents that work as a team to deliver modern analytics*. 2025. A frase "retornar o mesmo número toda vez" está em thoughtspot.com/product/agents/spotter.
 
 ---
 
@@ -1183,7 +1183,7 @@ A regra de ouro, para o nosso dia a dia, é mais simples que qualquer jargão ju
 ---
 ## O AI Act mudou o calendário — e o RH está no meio
 ### O que mudou no calendário europeu — e por que o RH está no meio da história?
-Quem trabalha com dados precisa saber o que acontece na Europa, porque a lei de lá alcança quem processa dados de europeus — e porque ela define o padrão que o resto do mundo copia. O Regulamento Europeu de Inteligência Artificial (AI Act, 2024/1689) funciona por risco. As proibições — como reconhecimento emocional no trabalho — valem desde fevereiro de 2025. As **obrigações de transparência para conteúdo gerado por IA entraram em vigor em 2 de agosto de 2026**, sem adiamento. E as obrigações para sistemas de **alto risco** — entre eles, ferramentas de RH, recrutamento e avaliação de pessoas — foram adiadas pelo "Digital Omnibus" de 2026 para **2 de dezembro de 2027**.
+Quem trabalha com dados precisa saber o que acontece na Europa, porque a lei de lá alcança quem processa dados de europeus — e porque ela define o padrão que o resto do mundo copia. O Regulamento Europeu de Inteligência Artificial (AI Act, 2024/1689) funciona por risco. As proibições — como reconhecimento emocional no trabalho — valem desde fevereiro de 2025. As **obrigações de transparência para conteúdo gerado por IA entraram em vigor em 2 de agosto de 2026**, sem adiamento (com carência de quatro meses, até 2 de dezembro de 2026, só para a marcação de conteúdo por sistemas já no mercado). E as obrigações para sistemas de **alto risco** foram adiadas pelo Regulamento (UE) 2026/1744 — o "Digital Omnibus on AI", em vigor desde 27 de julho de 2026: os sistemas autônomos de alto risco (Anexo III — entre eles, ferramentas de RH, recrutamento e avaliação de pessoas) foram para **2 de dezembro de 2027**, e os embutidos em produtos já regulados (Anexo I) para **2 de agosto de 2028**.
 
 Por que isso importa para você, que trabalha com BI? Porque o BI corporativo está entrando justamente nessa zona de risco: painel que ranqueia pessoas, modelo que prevê desempenho, agente que triaga currículo. O profissional que entende a fronteira entre "análise de indicadores" e "decisão sobre pessoas" vai ser cada vez mais necessário — e cada vez mais protegido de substituição. E tem um detalhe que eu aprendo com quem vive lá: passar três meses em Portugal em 2026 me fez ver a GDPR "vivida" — não como texto, mas como comportamento. Páginas de consentimento, cuidado com cookies, conscientização das pessoas. A Europa não é mais rigorosa por gosto. É por experiência: ela já viu o custo de não ser.
 
@@ -1200,7 +1200,7 @@ E há um detalhe que pega muita gente no dia a dia: reutilizar dado para outra f
 
 ## A soberania protege a sua carreira — e aqui está a prova
 ### Como a soberania de dados protege a sua carreira, e não só a empresa?
-Existe uma hipocrisia grande no mercado. As empresas proíbem subir dado confidencial em IA pública — e ao mesmo tempo mais de 90% delas convivem com "shadow AI": gente resolvendo trabalho real em ferramentas públicas, por conta própria. Um estudo do MIT encontrou exatamente isso. A Thomson Reuters, em seu relatório de 2026 sobre serviços profissionais, mostrou a outra face da mesma moeda: o uso organizacional de IA quase dobrou em um ano — mas apenas 18% das organizações medem o retorno, e 40% das firmas receberam de clientes ordens contraditórias sobre onde a IA pode ser usada. Uso sem medição é o sintoma; o profissional de BI é o remédio.
+Existe uma hipocrisia grande no mercado. As empresas proíbem subir dado confidencial em IA pública — e ao mesmo tempo, em mais de 90% das empresas pesquisadas, gente resolve trabalho real com ferramentas de IA em conta pessoal, por conta própria: é o que o estudo do MIT chamou de "shadow AI". A Thomson Reuters, em seu relatório de 2026 sobre serviços profissionais (1.500 respondentes, 27 países), mostrou a outra face da mesma moeda: o uso organizacional de IA quase dobrou em um ano — mas apenas 18% dos respondentes sabem que sua organização mede o retorno (e outros 40% nem sabem se ele é medido), e 40% das firmas receberam de clientes ordens contraditórias sobre onde a IA pode ser usada. Uso sem medição é o sintoma; o profissional de BI é o remédio.
 
 Onde a proibição existe e a alternativa governada não, a solução caseira vence. Onde existe alternativa governada — ambiente interno, dados sob controle, métricas certificadas —, o trabalho volta para casa. Esse ambiente tem um nome que você já conhece: **BI governado, com camada semântica, linhagem e qualidade (capítulos 6 e 7).** A lei não está apenas te restringindo. Ela está criando demanda por exatamente o que você sabe fazer: construir o caminho interno, seguro e auditável para a IA.
 
@@ -1245,9 +1245,9 @@ Voltei enxergando a LGPD com outros olhos. Ela não é burocracia que atrasa a a
 Com as regras do jogo na mesa, volta a pergunta sobre você. O Capítulo 10 desenha o profissional que ninguém substitui barato: por que a barra horizontal deixou de bastar, quais são os três dentes que faltam na maioria dos perfis e como escolher os seus sem se dispersar em catálogo de cursos.
 ## Referências
 [1] Brasil. Lei 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados). planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm.
-[2] União Europeia. Regulation (EU) 2024/1689 (AI Act); Regulation (EU) 2026/1744 (Digital Omnibus on AI — adia as obrigações de alto risco de 02/08/2026 para 02/12/2027; transparência do Artigo 50 em vigor desde 02/08/2026). artificialintelligenceact.eu; whitecase.com.
-[3] MIT (iniciativa NANDA). *The GenAI Divide: State of AI in Business 2025* (shadow AI em mais de 90% das empresas). 08/2025. Cobertura: Fortune, 18/08/2025.
-[4] Thomson Reuters Institute. *2026 AI in Professional Services Report* (ordens contraditórias de clientes sobre uso de IA; apenas 18% medem ROI). 2026.
+[2] União Europeia. Regulation (EU) 2024/1689 (AI Act); Regulation (EU) 2026/1744 (Digital Omnibus on AI, de 08/07/2026, em vigor desde 27/07/2026 — adia as obrigações de alto risco: Anexo III para 02/12/2027 e Anexo I para 02/08/2028; transparência do Artigo 50 em vigor desde 02/08/2026, com carência de 4 meses só para marcação de sistemas já no mercado). eur-lex.europa.eu (OJ L 2026/1744, 24/07/2026); artificialintelligenceact.eu.
+[3] MIT (iniciativa NANDA). *The GenAI Divide: State of AI in Business 2025* (trabalhadores de mais de 90% das empresas pesquisadas usam ferramentas pessoais de IA para trabalho). 08/2025. Cobertura: Fortune, 18/08/2025.
+[4] Thomson Reuters Institute. *2026 AI in Professional Services Report* (1.500 respondentes, 27 países: ordens contraditórias de clientes sobre uso de IA; 18% dos respondentes sabem que a organização mede ROI). 2026. thomsonreuters.com.
 [5] Relato do autor: permanência de três meses em Portugal em 2026 e a relação com privacidade no cotidiano europeu.
 
 ---
@@ -1501,9 +1501,9 @@ A escada existe, os degraus são visíveis, e eles não são o que a maioria ima
 
 ## A amostra: 1.244 anúncios, sete níveis, trinta dias
 
-Antes de ler a matriz, três combinações de honestidade. A primeira: estes são anúncios de portal — LinkedIn (370 vagas), Gupy (821) e boards públicos de contratação (53) — e não o mercado oculto. Vaga que se preenche por indicação não entra na conta. A segunda: percentuais aqui são **menções**: quantos por cento dos anúncios daquele nível citam a competência. Não são verdades do mercado, são retratos de trinta dias. A terceira: 493 anúncios foram descartados por não serem da família (de "gerente de relacionamento" a "coordenador de planejamento"), 373 não declaram nível no título e 17 são de estágio — esses ficam de fora da matriz, mas estão na base, com link, para você conferir.
+Antes de ler a matriz, três combinações de honestidade. A primeira: estes são anúncios de portal — LinkedIn (370 vagas), Gupy (821) e boards públicos de contratação (53) — e não o mercado oculto. Vaga que se preenche por indicação não entra na conta. A segunda: percentuais aqui são **menções**: quantos por cento dos anúncios daquele nível citam a competência. Não são verdades do mercado, são retratos de trinta dias. A terceira: a coleta bruta foi maior — 493 anúncios saíram já na triagem por não serem da família (de "gerente de relacionamento" a "coordenador de planejamento"); dos 1.244 que ficaram, 373 não declaram nível no título e 17 são de estágio — esses ficam de fora da matriz, mas estão na base, com link, para você conferir.
 
-O que sobrou foram **854 anúncios nos sete níveis**, de **601 empresas diferentes**. Treze delas aparecem como "Empresa Confidencial" — o recrutamento sigiloso também é parte do jogo. E um dado que deveria estar emoldurando a discussão toda: **remoto é 4% das vagas.** Cinquenta e quatro anúncios em 1.244. O mercado de dados brasileiro, por enquanto, é presencial.
+O que sobrou foram **854 anúncios nos sete níveis**, de **601 empresas diferentes**. Treze delas aparecem como "Empresa Confidencial" — o recrutamento sigiloso também é parte do jogo. E um dado que deveria estar emoldurando a discussão toda: **o remoto é minoria — a massa dos anúncios é presencial ou híbrida.** O mercado de dados brasileiro, por enquanto, é de escritório.
 
 ### Como ler este mapa sem se enganar?
 
@@ -1563,7 +1563,7 @@ Exige tradução. O gerente de dados é o profissional que fala a língua do CFO
 
 ## Diretor e supervisor: os degraus que o portal não mostra
 
-Aqui o mapa encontra um buraco — e o buraco é, ele mesmo, a informação. Em 1.244 anúncios, apareceram **5 diretores e 7 supervisores.** Nos portais da Gupy, zero diretores de dados. Amostra pequena demais para percentual: os degraus do topo estão marcados, no dossiê, como "tendência não confiável" — e essa é a frase mais honesta do documento.
+Aqui o mapa encontra um buraco — e o buraco é, ele mesmo, a informação. Em 1.244 anúncios, apareceram **5 diretores e 7 supervisores** (dos 5 diretores, os cargos de diretor efetivos saíram todos do LinkedIn; na Gupy, zero). Amostra pequena demais para percentual: os degraus do topo estão marcados, no dossiê, como "tendência não confiável" — e essa é a frase mais honesta do documento.
 
 ### Por que diretor e supervisor quase não aparecem no mapa?
 
@@ -1573,7 +1573,7 @@ Porque o topo da carreira de dados não se anuncia. Ele se convida. Headhunter, 
 
 ## O que o anúncio não publica
 
-A última seção do mapa é sobre o que não cabe na matriz. **Salário: 3 menções em 1.244 vagas** — uma delas uma faixa de verdade (R$ 2.500 a R$ 5.000, para pleno), as outras duas valores auxiliares soltos. Negociar remuneração, no Brasil dos dados, é negociar às cegas — e quem nega isso está do lado que vê o quadro. **Anos de experiência:** raros nos anúncios; a régua escondida é a autonomia de que falei acima. **Remoto:** 4%. **A engenharia moderna é minoria:** dbt aparece em 6% das vagas de sênior, Airflow em 9%, Kubernetes em menos de 10% — o mercado médio ainda é SQL, BI e planilha, e quem vende o contrário está vendendo curso.
+A última seção do mapa é sobre o que não cabe na matriz. **Salário: 3 menções em 1.244 vagas** — uma delas uma faixa de verdade (R$ 2.500 a R$ 5.000, para pleno), as outras duas valores auxiliares soltos. Negociar remuneração, no Brasil dos dados, é negociar às cegas — e quem nega isso está do lado que vê o quadro. **Anos de experiência:** raros nos anúncios; a régua escondida é a autonomia de que falei acima. **Remoto:** minoria — a massa dos anúncios é presencial ou híbrida. **A engenharia moderna é minoria:** dbt aparece em 6% das vagas de sênior, Airflow em 9%, Kubernetes em menos de 10% — o mercado médio ainda é SQL, BI e planilha, e quem vende o contrário está vendendo curso.
 
 ### O que faltou no mapa?
 

@@ -148,14 +148,14 @@ Não era tecnologia. Era acordo. O que a camada semântica faz é tornar esse ac
 Com um número só e certificado, a próxima ameaça é a confiança cega. O Capítulo 7 trata da alucinação analítica — o erro que chega bem-vestido, com decimal e conclusão — e do protocolo de verificação que separa um número de um chute apresentável. No fim, a regra que a IA não revoga: máquina não assina, você assina.
 ## Referências
 
-[1] dbt Labs. *Why your AI will fail without a semantic layer*; *Announcing open source MetricFlow*. 2025. getdbt.com/blog.
+[1] dbt Labs. *Why your AI will fail without a semantic layer* (23/01/2025); *Announcing open source MetricFlow* (14/10/2025). getdbt.com/blog/open-source-metricflow-governed-metrics.
 
-[2] Gartner. "Gartner announces top predictions for data and analytics in 2026". Press release, 03/2026. ("Desenvolver uma camada semântica universal é agora um must-do para líderes de D&A"; projeção de infraestrutura crítica até 2030.)
+[2] Gartner. "Gartner announces top predictions for data and analytics in 2026". Press release, 11/03/2026. ("Desenvolver uma camada semântica universal é agora um must-do para líderes de D&A"; projeção de infraestrutura crítica até 2030.)
 
-[3] Gartner. *Top Trends in D&A for 2026: Making Composite Semantic Layers Interoperable*. 2026. gartner.com.
+[3] Gartner. *Top Trends in D&A for 2026: Making Composite Semantic Layers Interoperable*. 17/02/2026. gartner.com/en/documents/7440462.
 
-[4] Forrester Research. *Make Data AI Ready Via Semantic Layer Platforms*. 06/2026. forrester.com.
+[4] Forrester Research (Boris Evelson). *Make Data AI Ready Via Semantic Layer Platforms*. 02/06/2026. forrester.com/report/RES195853.
 
-[5] Microsoft. *Building in the Agentic Era with Power BI and Fabric* (Agent Skills para Power BI; Power BI Modeling MCP). 2026.
+[5] Microsoft. *Building in the Agentic Era with Power BI and Fabric* (Agent Skills para Power BI, 02/06/2026; Power BI Modeling MCP, 11/2025). A consulta de métricas governadas por agentes fora da plataforma é o Fabric IQ MCP: learn.microsoft.com/fabric/iq/mcp-servers-overview.
 
-[6] ThoughtSpot. *ThoughtSpot launches four BI agents that work as a team to deliver modern analytics*. 2025.
+[6] ThoughtSpot. *ThoughtSpot launches four BI agents that work as a team to deliver modern analytics*. 2025. A frase "retornar o mesmo número toda vez" está em thoughtspot.com/product/agents/spotter.

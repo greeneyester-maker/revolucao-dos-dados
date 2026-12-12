@@ -86,8 +86,8 @@ A migração atrasou semanas. E evitou meses de discussão: o número que chegou
 
 Com o alicerce em pé, falta a ponte. O Capítulo 5 é a barra horizontal: como falar a língua de quem decide, o que a diretoria está comprando quando pede o seu número, e a prática que quase ninguém faz — a conversa antes da reunião.
 ## Referências
-[1] dbt Labs. *Why your AI will fail without a semantic layer*; *Announcing open source MetricFlow: governed metrics to power trustworthy AI and agents*. 2025. getdbt.com/blog.
-[2] Gartner. "Gartner announces top predictions for data and analytics in 2026" ("desenvolver uma camada semântica universal é agora um must-do para líderes de D&A"). Press release, 03/2026.
+[1] dbt Labs. *Why your AI will fail without a semantic layer* (23/01/2025); *Announcing open source MetricFlow: governed metrics to power trustworthy AI and agents* (14/10/2025). getdbt.com/blog/open-source-metricflow-governed-metrics.
+[2] Gartner. "Gartner announces top predictions for data and analytics in 2026" ("desenvolver uma camada semântica universal é agora um must-do para líderes de D&A"). Press release, 11/03/2026.
 [3] KDnuggets. *AI and Data Science Salaries in 2026*; *Senior data science skills in 2026 job postings*. 2026. kdnuggets.com.
 [4] MIT (iniciativa NANDA). *The GenAI Divide: State of AI in Business 2025*. 08/2025. Cobertura: Fortune, 18/08/2025.
 [5] Kimball, Ralph; Ross, Margy. *The Data Warehouse Toolkit*. Wiley, 2013.

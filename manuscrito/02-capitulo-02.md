@@ -72,7 +72,7 @@ Do outro lado da mesa está a conta econômica — menos sobre fim do mundo e ma
 
 **Shane Legg**, cofundador do DeepMind e criador do termo AGI, revisou em novembro de 2026 uma previsão que mantinha desde 2009: agora vê mais de 50% de chance de surgir uma "AGI mínima" — capaz de fazer o que uma pessoa típica faz — antes de 2028. O ensaio econômico do instituto que ele dirige resume a tese deste livro: quem tiver suas habilidades igualadas pela IA terá o salário puxado para baixo, em direção ao custo do computador; já especialistas e coordenadores humanos poderão exigir mais.
 
-**Mustafa Suleyman**, CEO de IA da Microsoft, previu que a maioria das tarefas de escritório no computador estará totalmente automatizada em doze a dezoito meses — embora admita que os modelos atuais ainda são "motores de completamento de sequência, internamente vazados".
+**Mustafa Suleyman**, CEO de IA da Microsoft, previu em entrevista à Financial Times (02/2026) que a maioria das tarefas de escritório no computador estará totalmente automatizada em doze a dezoito meses. Meses depois, no ensaio *A warning about model welfare* (09/2026), ele admitiu que os modelos atuais ainda são "motores de completamento de sequência, internamente vazados".
 
 **Alex Hormozi**, empresário e autor da série US$ 100M, mostra o custo real fora das manchetes: documentou o caso de uma empresa que trocou onze assistentes virtuais de US$ 11 mil por mês por um sistema de IA de US$ 350 mil — o equivalente a três anos de folha para resolver um problema que nem era o gargalo do negócio.
 
@@ -132,7 +132,7 @@ Se ninguém lá dentro sabe ao certo o que vem pela frente, discutir profecia de
 [12] Tallinn, Jaan. Entrevistas e palestras em 2026 sobre risco de IA e o "P(doom)" revisado para baixa de 70%. The Generalist, 08/10/2026; Tallinn Digital Summit, 09/11/2026.
 [13] Legg, Shane. "Over 50% de chance de AGI mínima antes de 2028" (post no X, 25/11/2026, reportado pela Al Jazeera em 26/11/2026); University of Auckland, perfil, 11/11/2026.
 [14] Imas, Alex; Koh, Andrew; Legg, Shane. *The Economics of Intelligence: How and when does AGI lead to economic transformation?* DeepMind Institute, 29/10/2026. institute.deepmind.com/essays/the-economics-of-intelligence.
-[15] Russell, Stuart. Declarações de 2026 sobre risco existencial e controle; compilacao pelo Noema Magazine, 2026; Hindustan Times Leadership Summit, 11/2026.
+[15] Russell, Stuart. Declarações de 2026 sobre risco existencial e controle; compiladas em ensaio do editor do Noema Magazine sobre um podcast, 2026; Hindustan Times Leadership Summit, 11/2026.
 [16] Soares, Nate. Entrevistas de 2026 sobre o relatório da METR censurado pela Anthropic e a janela de 6 a 18 meses. CEOInterviews.AI, 26/11/2026; The Diary of a CEO, 30/11/2026.
 [17] Suleyman, Mustafa. Previsão de automação de tarefas white-collar em 12 a 18 meses (Financial Times, 02/2026) e ensaio *A warning about model welfare*, 16/09/2026.
 [18] Yampolskiy, Roman. "Em cinco anos, 99% de desemprego; 60% dos empregos substituíveis hoje". The Diary of a CEO, 04/09/2025. youtube.com/watch?v=UclrVWafRAI.

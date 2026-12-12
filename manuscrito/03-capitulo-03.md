@@ -47,7 +47,7 @@ O que separa quem orquestra de quem é orquestrado é a quarta porta. Qualquer u
 ### Se as vagas de auditoria crescem, por que elas não substituem as de produção?
 Aqui a honestidade precisa ser completa. Se a produção encolhe, as vagas de auditoria e governança crescem — **mas são menos vagas do que as de produção.** A máquina produz em escala; aprovar exige gente, e gente custa. O jogo, portanto, não é "continuar produzindo": é subir na escada — de produtor a revisor, de revisor a governante, de governante a tradutor. E a base da escada pede atenção. O júnior que aprendia produzindo — montando relatório, errando, conferindo — perdeu o degrau mais baixo. A automação começa exatamente por ali. Quem está começando precisa saber disso cedo: o atalho agora é entrar pela **auditoria** (conferir o que a máquina fez) e pela **tradução** (explicar o que a máquina devolveu), não pela produção.
 
-Um caso real de 2026 mostra o mecanismo com clareza cruel. A Klarna, empresa de pagamentos sueca, contou em público que estava encolhendo — de 7.400 pessoas no pico para cerca de 3.000 — e que a IA respondia 70% das conversas de atendimento. A receita havia dobrado com metade das pessoas. Só que a jornalista Karen Hao, que cobriu o caso, acrescentou a parte que a manchete não conta: parte do corte não aconteceu porque o modelo era capaz, mas porque o modelo era **bom o suficiente** — e alguém, numa sala, decidiu que isso bastava. Cortar por capacidade e cortar por decisão são coisas diferentes, e a diferença está no seu currículo.
+Um caso real de 2026 mostra o mecanismo com clareza cruel. A Klarna, empresa de pagamentos sueca, contou em público que estava encolhendo — de 7.400 pessoas no pico para cerca de 3.000 — e que a IA respondia 70% das conversas de atendimento. A receita havia dobrado com metade das pessoas. Só que a jornalista Karen Hao, que cobriu o caso, separa as duas coisas: no caso Klarna, o corte passou além do que o modelo entregava. Sua observação sobre o mercado em geral é outra — e é ela que serve ao seu currículo: em muitos cortes, o motivo não é a capacidade do modelo, mas ele ser **bom o suficiente** — e alguém, numa sala, decidir que isso bastava. Cortar por capacidade e cortar por decisão são coisas diferentes, e a diferença está no seu currículo.
 
 Os números do caso ajudam a dimensionar: a empresa dobrou a receita com metade das pessoas, sem demissão em massa — a saída foi por atrito natural, de 10% a 15% ao ano. Ou seja: a transformação aconteceu, mas aconteceu por **escolha de ritmo**, não por avalanche. É a diferença entre a empresa que corta porque pode e a que corta porque o modelo já faz — e a segunda costuma manter, de pé, a camada que confere.
 ---
@@ -81,7 +81,7 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 
 - **Agentes de BI:** plataformas como ThoughtSpot e Microsoft Fabric já oferecem agentes que consultam modelos semânticos e respondem em linguagem natural — o entregador do capítulo 6.
 - **Agentes que constroem:** o Power BI de 2025/2026 permite que agentes de IA construam e refinem modelos semânticos e relatórios por prompt. A modelagem continua sendo sua — a digitação é que mudou de mão.
-- **Protocolos de contexto:** o MCP (Model Context Protocol) permite que agentes consultem suas métricas governadas fora da plataforma de BI — dentro do perímetro aprovado pela sua empresa.
+- **Protocolos de contexto:** o MCP (Model Context Protocol) padroniza a conexão de agentes a fontes de dados e modelos; no ecossistema Microsoft, é o Fabric IQ MCP que permite consultar métricas governadas fora da plataforma de BI — dentro do perímetro aprovado pela sua empresa.
 - **Limite crítico:** toda essa automação pressupõe uma coisa que a máquina não cria: definições corretas e certificadas. Sem isso, você automatizou o erro em escala.
 
 ## Como responderia?
@@ -102,6 +102,6 @@ Se a produção foi para a máquina, o que sobrou na sua mesa exige alicerce. O 
 [2] MIT (iniciativa NANDA). *The GenAI Divide: State of AI in Business 2025*. 08/2025. Cobertura: Fortune, 18/08/2025.
 [3] Gartner. "Gartner identifies 4 shifts shaping the future of work" (previsão: até 2029, 30% dos demitidos por substituição por IA serão recontratados). Press release, 09/2026.
 [4] Gartner. "Gartner unveils top predictions for IT organizations and users in 2025 and beyond" (20% das organizações achatarão a estrutura até 2026). Press release, 10/2024.
-[5] ThoughtSpot. "ThoughtSpot launches four BI agents that work as a team to deliver modern analytics". 2025.
+[5] ThoughtSpot. "ThoughtSpot launches four BI agents that work as a team to deliver modern analytics". 2025. A frase "retornar o mesmo número toda vez" está em thoughtspot.com/product/agents/spotter.
 [6] Microsoft. "Building in the Agentic Era with Power BI and Fabric" (Agent Skills para Power BI; Power BI Modeling MCP). 2026.
 [7] Hao, Karen. Caso Klarna (7.400 para ~3.000 pessoas; IA em 70% do atendimento; cortes por decisão, não só por capacidade). The Diary of a CEO, 26/03/2026. youtube.com/watch?v=Cn8HBj8QAbk.

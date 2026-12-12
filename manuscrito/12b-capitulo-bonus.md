@@ -14,9 +14,9 @@ A escada existe, os degraus são visíveis, e eles não são o que a maioria ima
 
 ## A amostra: 1.244 anúncios, sete níveis, trinta dias
 
-Antes de ler a matriz, três combinações de honestidade. A primeira: estes são anúncios de portal — LinkedIn (370 vagas), Gupy (821) e boards públicos de contratação (53) — e não o mercado oculto. Vaga que se preenche por indicação não entra na conta. A segunda: percentuais aqui são **menções**: quantos por cento dos anúncios daquele nível citam a competência. Não são verdades do mercado, são retratos de trinta dias. A terceira: 493 anúncios foram descartados por não serem da família (de "gerente de relacionamento" a "coordenador de planejamento"), 373 não declaram nível no título e 17 são de estágio — esses ficam de fora da matriz, mas estão na base, com link, para você conferir.
+Antes de ler a matriz, três combinações de honestidade. A primeira: estes são anúncios de portal — LinkedIn (370 vagas), Gupy (821) e boards públicos de contratação (53) — e não o mercado oculto. Vaga que se preenche por indicação não entra na conta. A segunda: percentuais aqui são **menções**: quantos por cento dos anúncios daquele nível citam a competência. Não são verdades do mercado, são retratos de trinta dias. A terceira: a coleta bruta foi maior — 493 anúncios saíram já na triagem por não serem da família (de "gerente de relacionamento" a "coordenador de planejamento"); dos 1.244 que ficaram, 373 não declaram nível no título e 17 são de estágio — esses ficam de fora da matriz, mas estão na base, com link, para você conferir.
 
-O que sobrou foram **854 anúncios nos sete níveis**, de **601 empresas diferentes**. Treze delas aparecem como "Empresa Confidencial" — o recrutamento sigiloso também é parte do jogo. E um dado que deveria estar emoldurando a discussão toda: **remoto é 4% das vagas.** Cinquenta e quatro anúncios em 1.244. O mercado de dados brasileiro, por enquanto, é presencial.
+O que sobrou foram **854 anúncios nos sete níveis**, de **601 empresas diferentes**. Treze delas aparecem como "Empresa Confidencial" — o recrutamento sigiloso também é parte do jogo. E um dado que deveria estar emoldurando a discussão toda: **o remoto é minoria — a massa dos anúncios é presencial ou híbrida.** O mercado de dados brasileiro, por enquanto, é de escritório.
 
 ### Como ler este mapa sem se enganar?
 
@@ -76,7 +76,7 @@ Exige tradução. O gerente de dados é o profissional que fala a língua do CFO
 
 ## Diretor e supervisor: os degraus que o portal não mostra
 
-Aqui o mapa encontra um buraco — e o buraco é, ele mesmo, a informação. Em 1.244 anúncios, apareceram **5 diretores e 7 supervisores.** Nos portais da Gupy, zero diretores de dados. Amostra pequena demais para percentual: os degraus do topo estão marcados, no dossiê, como "tendência não confiável" — e essa é a frase mais honesta do documento.
+Aqui o mapa encontra um buraco — e o buraco é, ele mesmo, a informação. Em 1.244 anúncios, apareceram **5 diretores e 7 supervisores** (dos 5 diretores, os cargos de diretor efetivos saíram todos do LinkedIn; na Gupy, zero). Amostra pequena demais para percentual: os degraus do topo estão marcados, no dossiê, como "tendência não confiável" — e essa é a frase mais honesta do documento.
 
 ### Por que diretor e supervisor quase não aparecem no mapa?
 
@@ -86,7 +86,7 @@ Porque o topo da carreira de dados não se anuncia. Ele se convida. Headhunter, 
 
 ## O que o anúncio não publica
 
-A última seção do mapa é sobre o que não cabe na matriz. **Salário: 3 menções em 1.244 vagas** — uma delas uma faixa de verdade (R$ 2.500 a R$ 5.000, para pleno), as outras duas valores auxiliares soltos. Negociar remuneração, no Brasil dos dados, é negociar às cegas — e quem nega isso está do lado que vê o quadro. **Anos de experiência:** raros nos anúncios; a régua escondida é a autonomia de que falei acima. **Remoto:** 4%. **A engenharia moderna é minoria:** dbt aparece em 6% das vagas de sênior, Airflow em 9%, Kubernetes em menos de 10% — o mercado médio ainda é SQL, BI e planilha, e quem vende o contrário está vendendo curso.
+A última seção do mapa é sobre o que não cabe na matriz. **Salário: 3 menções em 1.244 vagas** — uma delas uma faixa de verdade (R$ 2.500 a R$ 5.000, para pleno), as outras duas valores auxiliares soltos. Negociar remuneração, no Brasil dos dados, é negociar às cegas — e quem nega isso está do lado que vê o quadro. **Anos de experiência:** raros nos anúncios; a régua escondida é a autonomia de que falei acima. **Remoto:** minoria — a massa dos anúncios é presencial ou híbrida. **A engenharia moderna é minoria:** dbt aparece em 6% das vagas de sênior, Airflow em 9%, Kubernetes em menos de 10% — o mercado médio ainda é SQL, BI e planilha, e quem vende o contrário está vendendo curso.
 
 ### O que faltou no mapa?
 
