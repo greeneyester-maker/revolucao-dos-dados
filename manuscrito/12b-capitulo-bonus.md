@@ -129,4 +129,4 @@ O mapa sem prática vira mais um PDF na pasta. O Capítulo Final fecha o arco: q
 [2] LinkedIn Jobs, busca pública (guest), recorte Brasil, últimos 30 dias, 08/12/2026. https://br.linkedin.com/jobs/search
 [3] Portal de vagas Gupy, busca pública, 08/12/2026. https://portal.gupy.io/job-search
 [4] Boards públicos Greenhouse (QuintoAndar, Gympass, Ebanx, Wildlife Studios), 08/12/2026. https://api.greenhouse.io/v1/boards
-[5] Gupy. *Panorama da Empregabilidade* — referência de contexto sobre o mercado brasileiro de vagas (citada também no Capítulo 11).
+[5] Gupy. *Panorama da Empregabilidade 2025/2026* (dados de julho/2024 a junho/2025), divulgado em 11/11/2025 — referência de contexto sobre o mercado brasileiro de vagas.
