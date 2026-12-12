@@ -358,7 +358,7 @@ De um lado sentaram os pesquisadores de risco, trazendo a conta do que pode dar 
 
 **Stuart Russell**, de Berkeley e coautor do principal livro-texto de IA, é ainda mais seco: não vê futuro para seres humanos ao lado de uma superinteligência insegura.
 
-**Nate Soares**, do MIRI, trouxe um fato concreto sobre opacidade: uma empresa de avaliação independente escreveu sessenta páginas sobre a Anthropic — e a própria Anthropic impediu a publicação.
+**Nate Soares**, do MIRI, trouxe um fato concreto sobre opacidade: uma empresa de avaliação independente escreveu sessenta páginas sobre a Anthropic — e a própria Anthropic redigiu a maior parte das evidências.
 
 **Roman Yampolskiy**, cientista que cunhou o termo AI safety em 2010, projeta um cenário extremo: em cinco anos, o desemprego pode chegar a 99%, e 60% das funções já poderiam ser substituídas hoje com os modelos existentes.
 
@@ -424,11 +424,11 @@ Se ninguém lá dentro sabe ao certo o que vem pela frente, discutir profecia de
 [12] Tallinn, Jaan. Entrevistas e palestras em 2026 sobre risco de IA e o "P(doom)" revisado para baixa de 70%. The Generalist, 08/10/2026; Tallinn Digital Summit, 09/11/2026.
 [13] Legg, Shane. "Over 50% de chance de AGI mínima antes de 2028" (post no X, 25/11/2026, reportado pela Al Jazeera em 26/11/2026); University of Auckland, perfil, 11/11/2026.
 [14] Imas, Alex; Koh, Andrew; Legg, Shane. *The Economics of Intelligence: How and when does AGI lead to economic transformation?* DeepMind Institute, 29/10/2026. institute.deepmind.com/essays/the-economics-of-intelligence.
-[15] Russell, Stuart. Declarações de 2026 sobre risco existencial e controle; entrevista ao Noema Magazine, 2026; Hindustan Times Leadership Summit, 11/2026.
+[15] Russell, Stuart. Declarações de 2026 sobre risco existencial e controle; compilacao pelo Noema Magazine, 2026; Hindustan Times Leadership Summit, 11/2026.
 [16] Soares, Nate. Entrevistas de 2026 sobre o relatório da METR censurado pela Anthropic e a janela de 6 a 18 meses. CEOInterviews.AI, 26/11/2026; The Diary of a CEO, 30/11/2026.
 [17] Suleyman, Mustafa. Previsão de automação de tarefas white-collar em 12 a 18 meses (Financial Times, 02/2026) e ensaio *A warning about model welfare*, 16/09/2026.
 [18] Yampolskiy, Roman. "Em cinco anos, 99% de desemprego; 60% dos empregos substituíveis hoje". The Diary of a CEO, 04/09/2025. youtube.com/watch?v=UclrVWafRAI.
-[19] Hormozi, Alex. Caso dos 11 assistentes virtuais (US$ 11 mil/mês) substituídos por um sistema de US$ 350 mil. The Diary of a CEO, 20/07/2026. youtube.com/watch?v=HwmwyBgzj8c.
+[19] Hormozi, Alex. Caso dos 11 assistentes virtuais (US$ 11 mil/mês) substituídos por um sistema de US$ 350 mil. Business Insider / Yahoo Finance (acesso verificado em 12/2026), 2026. youtube.com/watch?v=HwmwyBgzj8c.
 [20] Zitron, Ed. Estudo da OpenAI sem correlação entre gastar com tokens e receita por funcionário. The Diary of a CEO, 27/08/2026. youtube.com/watch?v=Lf5oqGOCRCM.
 
 [21] Galuppo, Fabio. "Donald Knuth, a inteligência artificial e o futuro dos profissionais da computação". LinkedIn, 06/12/2026.
