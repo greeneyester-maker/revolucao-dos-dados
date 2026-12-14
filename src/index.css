@@ -38,11 +38,12 @@
   --ink-border: oklch(34% 0.004 260);
 
   /* Botao de apoio (cabecalho): pilula com borda de degradê girando.
-     Claro: interior gelo, texto marinho, feixe dourado -> azul royal. */
-  --apoio-fundo: #f8fafc;
-  --apoio-hover: #eff6ff;
-  --apoio-texto: #1e3a8a;
-  --apoio-icone: #1e3a8a;
+     Claro: preenchimento PRETO, texto/ícone brancos (pedido do autor, 14/12/2026),
+     feixe dourado -> azul royal. */
+  --apoio-fundo: #000000;
+  --apoio-hover: #26262b;
+  --apoio-texto: #ffffff;
+  --apoio-icone: #ffffff;
   --apoio-sombra: 0 0 12px rgba(37, 99, 235, 0.22);
   --apoio-brilho-a: #f59e0b;
   --apoio-brilho-b: #2563eb;
