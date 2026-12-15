@@ -1,16 +1,20 @@
 # RETOMAR AQUI — Livro 2 "A Revolução dos Dados na Era da IA"
 
-> ⚖️ **Cânon ativo (11/12/2026):** bios, anos de experiência, cargo e cronologia do autor são decididos em `Livros\_CANON\BIO-CANONICA.md`. Leia-o antes de editar qualquer um desses temas.
+> ⚖️ **Cânon ativo:** bios, anos de experiência, cargo e cronologia do autor são decididos em
+> `Meus Projetos\03-Canon\BIO-CANONICA.md`. Leia-o antes de editar qualquer um desses temas.
+> Mapa de todo o ecossistema (site, 3 livros, cânon): `Meus Projetos\LEIA-ME.md` e
+> `Meus Projetos\03-Canon\ESTADO-DO-PROJETO.md`.
 
-> Documento de handoff escrito em 05/12/2026 e atualizado em 07/12/2026. Ele existe para
-> que uma nova conversa sobre este livro comece sem precisar redescobrir nada. Leia primeiro.
+> Documento de handoff escrito em 05/12/2026, atualizado em 07/12/2026 e
+> **ressincronizado em 15/12/2026** (seção 11). Ele existe para que uma nova conversa sobre
+> este livro comece sem precisar redescobrir nada. Leia primeiro.
 
 ---
 
 ## 1. ONDE TUDO MORA
 
 ```
-C:\Users\Note HP\OneDrive\Documents\Livros\
+C:\Users\Note HP\OneDrive\Documents\Meus Projetos\02-Livros\
 ├── 01-Desvendando o Mundo da Análise de Dados\     <- LIVRO 1 (publicado e estável)
 │   └── site-livro\                                (repo: desvendando-analise-de-dados)
 │
@@ -53,7 +57,7 @@ C:\Users\Note HP\OneDrive\Documents\Livros\
 
 ```powershell
 # livro 2
-cd "C:\Users\Note HP\OneDrive\Documents\Livros\02-A Revolução dos Dados na Era da IA\site-livro-2"
+cd "C:\Users\Note HP\OneDrive\Documents\Meus Projetos\02-Livros\02-A Revolução dos Dados na Era da IA\site-livro-2"
 npm run preview        # abre em http://localhost:4173/
 ```
 O servidor de preview **cai quando a sessão reinicia** — suba de novo com o comando acima.
@@ -83,6 +87,10 @@ Alternativa sem servidor: duplo-clique em `ABRIR-O-LIVRO-2-AQUI.html`.
 
 Glossário: **63 verbetes** em ordem alfabética. Sobre o autor: 129 palavras (não mexer sem ordem).
 Termos marcados com asterisco: **49** (41 em MARK_LONG + 8 em MARK_SHORT, em `termos.py`).
+
+> **Nota (15/12/2026):** as contagens de palavras acima são de 07/12/2026. Os caps 9 e 10
+> foram ajustados na revalidação de fontes de 12/12/2026 (fatos e links), o que altera
+> levemente os totais. Para número exato: `python medir_caps.py`.
 
 ### A anatomia de um estudo (padrão "A Sentinela")
 
@@ -126,7 +134,7 @@ O livro 1 (`desvendando-analise-de-dados`) continua no verde, de propósito, at�
 ## 3. O PIPELINE (um comando só)
 
 ```powershell
-cd "C:\Users\Note HP\OneDrive\Documents\Livros\02-A Revolução dos Dados na Era da IA\livro-2"
+cd "C:\Users\Note HP\OneDrive\Documents\Meus Projetos\02-Livros\02-A Revolução dos Dados na Era da IA\livro-2"
 python publicar.py                    # gera site + exports + espelha no repo + build
 python publicar.py --git "sua mensagem"   # o mesmo + commit + push (publica sozinho)
 ```
@@ -192,23 +200,27 @@ Relatório completo em `dossie-fontes-pesquisa.md`, seção 8. Resumo:
 
 ---
 
-## 7. PENDÊNCIAS (na ordem que faz sentido)
+## 7. PENDÊNCIAS (atualizado em 15/12/2026)
 
 1. **Revisão de leitura completa** — reler os 13 capítulos em sequência procurando repetições,
-   ritmo quebrado e frases ocas depois das emendas. É o passo natural agora.
-2. **Capítulos mais magros:** 7 (1.443), 10 (1.758), 5 (1.542), 9 (1.602) — dá para engrossar
-   mais, se o autor quiser uniformidade.
-3. **Capítulo 6 estourou** (2.792) — pode ser aparado se quiser uniformidade.
-4. **Figuras:** 25 ganchos definidos; o autor vai enviar as imagens.
-5. **Áudios do livro 2:** mapa `CHAPTER_AUDIO` já cobre as 13 seções (prefácio, 1–11, Final);
-   falta o autor soltar os `.m4a` em `site-livro-2/public/audios/` com os nomes do README
-   da pasta. Aí é build + push e os players aparecem sozinhos.
-6. **Analytics:** Cloudflare Web Analytics instalado nos dois livros (beacon sem cookies).
-   Faltam ~24h de dados; aí eu construo o painel de visitas/páginas/origens (o painel em
-   `painel-livros/` é asset reaproveitável — a camada de KPIs e gráficos serve).
-7. **Livro 1:** share + analytics + players de áudio já aplicados e publicados. Falta só o
-   alinhamento opcional de nomenclatura ("Desafio do Analista" → "Na prática", 12 ocorrências).
-8. **Ipiranga:** repo privado criado; os PDFs e planilhas ficam fora do git por `.gitignore`.
+   ritmo quebrado e frases ocas depois das emendas. Continua válida.
+2. **Uniformidade de tamanho** (opcional, decisão do autor): caps mais magros 7 (1.443),
+   10 (1.758), 5 (1.542), 9 (1.602); cap 6 estourou (2.792).
+3. **Figuras:** 25 ganchos definidos; aguardando as imagens do autor.
+4. **Áudios do livro 2 — RESOLVIDO (dez/2026):** o autor enviou os `.m4a` (13 resumos,
+   13 podcasts, capa e encerramento) em `site-livro-2/public/audios/`; build + push feitos e
+   **verificado no ar** (áudio do cap. 1 responde 200, 1.142 KB).
+5. **Painel de analytics:** Cloudflare instalado nos 3 volumes (beacon sem cookies). O painel
+   de visitas/origens não foi construído — e o antigo asset `painel-livros/` não existe mais
+   no workspace; se o autor quiser, constrói-se do zero.
+6. **Livro 1:** share + analytics + players publicados. Segue opcional o alinhamento de
+   nomenclatura ("Desafio do Analista" → "Na prática", 12 ocorrências).
+7. **Livro 1 — funil para os livros 2/3:** o L1 não aponta para L2/L3 em lugar nenhum
+   (bloqueante 4 do `03-Canon\ESTADO-DO-PROJETO.md`). Ação: 1 parágrafo de travessia no fim
+   do L1 + bios/meta descriptions — depende de copy do autor.
+8. **Cases:** o antigo "repo privado Ipiranga" virou `petro-via-brasil` no GitHub (Pages
+   público, dados fictícios). Ecossistema atual dos cases: `nutri-global-brasil`,
+   `volt-motors-brasil`, `petro-via-brasil` — nada de material de ex-empregadores.
 
 ---
 
@@ -216,7 +228,7 @@ Relatório completo em `dossie-fontes-pesquisa.md`, seção 8. Resumo:
 
 ```powershell
 # publicar tudo
-cd "C:\Users\Note HP\OneDrive\Documents\Livros\02-A Revolução dos Dados na Era da IA\livro-2"
+cd "C:\Users\Note HP\OneDrive\Documents\Meus Projetos\02-Livros\02-A Revolução dos Dados na Era da IA\livro-2"
 python publicar.py --git "mensagem do que mudou"
 
 # medir palavras por capítulo
@@ -243,9 +255,14 @@ cd "..\site-livro-2"; npm run preview
 - O personagem **Ernesto** é composto (soma de conversas reais) — não é pessoa real.
 - O fio condutor é a trajetória real do **José Cabral**.
 - Git do livro 2: branch `main`, remote `origin`. O GitHub publica sozinho a cada push.
-- Backup extra: `C:\Users\Note HP\OneDrive\Desktop\Cabral\Backup_Livros_2026-12-04\`
-  (tar.gz dos dois projetos, feitos antes da reorganização de pastas).
-- A pasta principal é `Livros\` com `01-` e `02-` — pronta para receber `03-`, `04-`...
+- A pasta principal hoje é `Meus Projetos\02-Livros\`, com os 3 volumes (`01-`, `02-`, `03-`).
+  Estrutura completa: `Meus Projetos\LEIA-ME.md`.
+- Backups: o antigo `C:\Users\Note HP\OneDrive\Desktop\Cabral\Backup_Livros_2026-12-04\`
+  provavelmente migrou na reorganização de 14/12/2026 — conferir em
+  `Meus Projetos\06-Material-Processos\Cabral\` antes de usar.
+- O site do portfólio e os painéis de cases são o ecossistema `greeneyester-maker` (site
+  `jose-cabral`; painéis `nutri-global-brasil`, `volt-motors-brasil`, `petro-via-brasil`).
+  Nomes antigos (Nestlé, BYD, Ipiranga, Valenza) não existem mais.
 
 *Documento gerado em 05/12/2026 e atualizado em 07/12/2026. Ele mora na raiz da pasta do
 livro 2 e uma cópia vai em `site-livro-2/docs/` (versionada no GitHub).*
@@ -268,3 +285,16 @@ livro 2 e uma cópia vai em `site-livro-2/docs/` (versionada no GitHub).*
   rótulo "ESTUDO FINAL" (agora "CAPÍTULO FINAL").
 - **Verificado no ar:** 2ª pessoa, mapa novo, link (anotação clicável no PDF), labels,
   Knuth e Galuppo — todos confirmados no site publicado.
+
+---
+
+## 11. RODADAS DEPOIS DE 07/12/2026 (registro — não redescobrir)
+
+| Data | Rodada |
+|---|---|
+| 12/12/2026 | **Revalidação completa** (caps 1–11 + bônus): todas as referências lastreadas em fonte primária, 0 sem lastro, 0 404. Laudo em `03-Canon\REVALIDACAO-L2.md`. Ajustes de precisão aplicados e publicados (commits `90896e8`, `92ed5fb`). |
+| 12/12/2026 | **Bug do negrito resolvido** (`c0ed1f1`): `<strong>` vazava como texto nos parágrafos OBJETIVO e nos boxes "Conexão com o capítulo" — causa raiz no `splitEmbeddedLabel` do `RichText.tsx`; fix em `primeiroIndiceDeRotulo`. Verificado no ar (0 tags literais). |
+| 13/12/2026 | **Capa canônica** (`f83de21`): cargo no passado ("foi coordenador de BI, Analytics e Data Delivery"). |
+| 14/12/2026 | **Botões de apoio** (`1e11bf6` e seguintes): "Apoie via Pix", estáticos, contraste nos dois modos. Verificado no ar. |
+| 14/12/2026 | **Reorganização de pastas:** workspace para `Meus Projetos\` (site em `01-Portfolio`, livros em `02-Livros`, cânon em `03-Canon`). |
+| 15/12/2026 | **Documentação ressincronizada** (este arquivo + `livro-2\DOCUMENTACAO.md`): caminhos, nomes e pendências conforme o estado real; áudios confirmados no ar. |

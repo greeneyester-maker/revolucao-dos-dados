@@ -1,16 +1,17 @@
 # Documentação do Livro 2 — "A Revolução dos Dados na Era da IA"
 
-> ⚖️ **Cânon ativo (11/12/2026):** bios, anos de experiência, cargo e cronologia do autor são decididos em `Livros\_CANON\BIO-CANONICA.md`. Leia-o antes de editar qualquer um desses temas.
+> ⚖️ **Cânon ativo:** bios, anos de experiência, cargo e cronologia do autor são decididos em
+> `Meus Projetos\03-Canon\BIO-CANONICA.md`. Leia-o antes de editar qualquer um desses temas.
 
 > José Cabral · São Paulo, 2026 · edição digital interativa
-> Última atualização desta documentação: 07/12/2026
+> Última atualização desta documentação: 15/12/2026 (ressincronização de caminhos e estado)
 
 ---
 
 ## 1. Onde tudo mora
 
 ```
-C:\Users\Note HP\OneDrive\Documents\Livros\
+C:\Users\Note HP\OneDrive\Documents\Meus Projetos\02-Livros\
 ├── 01-Desvendando o Mundo da Análise de Dados\     <- Livro 1
 │   └── site-livro\                                (repo: desvendando-analise-de-dados)
 │
@@ -44,10 +45,9 @@ C:\Users\Note HP\OneDrive\Documents\Livros\
 │   ├── RETOMAR-AQUI.md                            guia de retomada (estado, pipeline, pendências)
 │   └── PROMPT-*.md                               prompts de auditoria
 │
-├── impressao-atual\                               28 PDFs novos dos dois livros (com texto selecionável)
-├── painel-livros\                                 painel de métricas (asset; ver seção 7)
-├── MIGRACAO-NOVO-NOTEBOOK.md                      inventário + setup do notebook novo
-└── requirements.txt                               stack Python do projeto
+├── impressao do site\                             28 PDFs novos dos dois livros (com texto selecionável)
+├── mapa-carreira-dados\                           material de carreira em dados
+└── backups-20261212\                              backups do pipeline do livro 2 (feitos em 12/12/2026)
 ```
 
 **Regra de ouro:** o markdown em `livro-2/texto/` é a única fonte da verdade. O site e os exports são **gerados** — nunca editados à mão.
@@ -184,7 +184,7 @@ arquivo e pasta em `public/audios/README.md`. Sem o arquivo, o player mostra
 
 ```powershell
 # publicar tudo (sem git)
-cd "C:\Users\Note HP\OneDrive\Documents\Livros\02-A Revolução dos Dados na Era da IA\livro-2"
+cd "C:\Users\Note HP\OneDrive\Documents\Meus Projetos\02-Livros\02-A Revolução dos Dados na Era da IA\livro-2"
 python publicar.py
 
 # publicar e subir para o GitHub
@@ -205,7 +205,7 @@ python auditar_asteriscos.py
 ```
 msedge --headless --disable-gpu --virtual-time-budget=20000 --print-to-pdf=saida.pdf "https://greeneyester-maker.github.io/revolucao-dos-dados/#/capitulo/capitulo-1"
 ```
-Os 28 PDFs atuais estão em `Livros\impressao-atual\`.
+Os 28 PDFs atuais estão em `Meus Projetos\02-Livros\02-A Revolução dos Dados na Era da IA\impressao do site\`.
 
 ---
 
@@ -267,13 +267,20 @@ passaram a citar a seção onde a resposta está — nada quebra quando o texto 
 | Knuth/Galuppo | 1 parágrafo no cap. 2 (Christmas Lecture + 3 referências) e 1 no cap. 10 (parceria humano-máquina) (`472070a`) |
 | Impressos | 28 PDFs novos gerados por Edge headless e auditados (zero truncamento, zero perda de texto) |
 
-**Pendências:
+**Pendências (atualizado em 15/12/2026):
 
 | # | Item | Estado |
 |---|---|---|
-| 1 | Áudios do livro 2 | aguardando os arquivos do autor em `public/audios/` (nomes no README da pasta) |
-| 2 | Painel de analytics | construir quando o Cloudflare acumular ~24h de dados (o painel em `painel-livros/` é asset reaproveitável) |
+| 1 | Áudios do livro 2 | **RESOLVIDO** — o autor enviou os `.m4a` (13 resumos, 13 podcasts, capa e encerramento) em `site-livro-2/public/audios/`; publicados e verificados no ar (200) |
+| 2 | Painel de analytics | Cloudflare instalado nos 3 volumes; painel de visitas/origens não construído (sem asset reaproveitável no workspace atual) |
 | 3 | Livro 1: "Desafio do Analista" → "Na prática" | opcional, alinhamento de nomenclatura entre os livros |
-| 4 | Revisão de leitura completa | reler os 13 estudos em sequência no site (agora com tudo padronizado) |
+| 4 | Revisão de leitura completa | reler os 13 capítulos em sequência no site |
+| 5 | Livro 1 — funil para L2/L3 | o L1 não aponta para os outros volumes (bloqueante 4 do `03-Canon\ESTADO-DO-PROJETO.md`); parágrafo de travessia depende de copy do autor |
+| 6 | Figuras | 25 ganchos definidos; aguardando imagens do autor |
 
-Backups: `C:\Users\Note HP\OneDrive\Desktop\Cabral\Backup_Livros_2026-12-04\` (tar.gz dos dois projetos).
+**Rodadas depois de 07/12/2026 (resumo):** revalidação completa das fontes (12/12 — laudo em
+`03-Canon\REVALIDACAO-L2.md`); bug do negrito resolvido (`c0ed1f1`); capa canônica
+(`f83de21`, 13/12); botões "Apoie via Pix" (14/12, verificados no ar); reorganização de
+pastas para `Meus Projetos\` (14/12). Detalhe linha a linha em `RETOMAR-AQUI.md` §11.
+
+Backups: `C:\Users\Note HP\OneDrive\Desktop\Cabral\Backup_Livros_2026-12-04\` — caminho antigo do Desktop, reorganizado em 14/12/2026; conferir `Meus Projetos\06-Material-Processos\Cabral\` e `02-Livros\02-A Revolução dos Dados na Era da IA\backups-20261212\`.

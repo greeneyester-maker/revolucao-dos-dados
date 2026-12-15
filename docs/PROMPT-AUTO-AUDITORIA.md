@@ -1,6 +1,6 @@
 # PROMPT DE AUTOAUDITORIA — LIVRO 2 (uso interno, para a próxima rodada)
 
-> ⚖️ **Cânon ativo (11/12/2026):** bios, anos de experiência, cargo e cronologia do autor são decididos em `Livros\_CANON\BIO-CANONICA.md`. Leia-o antes de editar qualquer um desses temas.
+> ⚖️ **Cânon ativo (11/12/2026):** bios, anos de experiência, cargo e cronologia do autor são decididos em `Meus Projetos\03-Canon\BIO-CANONICA.md`. Leia-o antes de editar qualquer um desses temas.
 
 > Cole este prompt no início de uma sessão nova.
 > **MODO LEVE — NÃO anexe arquivos gigantes** (causa "Timed out waiting for response headers"
