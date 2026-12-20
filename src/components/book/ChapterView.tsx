@@ -412,48 +412,26 @@ function BlockRenderer({
         </div>
       );
     case "heading":
-      if (isQuestionHeading(block.text)) {
-        if (block.level >= 3) {
-          return (
-            <div id={block.id} className="scroll-mt-24 pt-3">
-              <h3 className="text-[1.02em] font-medium text-muted-foreground">
-                <QuestionNumber text={block.text} />
-                <RichText
-                  text={block.text.replace(/^\d+(?:-\d+)?\.\s+/, "")}
-                  glossary={glossary}
-                  onOpenGlossary={onOpenGlossary}
-                  boldLead={false}
-                />
-              <Badge
-                  variant="outline"
-                  className="ml-2 align-middle text-[9px] font-bold uppercase tracking-wider text-primary border-primary/40"
-                >
-                  PERGUNTA-CHAVE
-                </Badge>
-              </h3>
-              <AnswerBox storageKey={chapterId + "-" + block.id} />
-            </div>
-          );
-        }
+      if (block.level >= 3 && isQuestionHeading(block.text)) {
         return (
-          <h2
-            id={block.id}
-            className="scroll-mt-24 mt-8 border-l-4 border-l-primary bg-primary/5 py-2 pl-3 pr-2 text-[1.28em] font-extrabold tracking-tight first:mt-0"
-          >
-            <QuestionNumber text={block.text} />
-            <RichText
-              text={block.text.replace(/^\d+(?:-\d+)?\.\s+/, "")}
-              glossary={glossary}
-              onOpenGlossary={onOpenGlossary}
-              boldLead={false}
-            />
-            <Badge
-              variant="outline"
-              className="ml-2 align-middle text-[9px] font-bold uppercase tracking-wider text-primary border-primary/40"
-            >
-              PERGUNTA-CHAVE
-            </Badge>
-          </h2>
+          <div id={block.id} className="scroll-mt-24 pt-3">
+            <h3 className="text-[1.02em] font-medium text-muted-foreground">
+              <QuestionNumber text={block.text} />
+              <RichText
+                text={block.text.replace(/^\d+(?:-\d+)?\.\s+/, "")}
+                glossary={glossary}
+                onOpenGlossary={onOpenGlossary}
+                boldLead={false}
+              />
+              <Badge
+                variant="outline"
+                className="ml-2 align-middle text-[9px] font-bold uppercase tracking-wider text-primary border-primary/40"
+              >
+                PERGUNTA-CHAVE
+              </Badge>
+            </h3>
+            <AnswerBox storageKey={chapterId + "-" + block.id} />
+          </div>
         );
       }
       if (block.level >= 3) {
