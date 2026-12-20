@@ -70,7 +70,7 @@ Comecei aos dezesseis anos como office boy interno na Bristol-Myers, levando doc
 
 Em 2013, já na Newell Brands, descobri o Power Query, o Power Pivot, o Power Maps e o Access. Juntei tudo e montei o que considero meu primeiro BI de verdade, com milhões de registros. Não existia IA, não existia tutorial em português, não existia ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Era na raça. Esse trabalho chamou a atenção do VP Latam, e dali nasceu o Business Review — um relatório 360 graus que abastecia a empresa inteira. A estrutura era minha. A parte do insight, da pergunta e da resposta, também.
 
-Meu primeiro livro, [Desvendando o Mundo da Análise de Dados](https://greeneyester-maker.github.io/desvendando-analise-de-dados/), conta os cases da minha última jornada corporativa, na Stanley Black & Decker, onde atuei na implementação de projetos com arquitetura completa: Snowflake, SQL, Power BI, governança e modelo dimensional. Em 2025, saí de lá; em 2026, fiz uma pausa estratégica, passei três meses em Portugal estudando e conhecendo a terra do meu avô e depois disso, voltei ao Brasil. Nas horas vagas, trabalho como escritor independente e vou admitir... eu escrevo com um parceiro que não existia em 2013 — a inteligência artificial —, e a lição que tiro disso é a mesma de sempre: a ferramenta muda, a disciplina de quem usa é que decide o resultado.
+Meu primeiro livro, [Desvendando o Mundo da Análise de Dados](https://greeneyester-maker.github.io/desvendando-analise-de-dados/), conta os cases da minha última jornada corporativa, na Stanley Black & Decker, onde atuei na implementação de projetos com arquitetura completa: Snowflake, SQL, Power BI, governança e modelo dimensional. Em 2025, saí de lá; em 2026, fiz uma pausa estratégica, passei três meses em Portugal estudando e conhecendo a terra do meu avô e, depois disso, voltei ao Brasil. Nas horas vagas, trabalho como escritor independente e vou admitir... eu escrevo com um parceiro que não existia em 2013 — a inteligência artificial —, e a lição que tiro disso é a mesma de sempre: a ferramenta muda, a disciplina de quem usa é que decide o resultado.
 
 ---
 
@@ -233,7 +233,7 @@ O resto deste livro é a aplicação dessas três regras à sua carreira. Se dep
 
 Volte ao anúncio do nosso caso de abertura e leia cada linha como um pedido de socorro. "SQL" é pedido de músculo: alguém que escreva a consulta sem pedir ajuda a cada join. "Modelagem dimensional" é pedido de estrutura: alguém que organize os dados antes de eles virarem gráfico. "Leitura de margem" é pedido de negócio: alguém que saiba o que o número significa no caixa da empresa. "Auditoria de indicadores" é pedido de julgamento: alguém que confira antes de o número virar decisão. E "agentes de IA" é pedido de orquestração: alguém que mande na máquina sem ser mandado por ela.
 
-As cinco linhas não são exageros de RH. São o retrato exato do profissional que sobrou quando a produção ficou de graça — e é por isso que a vaga fica aberta. Cada uma dessas habilidades existe no mercado; o que não existe é gente que as quatro primeiras tenha e a quinta esteja aprendendo. O mercado foi treinado durante anos para formar gente que só entrega tela. A diretoria agora pede gente que entregue o número certificado por trás da tela.
+As cinco linhas não são exageros de RH. São o retrato exato do profissional que sobrou quando a produção ficou de graça — e é por isso que a vaga fica aberta. Cada uma dessas habilidades existe no mercado; o que não existe é gente que tenha as quatro primeiras e esteja aprendendo a quinta. O mercado foi treinado durante anos para formar gente que só entrega tela. A diretoria agora pede gente que entregue o número certificado por trás da tela.
 
 Este livro é o mapa dessas cinco linhas. A barra vertical — SQL, modelagem, definição, qualidade — é o que a máquina pressupõe e não substitui. A barra horizontal — margem, comercial, diretoria, narrativa — é o que a máquina não entende. E a terceira perna, nova, é a orquestração: saber mandar, verificar e travar a saída. Quem montar as três pernas vai reconhecer a própria vaga quando a ler.
 
@@ -302,7 +302,7 @@ Existe uma mesa imaginária onde seis pessoas discutem o futuro do trabalho. Uma
 
 Este capítulo reúne o que essas vozes dizem, na fonte e com data, e o que cada uma significa para quem vive de dados. Você não precisa concordar com nenhuma delas. Precisa saber o que estão pedindo, porque é disso que depende o que o mercado vai exigir de você nos próximos anos.
 
-A leitura termina com uma pergunta desconfortável: se os fundadores estiverem certos, qual é o seu papel num mundo onde pensar ficou barato? A resposta do livro cabe uma linha — auditar, governar, traduzir — e o resto destas páginas explica como.
+A leitura termina com uma pergunta desconfortável: se os fundadores estiverem certos, qual é o seu papel num mundo onde pensar ficou barato? A resposta do livro cabe em uma linha — auditar, governar, traduzir — e o resto destas páginas explica como.
 
 ---
 
@@ -967,8 +967,8 @@ Cole Nussbaumer Knaflic, fundadora do storytelling with data, mantém em 2026 um
 ## Da Minha Trajetória
 **OS TRÊS SLIDES E A PERGUNTA QUE SEMPRE VEM**
 Em 2022, na Stanley Black & Decker, apresentei ao board em três slides. Aprendi cedo que a pergunta que vem depois do número não é "esse número está bonito?". É "de onde veio esse número?".
-Por isso eu não levava um número sem a definição, a fonte e o limite escritos ao lado. Quando a pergunta vinha - e ela sempre vinha -, a resposta estava no próprio slide, e a reunião seguia para a decisão. Quando não estava, a reunião virava uma caça ao dado, e a confiança do grupo ia embora antes da conclusão.
-**Conexão com o capítulo:** confiança não nasce do número certo. Nasce de quem consegue explicar o número - fonte, método e limite - em trinta segundos, sem pedir ajuda a ninguém. E isso a máquina não faz por você.
+Por isso eu não levava um número sem a definição, a fonte e o limite escritos ao lado. Quando a pergunta vinha — e ela sempre vinha —, a resposta estava no próprio slide, e a reunião seguia para a decisão. Quando não estava, a reunião virava uma caça ao dado, e a confiança do grupo ia embora antes da conclusão.
+**Conexão com o capítulo:** confiança não nasce do número certo. Nasce de quem consegue explicar o número — fonte, método e limite — em trinta segundos, sem pedir ajuda a ninguém. E isso a máquina não faz por você.
 ---
 ## IA em Ação — como a máquina acelera esta etapa
 
@@ -978,16 +978,14 @@ Por isso eu não levava um número sem a definição, a fonte e o limite escrito
 - **Limite crítico:** a checagem final é humana. A máquina pode acelerar a dúvida; ela não pode carregar a responsabilidade.
 
 ## Como responderia?
-*Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo? (na seção "A desconfiança nos números nasceu com a IA — ou só ficou mais rápida?")*
-*Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos? (na seção "Como os quatro sinais da alucinação analítica aparecem no dia a dia?")*
+*Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo? (na seção "Como reconhecer uma alucinação analítica antes que ela vire decisão?")*
+*Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos? (na seção "Qual é o protocolo de dez minutos que separa um número confiável de um chute bem-vestido?")*
 *Pergunta para você: Por que "máquina não assina, você assina" muda a sua rotina de trabalho? (na seção "Se a máquina erra com confiança, o que continua sendo só seu?")*
----
-
 ---
 
 ## O que vamos ver no próximo capítulo?
 
-Se confiança é o ativo, o que a destrói em escala é o volume. O Capítulo 8 mostra o BI slop — o lixo analítico com aparência de valor — e a economia da atenção da diretoria: publicar mais não aumenta a sua fatia, dilui ela. Você vai sair de lá com o teste de uma linha que decide o que merece ser lido.
+Se confiança é o ativo, o que a destrói em escala é o volume. O Capítulo 8 mostra o BI slop — o lixo analítico com aparência de valor — e a economia da atenção da diretoria: publicar mais não aumenta a sua fatia, a dilui. Você vai sair de lá com o teste de uma linha que decide o que merece ser lido.
 ## Referências
 [1] Precisely + Drexel University LeBow College of Business. *Data Integrity Trends and Insights — 2025 Outlook*. 09/2024. precisely.com.
 [2] Knaflic, Cole Nussbaumer. "Data storytelling in the age of AI: what humans still do best". storytelling with data, 23/04/2026.
@@ -1006,7 +1004,7 @@ Se confiança é o ativo, o que a destrói em escala é o volume. O Capítulo 8 
 
 Quarenta "insights automáticos" por dia chegam à caixa de um gestor. Ele abre um ou dois. O resto vai para o arquivo — inclusive, um dia, a informação que salvaria o trimestre. Produzir ficou de graça; o que encolheu foi o recurso mais escasso da empresa: a atenção de quem decide.
 
-Este capítulo dá nome ao fenômeno — BI slop, o lixo analítico com aparência de valor — e explica a economia da atenção executiva: publicar mais não aumenta a sua fatia, dilui ela. É a disciplina de saber o que não publicar que passou a valer dinheiro.
+Este capítulo dá nome ao fenômeno — BI slop, o lixo analítico com aparência de valor — e explica a economia da atenção executiva: publicar mais não aumenta a sua fatia, a dilui. É a disciplina de saber o que não publicar que passou a valer dinheiro.
 
 Você vai sair daqui com quatro movimentos para filtrar antes de publicar, um teste de uma linha para decidir o que merece atenção, e a regra de curadoria que separa o sênior do produtor de volume.
 
@@ -1030,7 +1028,7 @@ Ela não chega com cara de lixo. Chega com cara de relatório: gráfico limpo, t
 
 ### Se produzir ficou de graça, o que passou a valer dinheiro?
 
-Durante trinta anos, o gargalo da informação foi produzir. Faltava dado, faltava gente, faltava tempo. Hoje o gargalo virou do avesso: sobra produção e falta **atenção.** A regra é cruel e simples: **cada peça de análise que você publica compete com todas as outras pela mesma atenção.** Publicar muito não aumenta a sua fatia — dilui ela. Quem não entende essa economia continua produzindo mais, para ser lido menos.
+Durante trinta anos, o gargalo da informação foi produzir. Faltava dado, faltava gente, faltava tempo. Hoje o gargalo virou do avesso: sobra produção e falta **atenção.** A regra é cruel e simples: **cada peça de análise que você publica compete com todas as outras pela mesma atenção.** Publicar muito não aumenta a sua fatia — a dilui. Quem não entende essa economia continua produzindo mais, para ser lido menos.
 
 Pense na diretoria. O diretor não tem quarenta minutos para os seus quarenta insights. Ele tem três. E nesses três minutos ele decide o que merece o resto da atenção dele — e, sobretudo, quem merece o resto da atenção dele. E há uma segunda consequência, mais silenciosa. Quando o gestor aprende que a sua caixa de entrada entrega trinta e nove ruídos e um sinal, ele para de abrir a caixa. Não o item: a caixa. O dano não é o relatório ignorado — é o remetente descontado.
 
@@ -1044,7 +1042,7 @@ Jaan Tallinn — investidor que financiou os maiores laboratórios de IA do plan
 
 Some comigo a aritmética. Se a sua equipe publica quarenta peças por dia e o diretor lê três, a taxa de leitura é de 7,5% — e ela não melhora quando você publica mais. Melhora quando você publica três — e são justamente as que ele leria de qualquer forma. O slop não é excesso de produção. É excesso de produção **sem curadoria**, e a diferença entre as duas coisas é o seu salário. O custo do slop, portanto, não é o papel nem o processamento. É o desconto cobrado a cada publicação medíocre: na próxima vez que você tiver algo realmente importante, a porta já estará meio fechada. E porta meio fechada não se abre com mapa bonito — se abre com reputação construída em peças pequenas e confiáveis.
 
-Há um último ingrediente, e ele é contra-intuitivo. A mesma máquina que produz o slop pode auditar o slop. Ela compara relatórios que dizem a mesma coisa, mede o que foi lido, aponta o que se repete. O que ela não pode fazer é decidir o que não publicar. Essa decisão continua sendo sua — e é justamente a que o mercado deixou de achar fácil.
+Há um último ingrediente, e ele é contraintuitivo. A mesma máquina que produz o slop pode auditar o slop. Ela compara relatórios que dizem a mesma coisa, mede o que foi lido, aponta o que se repete. O que ela não pode fazer é decidir o que não publicar. Essa decisão continua sendo sua — e é justamente a que o mercado deixou de achar fácil.
 
 ---
 
@@ -1112,7 +1110,7 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 
 ## IA em Ação — como a máquina acelera esta etapa
 
-- **Rankeamento de achados:** peça ao modelo para ordenar dezenas de achados por impacto estimado — desde que você defina o que "impacto" significa na sua empresa.
+- **Ranqueamento de achados:** peça ao modelo para ordenar dezenas de achados por impacto estimado — desde que você defina o que "impacto" significa na sua empresa.
 - **Resumo em uma tela:** peça a síntese de cinco relatórios em um painel de três itens, com uma recomendação cada.
 - **Detector de redundância:** agentes apontam relatórios que dizem a mesma coisa com palavras diferentes — candidatos naturais a corte.
 - **Limite crítico:** a máquina vai gerar volume com prazer. A curadoria — decidir o que não publicar — continua sendo seu ofício, e é ela que a diretoria está, sem saber, pagando para você fazer.
@@ -1370,7 +1368,7 @@ Você fecha este livro — ou melhor, fecha a tela — e é segunda-feira, nove 
 ---
 ## O que fazer antes de qualquer movimento
 ### Antes do dia 1, o que conferir para o plano não virar mais uma lista?
-Antes de marcar a primeira tarefa, três conferências. A primeira é o inventário honesto: o que a sua equipe entrega hoje, quem consome, e o que aconteceria se parasse. A maior parte das pessoas descobre, nessa hora, que metade do que produz não tem consumidor identificado — e essa metade é o primeiro lugar para cortar, antes de qualquer curso. A segunda conferência é a Medida de sucesso: qual número você vai olhar daqui a noventa dias para saber se funcionou? Sem medida, plano vira boa intenção com data. Com medida, plano vira projeto — e projeto tem dono, prazo e revisão.
+Antes de marcar a primeira tarefa, três conferências. A primeira é o inventário honesto: o que a sua equipe entrega hoje, quem consome, e o que aconteceria se parasse. A maior parte das pessoas descobre, nessa hora, que metade do que produz não tem consumidor identificado — e essa metade é o primeiro lugar para cortar, antes de qualquer curso. A segunda conferência é a medida de sucesso: qual número você vai olhar daqui a noventa dias para saber se funcionou? Sem medida, plano vira boa intenção com data. Com medida, plano vira projeto — e projeto tem dono, prazo e revisão.
 
 A terceira é a pergunta incômoda: se você fizesse apenas um dos três movimentos, qual seria? A resposta certa é quase sempre o Movimento 1 — diagnosticar. Não porque fundação e amplitude não importem, mas porque diagnosticar é o que evita construir o fundamento errado com esforço de herói.
 ---
@@ -1401,7 +1399,7 @@ Nenhuma dessas entregas pede orçamento, ferramenta nova ou aprovação de comit
 ### O que construir nos últimos trinta dias do ciclo?
 - **Uma conversa por semana com outra área.** Comercial, financeiro, supply, gente. Não para pedir dado — para entender o que os mantém acordados. Foi assim que nasceu o Business Review na minha carreira: de conversa, não de sistema.
 - **Um termo de negócio novo por semana**, anotado, usado em reunião até soar natural. Em um trimestre, você fala outra língua.
-- **Um agente interno governado:** escolha UMA tarefa repetitiva sua e monte um fluxo com entrada verificada, saída auditada e trava de segurança. Dentro do perímetro aprovado pela sua empresa. (Capítulo 9.)
+- **Um agente interno governado:** escolha uma tarefa repetitiva sua e monte um fluxo com entrada verificada, saída auditada e trava de segurança. Dentro do perímetro aprovado pela sua empresa. (Capítulo 9.)
 - **Uma Grande Ideia por análise:** a partir de agora, nenhuma entrega sua sai sem a frase que carrega ponto de vista, consequência e ação. (Capítulo 5.)
 
 ---
@@ -1513,7 +1511,7 @@ Leia como bússola, não como sentença. A célula da matriz diz "53% dos anúnc
 
 ## Júnior: o chão ainda é planilha — mas o Python já bate na porta
 
-O anúncio de júnior, em 159 casos analisados, pede na frente: **Excel (50%), Power BI (45%), SQL (42%)**. A metade das vagas de entrada ainda começa pela planilha. Depois vem Python, em **28%** — quase três em cada dez anúncios de JÚNIOR — e aí o mapa contraria a lenda: o júnior de 2026 não entra mais "só no Excel". Formação superior aparece em 57%; pós-graduação, em 4%; inglês, em 17%; machine learning, em 2% — praticamente não existe.
+O anúncio de júnior, em 159 casos analisados, pede na frente: **Excel (50%), Power BI (45%), SQL (42%)**. A metade das vagas de entrada ainda começa pela planilha. Depois vem Python, em **28%** — quase três em cada dez anúncios de júnior — e aí o mapa contraria a lenda: o júnior de 2026 não entra mais "só no Excel". Formação superior aparece em 57%; pós-graduação, em 4%; inglês, em 17%; machine learning, em 2% — praticamente não existe.
 
 ### O que o júnior precisa ter hoje?
 
@@ -1585,11 +1583,11 @@ Faltou justamente o que decide a contratação: o julgamento. Nenhum anúncio es
 
 **O CONVITE QUE NÃO ESTAVA NO PORTAL**
 
- Entrei na Stanley Black & Decker em 2017 como analista de BI. Sete anos ali dentro, três funções — analista sênior, coordenador de inteligência de mercado e, por último, coordenador de BI, Analytics e Data Delivery. Nenhuma das três passou por um portal de vagas. A primeira foi uma contratação direta. A segunda e a terceira foram convites: alguém que já tinha visto meu trabalho abrir a porta antes de existir qualquer anúncio.
+Entrei na Stanley Black & Decker em 2017 como analista de BI. Sete anos ali dentro, três funções — analista sênior, coordenador de inteligência de mercado e, por último, coordenador de BI, Analytics e Data Delivery. Nenhuma das três passou por um portal de vagas. A primeira foi uma contratação direta. A segunda e a terceira foram convites: alguém que já tinha visto meu trabalho abrir a porta antes de existir qualquer anúncio.
 
- A virada mais difícil não foi a técnica. Foi aprender a parar de ser o melhor SQL do time. Quando virei coordenador, continuei sendo um dos mais rápidos na query — e foi justamente esse o erro. Enquanto eu resolvia sozinho, ninguém da equipe aprendia a resolver. Levei um tempo para entender que o cargo tinha mudado de verbo: eu deixei de entregar análise e passei a entregar gente que entrega análise. O SQL não desapareceu — ele mudou de endereço. Passou a servir para eu auditar o que a equipe entregava, não para eu entregar no lugar dela.
+A virada mais difícil não foi a técnica. Foi aprender a parar de ser o melhor SQL do time. Quando virei coordenador, continuei sendo um dos mais rápidos na query — e foi justamente esse o erro. Enquanto eu resolvia sozinho, ninguém da equipe aprendia a resolver. Levei um tempo para entender que o cargo tinha mudado de verbo: eu deixei de entregar análise e passei a entregar gente que entrega análise. O SQL não desapareceu — ele mudou de endereço. Passou a servir para eu auditar o que a equipe entregava, não para eu entregar no lugar dela.
 
- Se eu olhasse hoje a matriz deste capítulo, não me surpreenderia com o número: do sênior para o coordenador, o SQL cai de 62% para 30%. Eu vivo exatamente essa queda. O que o anúncio não escreve — e nenhum escreve — é que o coordenador que continua sendo o melhor SQL do time não subiu de nível. Virou o gargalo do time.
+Se eu olhasse hoje a matriz deste capítulo, não me surpreenderia com o número: do sênior para o coordenador, o SQL cai de 62% para 30%. Eu vivi exatamente essa queda. O que o anúncio não escreve — e nenhum escreve — é que o coordenador que continua sendo o melhor SQL do time não subiu de nível. Virou o gargalo do time.
 **Conexão com o capítulo:** cada degrau que se sobe de verdade começa por um convite que não estava anunciado em lugar nenhum — e a preparação para ele é o que este mapa permite medir.
 
 ---
@@ -1612,7 +1610,7 @@ Faltou justamente o que decide a contratação: o julgamento. Nenhum anúncio es
 O mapa sem prática vira mais um PDF na pasta. O Capítulo Final fecha o arco: quatro passos para tirar este conhecimento do papel, a biblioteca mínima na ordem certa e a frase de uma linha que você assina hoje. É o que sobra quando o livro fecha — e é a única página que ninguém pode escrever no seu lugar.
 
 ## Referências
-[1] Dossiê "Mapa das Exigências — Carreira em Análise de Dados (Brasil)", coleta em 08/12/2026: 1.244 anúncios (LinkedIn 370, Gupy 821, boards Greenhouse 53), 854 classificados nos sete níveis, 601 empresas. Metodologia e base completa em `mapa-carreira-dados/MAPA-CARREIRA-DADOS.md`.
+[1] Dossiê "Mapa das Exigências — Carreira em Análise de Dados (Brasil)", coleta em 08/12/2026: 1.244 anúncios (LinkedIn 370, Gupy 821, boards Greenhouse 53), 854 classificados nos sete níveis, 601 empresas. Metodologia e base completa no dossiê da pesquisa (dez/2026).
 [2] LinkedIn Jobs, busca pública (guest), recorte Brasil, últimos 30 dias, 08/12/2026. https://br.linkedin.com/jobs/search
 [3] Portal de vagas Gupy, busca pública, 08/12/2026. https://portal.gupy.io/job-search
 [4] Boards públicos Greenhouse (QuintoAndar, Gympass, Ebanx, Wildlife Studios), 08/12/2026. https://api.greenhouse.io/v1/boards
@@ -1659,7 +1657,7 @@ A regra que torna isso concreto: nada entra na sua rotina sem um consumidor.
 - **Um protocolo de verificação** sem reunião onde ele roda é teoria.
 - **Uma conversa com outra área** sem pergunta preparada é café.
 
-E a prática tem um inimigo específico, que mora na sua própria cabeça: a sensação de que poderia estar fazendo algo mais avançado. Não podia. O avançado sem fundamento é o que este livro inteiro tentou desesperadamente evitar. A prática do básico bem-feito é o que sobra quando a euforia passa.
+E a prática tem um inimigo específico, que mora na sua própria cabeça: a sensação de que poderia estar fazendo algo mais avançado. Não poderia. O avançado sem fundamento é o que este livro inteiro tentou evitar. A prática do básico bem-feito é o que sobra quando a euforia passa.
 
 ---
 

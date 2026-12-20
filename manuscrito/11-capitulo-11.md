@@ -19,7 +19,7 @@ Você fecha este livro — ou melhor, fecha a tela — e é segunda-feira, nove 
 ---
 ## O que fazer antes de qualquer movimento
 ### Antes do dia 1, o que conferir para o plano não virar mais uma lista?
-Antes de marcar a primeira tarefa, três conferências. A primeira é o inventário honesto: o que a sua equipe entrega hoje, quem consome, e o que aconteceria se parasse. A maior parte das pessoas descobre, nessa hora, que metade do que produz não tem consumidor identificado — e essa metade é o primeiro lugar para cortar, antes de qualquer curso. A segunda conferência é a Medida de sucesso: qual número você vai olhar daqui a noventa dias para saber se funcionou? Sem medida, plano vira boa intenção com data. Com medida, plano vira projeto — e projeto tem dono, prazo e revisão.
+Antes de marcar a primeira tarefa, três conferências. A primeira é o inventário honesto: o que a sua equipe entrega hoje, quem consome, e o que aconteceria se parasse. A maior parte das pessoas descobre, nessa hora, que metade do que produz não tem consumidor identificado — e essa metade é o primeiro lugar para cortar, antes de qualquer curso. A segunda conferência é a medida de sucesso: qual número você vai olhar daqui a noventa dias para saber se funcionou? Sem medida, plano vira boa intenção com data. Com medida, plano vira projeto — e projeto tem dono, prazo e revisão.
 
 A terceira é a pergunta incômoda: se você fizesse apenas um dos três movimentos, qual seria? A resposta certa é quase sempre o Movimento 1 — diagnosticar. Não porque fundação e amplitude não importem, mas porque diagnosticar é o que evita construir o fundamento errado com esforço de herói.
 ---
@@ -50,7 +50,7 @@ Nenhuma dessas entregas pede orçamento, ferramenta nova ou aprovação de comit
 ### O que construir nos últimos trinta dias do ciclo?
 - **Uma conversa por semana com outra área.** Comercial, financeiro, supply, gente. Não para pedir dado — para entender o que os mantém acordados. Foi assim que nasceu o Business Review na minha carreira: de conversa, não de sistema.
 - **Um termo de negócio novo por semana**, anotado, usado em reunião até soar natural. Em um trimestre, você fala outra língua.
-- **Um agente interno governado:** escolha UMA tarefa repetitiva sua e monte um fluxo com entrada verificada, saída auditada e trava de segurança. Dentro do perímetro aprovado pela sua empresa. (Capítulo 9.)
+- **Um agente interno governado:** escolha uma tarefa repetitiva sua e monte um fluxo com entrada verificada, saída auditada e trava de segurança. Dentro do perímetro aprovado pela sua empresa. (Capítulo 9.)
 - **Uma Grande Ideia por análise:** a partir de agora, nenhuma entrega sua sai sem a frase que carrega ponto de vista, consequência e ação. (Capítulo 5.)
 
 ---

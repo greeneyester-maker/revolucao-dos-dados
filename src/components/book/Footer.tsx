@@ -23,7 +23,7 @@ export function Footer() {
           <a
             href={PORTFOLIO_URL}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground transition-colors hover:text-primary"
           >
             Sobre o autor
@@ -32,7 +32,7 @@ export function Footer() {
           <a
             href={LINKEDIN_URL}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             aria-label="LinkedIn de José Cabral"
             title="LinkedIn"
             className="text-muted-foreground transition-colors hover:text-primary"

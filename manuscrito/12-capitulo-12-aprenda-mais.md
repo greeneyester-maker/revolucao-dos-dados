@@ -37,7 +37,7 @@ A regra que torna isso concreto: nada entra na sua rotina sem um consumidor.
 - **Um protocolo de verificação** sem reunião onde ele roda é teoria.
 - **Uma conversa com outra área** sem pergunta preparada é café.
 
-E a prática tem um inimigo específico, que mora na sua própria cabeça: a sensação de que poderia estar fazendo algo mais avançado. Não podia. O avançado sem fundamento é o que este livro inteiro tentou desesperadamente evitar. A prática do básico bem-feito é o que sobra quando a euforia passa.
+E a prática tem um inimigo específico, que mora na sua própria cabeça: a sensação de que poderia estar fazendo algo mais avançado. Não poderia. O avançado sem fundamento é o que este livro inteiro tentou evitar. A prática do básico bem-feito é o que sobra quando a euforia passa.
 
 ---
 

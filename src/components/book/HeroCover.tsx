@@ -1,5 +1,5 @@
 import { RotateCcw, ArrowRight, BookMarked, Clock3, LayoutGrid, Sparkles } from "lucide-react";
-import { ChapterAudioPlayer, EXTRA_AUDIO } from "./ChapterAudioPlayer";
+import { EXTRA_AUDIO } from "./ChapterAudioPlayer";
 import { SimpleAudioPlayer } from "./SimpleAudioPlayer";
 
 /** Ilustração de fundo da capa (public/hero-bg.jpeg), ancorada à direita. */
@@ -104,7 +104,7 @@ export function HeroCover({
             <a
               href="https://greeneyester-maker.github.io/jose-cabral"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="text-sm font-semibold text-muted-foreground underline-offset-4 transition-colors hover:text-primary hover:underline"
             >
               Conheça o autor →

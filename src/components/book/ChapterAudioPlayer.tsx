@@ -20,11 +20,7 @@ interface ChapterAudioEntry {
  * Sem arquivo (ou falha de carregamento): aviso discreto no lugar dos controles.
  */
 
-const BASE = import.meta.env.BASE_URL; // reservado: caminhos dos áudios quando existirem (public/audios)
-void BASE;
-
-// Livro 2: áudios ainda não produzidos. Sem entrada, a pílula do capítulo fica
-// desabilitada sozinha ("Áudio resumo em breve") — basta preencher quando existir.
+const BASE = import.meta.env.BASE_URL;
 /**
  * Áudios de faixa única, fora dos capítulos: a capa (boas-vindas) e o
  * encerramento (seção "Aprenda Mais"). Usados pelo SimpleAudioPlayer.

@@ -16,16 +16,14 @@ import { PixModal } from "@/components/book/PixModal";
 export default function App() {
   const { theme, toggle } = useTheme();
   const [fontSize, setFontSize] = useLocalStorageString<FontSize>("book-font-size", "m");
-  const [readIds, setReadIds] = useLocalStorage<string[]>("book-read", []);
-  const [checked, setChecked] = useLocalStorage<Record<string, boolean>>("book-checklists", {});
+  const [readIds, setReadIds] = useLocalStorage<string[]>("book2-read", []);
+  const [checked, setChecked] = useLocalStorage<Record<string, boolean>>("book2-checklists", {});
   const [collapsed, setCollapsed] = useLocalStorage<boolean>("book-sidebar-collapsed", false);
-  const [lastChapterId, setLastChapterId] = useLocalStorageString<string>("book-last-chapter", "");
+  const [lastChapterId, setLastChapterId] = useLocalStorageString<string>("book2-last-chapter", "");
   const { route, navigate } = useHashRoute();
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [pixOpen, setPixOpen] = useState(false);
-  const [scrollTarget, setScrollTarget] = useState<string | null>(null);
-  const [navNonce, setNavNonce] = useState(0);
   const progress = useScrollProgress();
 
   const chapters = BOOK.chapters;
@@ -77,6 +75,17 @@ export default function App() {
     [setReadIds],
   );
 
+  /** Monta a hash de destino de um capítulo ("" = capa). */
+  const chapterIdOf = useCallback(
+    (chapterId: string) =>
+      chapterId === ""
+        ? "/"
+        : chapterId === "aprenda-mais"
+          ? "/aprenda-mais"
+          : `/capitulo/${chapterId}`,
+    [],
+  );
+
   const resetProgress = useCallback(() => {
     setReadIds([]);
     setChecked({});
@@ -86,49 +95,15 @@ export default function App() {
     resetProgress();
     setLastChapterId("");
     // navega sem marcar o capítulo atual como lido (senão o reset é anulado)
-    setNavNonce((n) => n + 1);
     navigate(chapterIdOf("prefacio"));
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [resetProgress, setLastChapterId, navigate]);
+  }, [resetProgress, setLastChapterId, navigate, chapterIdOf]);
 
   useReadTracker(current?.id ?? "", () => {
     if (current) markRead(current.id);
   });
 
-  // rolagem: topo do capítulo ou trecho buscado
-  // (sem navNonce nas deps: o efeito deve rodar somente quando a ROTA mudar,
-  //  senão o scrollTarget é consumido antes do capítulo alvo renderizar)
+  // rolagem ao topo quando a rota muda
   useEffect(() => {
-    if (scrollTarget) {
-      let cancelled = false;
-      let tries = 0;
-      // o capítulo alvo pode ainda não ter renderizado quando o hash muda;
-      // tenta localizar o elemento por até ~600ms antes de desistir
-      const attempt = () => {
-        if (cancelled) return;
-        const el = document.getElementById(scrollTarget);
-        if (el) {
-          el.scrollIntoView({ behavior: "smooth", block: "start" });
-          el.classList.add("rounded", "ring-2", "ring-primary/40");
-          window.setTimeout(
-            () => el.classList.remove("rounded", "ring-2", "ring-primary/40"),
-            1800,
-          );
-          setScrollTarget(null);
-          return;
-        }
-        if (++tries < 10) {
-          window.setTimeout(attempt, 60);
-        } else {
-          setScrollTarget(null);
-        }
-      };
-      const raf = requestAnimationFrame(attempt);
-      return () => {
-        cancelled = true;
-        cancelAnimationFrame(raf);
-      };
-    }
     window.scrollTo({ top: 0 });
   }, [route.chapterId, route.view]);
 
@@ -151,17 +126,6 @@ export default function App() {
     window.setTimeout(attempt, 80);
   }, []);
 
-  /** Monta a hash de destino de um capítulo ("" = capa). */
-  const chapterIdOf = useCallback(
-    (chapterId: string) =>
-      chapterId === ""
-        ? "/"
-        : chapterId === "aprenda-mais"
-          ? "/aprenda-mais"
-          : `/capitulo/${chapterId}`,
-    [],
-  );
-
   /** Navega; se o destino for a página atual, força o scroll ao topo. */
   const goTo = useCallback(
     (chapterId: string) => {
@@ -177,7 +141,6 @@ export default function App() {
   );
 
   const goHome = useCallback(() => {
-    setNavNonce((n) => n + 1);
     navigate("/");
   }, [navigate]);
 

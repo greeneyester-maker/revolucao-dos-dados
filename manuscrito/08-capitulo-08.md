@@ -8,7 +8,7 @@
 
 Quarenta "insights automáticos" por dia chegam à caixa de um gestor. Ele abre um ou dois. O resto vai para o arquivo — inclusive, um dia, a informação que salvaria o trimestre. Produzir ficou de graça; o que encolheu foi o recurso mais escasso da empresa: a atenção de quem decide.
 
-Este capítulo dá nome ao fenômeno — BI slop, o lixo analítico com aparência de valor — e explica a economia da atenção executiva: publicar mais não aumenta a sua fatia, dilui ela. É a disciplina de saber o que não publicar que passou a valer dinheiro.
+Este capítulo dá nome ao fenômeno — BI slop, o lixo analítico com aparência de valor — e explica a economia da atenção executiva: publicar mais não aumenta a sua fatia, a dilui. É a disciplina de saber o que não publicar que passou a valer dinheiro.
 
 Você vai sair daqui com quatro movimentos para filtrar antes de publicar, um teste de uma linha para decidir o que merece atenção, e a regra de curadoria que separa o sênior do produtor de volume.
 
@@ -33,7 +33,7 @@ Ela não chega com cara de lixo. Chega com cara de relatório: gráfico limpo, t
 
 ### Se produzir ficou de graça, o que passou a valer dinheiro?
 
-Durante trinta anos, o gargalo da informação foi produzir. Faltava dado, faltava gente, faltava tempo. Hoje o gargalo virou do avesso: sobra produção e falta **atenção.** A regra é cruel e simples: **cada peça de análise que você publica compete com todas as outras pela mesma atenção.** Publicar muito não aumenta a sua fatia — dilui ela. Quem não entende essa economia continua produzindo mais, para ser lido menos.
+Durante trinta anos, o gargalo da informação foi produzir. Faltava dado, faltava gente, faltava tempo. Hoje o gargalo virou do avesso: sobra produção e falta **atenção.** A regra é cruel e simples: **cada peça de análise que você publica compete com todas as outras pela mesma atenção.** Publicar muito não aumenta a sua fatia — a dilui. Quem não entende essa economia continua produzindo mais, para ser lido menos.
 
 Pense na diretoria. O diretor não tem quarenta minutos para os seus quarenta insights. Ele tem três. E nesses três minutos ele decide o que merece o resto da atenção dele — e, sobretudo, quem merece o resto da atenção dele. E há uma segunda consequência, mais silenciosa. Quando o gestor aprende que a sua caixa de entrada entrega trinta e nove ruídos e um sinal, ele para de abrir a caixa. Não o item: a caixa. O dano não é o relatório ignorado — é o remetente descontado.
 
@@ -47,7 +47,7 @@ Jaan Tallinn — investidor que financiou os maiores laboratórios de IA do plan
 
 Some comigo a aritmética. Se a sua equipe publica quarenta peças por dia e o diretor lê três, a taxa de leitura é de 7,5% — e ela não melhora quando você publica mais. Melhora quando você publica três — e são justamente as que ele leria de qualquer forma. O slop não é excesso de produção. É excesso de produção **sem curadoria**, e a diferença entre as duas coisas é o seu salário. O custo do slop, portanto, não é o papel nem o processamento. É o desconto cobrado a cada publicação medíocre: na próxima vez que você tiver algo realmente importante, a porta já estará meio fechada. E porta meio fechada não se abre com mapa bonito — se abre com reputação construída em peças pequenas e confiáveis.
 
-Há um último ingrediente, e ele é contra-intuitivo. A mesma máquina que produz o slop pode auditar o slop. Ela compara relatórios que dizem a mesma coisa, mede o que foi lido, aponta o que se repete. O que ela não pode fazer é decidir o que não publicar. Essa decisão continua sendo sua — e é justamente a que o mercado deixou de achar fácil.
+Há um último ingrediente, e ele é contraintuitivo. A mesma máquina que produz o slop pode auditar o slop. Ela compara relatórios que dizem a mesma coisa, mede o que foi lido, aponta o que se repete. O que ela não pode fazer é decidir o que não publicar. Essa decisão continua sendo sua — e é justamente a que o mercado deixou de achar fácil.
 
 ---
 
@@ -115,7 +115,7 @@ A resposta que construímos foi o oposto do volume. Um relatório enxuto — o D
 
 ## IA em Ação — como a máquina acelera esta etapa
 
-- **Rankeamento de achados:** peça ao modelo para ordenar dezenas de achados por impacto estimado — desde que você defina o que "impacto" significa na sua empresa.
+- **Ranqueamento de achados:** peça ao modelo para ordenar dezenas de achados por impacto estimado — desde que você defina o que "impacto" significa na sua empresa.
 - **Resumo em uma tela:** peça a síntese de cinco relatórios em um painel de três itens, com uma recomendação cada.
 - **Detector de redundância:** agentes apontam relatórios que dizem a mesma coisa com palavras diferentes — candidatos naturais a corte.
 - **Limite crítico:** a máquina vai gerar volume com prazer. A curadoria — decidir o que não publicar — continua sendo seu ofício, e é ela que a diretoria está, sem saber, pagando para você fazer.

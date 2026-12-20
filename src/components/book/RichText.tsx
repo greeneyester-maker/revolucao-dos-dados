@@ -1,6 +1,7 @@
+import type { ReactNode } from "react";
 import type { GlossaryEntry } from "@/data/types";
 import { BOOK } from "@/data/bookData";
-import { parseRichText, type CompanyLabel } from "@/lib/richText";
+import { parseRichText, type CompanyLabel, type RichPart } from "@/lib/richText";
 import { GlossaryTerm, CompanyLabelTerm } from "./GlossaryTerm";
 
 interface RichTextProps {
@@ -89,36 +90,35 @@ export function RichText({
   }
 
   const parts = parseRichText(text, glossary, companies);
-  return (
-    <>
-      {parts.map((p, i) =>
-        p.kind === "term" ? (
-          <GlossaryTerm
-            key={`${p.value}-${i}`}
-            display={p.value}
-            entry={p.entry}
-            onOpenGlossary={onOpenGlossary}
-          />
-        ) : p.kind === "company" ? (
-          <CompanyLabelTerm key={`${p.value}-${i}`} display={p.value} label={p.label} />
-        ) : p.kind === "link" ? (
-          <a
-            key={`${p.value}-${i}`}
-            href={p.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold text-primary underline underline-offset-2 hover:opacity-90"
-          >
-            {p.value}
-          </a>
-        ) : p.kind === "bold" ? (
-          <strong key={i} className="font-bold text-foreground">
-            {p.value}
-          </strong>
-        ) : (
-          <span key={i}>{p.value}</span>
-        ),
-      )}
-    </>
-  );
+  const renderParts = (items: RichPart[], prefix = ""): ReactNode =>
+    items.map((p, i) =>
+      p.kind === "term" ? (
+        <GlossaryTerm
+          key={`${prefix}${p.value}-${i}`}
+          display={p.value}
+          entry={p.entry}
+          onOpenGlossary={onOpenGlossary}
+        />
+      ) : p.kind === "company" ? (
+        <CompanyLabelTerm key={`${prefix}${p.value}-${i}`} display={p.value} label={p.label} />
+      ) : p.kind === "link" ? (
+        <a
+          key={`${prefix}${p.value}-${i}`}
+          href={p.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold text-primary underline underline-offset-2 hover:opacity-90"
+        >
+          {p.value}
+        </a>
+      ) : p.kind === "bold" ? (
+        <strong key={`${prefix}b-${i}`} className="font-bold text-foreground">
+          {renderParts(p.children, `${prefix}b-${i}-`)}
+        </strong>
+      ) : (
+        <span key={`${prefix}t-${i}`}>{p.value}</span>
+      ),
+    );
+
+  return <>{renderParts(parts)}</>;
 }

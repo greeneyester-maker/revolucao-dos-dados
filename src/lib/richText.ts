@@ -10,7 +10,7 @@ export type RichPart =
   | { kind: "term"; value: string; entry: GlossaryEntry | null }
   | { kind: "company"; value: string; label: string | null }
   | { kind: "link"; value: string; href: string }
-  | { kind: "bold"; value: string };
+  | { kind: "bold"; children: RichPart[] };
 
 let cachedKey = "";
 let cachedRegex: RegExp | null = null;
@@ -111,7 +111,7 @@ export function parseRichText(
     if (bm.index > consumido) {
       parts.push(...parseRichText(text.slice(consumido, bm.index), glossary, companies));
     }
-    parts.push({ kind: "bold", value: bm[1] });
+    parts.push({ kind: "bold", children: parseRichText(bm[1], glossary, companies) });
     consumido = bm.index + bm[0].length;
   }
   if (consumido > 0) {
@@ -157,7 +157,10 @@ export function parseRichText(
   return parts;
 }
 
-/** Remove as marcas para textos onde tooltips nao se aplicam. */
+/** Remove as marcas e tags internas para textos onde tooltips/HTML nao se aplicam. */
 export function stripTermMarks(text: string) {
-  return text.replace(/[*~]/g, "");
+  return text
+    .replace(/\[([^\]\n]+)\]\((https?:\/\/[^)\s]+)\)/g, "$1")
+    .replace(/<\/?strong>/g, "")
+    .replace(/[*~]/g, "");
 }

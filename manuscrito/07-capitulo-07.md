@@ -61,8 +61,8 @@ Cole Nussbaumer Knaflic, fundadora do storytelling with data, mantém em 2026 um
 ## Da Minha Trajetória
 **OS TRÊS SLIDES E A PERGUNTA QUE SEMPRE VEM**
 Em 2022, na Stanley Black & Decker, apresentei ao board em três slides. Aprendi cedo que a pergunta que vem depois do número não é "esse número está bonito?". É "de onde veio esse número?".
-Por isso eu não levava um número sem a definição, a fonte e o limite escritos ao lado. Quando a pergunta vinha - e ela sempre vinha -, a resposta estava no próprio slide, e a reunião seguia para a decisão. Quando não estava, a reunião virava uma caça ao dado, e a confiança do grupo ia embora antes da conclusão.
-**Conexão com o capítulo:** confiança não nasce do número certo. Nasce de quem consegue explicar o número - fonte, método e limite - em trinta segundos, sem pedir ajuda a ninguém. E isso a máquina não faz por você.
+Por isso eu não levava um número sem a definição, a fonte e o limite escritos ao lado. Quando a pergunta vinha — e ela sempre vinha —, a resposta estava no próprio slide, e a reunião seguia para a decisão. Quando não estava, a reunião virava uma caça ao dado, e a confiança do grupo ia embora antes da conclusão.
+**Conexão com o capítulo:** confiança não nasce do número certo. Nasce de quem consegue explicar o número — fonte, método e limite — em trinta segundos, sem pedir ajuda a ninguém. E isso a máquina não faz por você.
 ---
 ## IA em Ação — como a máquina acelera esta etapa
 
@@ -72,16 +72,14 @@ Por isso eu não levava um número sem a definição, a fonte e o limite escrito
 - **Limite crítico:** a checagem final é humana. A máquina pode acelerar a dúvida; ela não pode carregar a responsabilidade.
 
 ## Como responderia?
-*Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo? (na seção "A desconfiança nos números nasceu com a IA — ou só ficou mais rápida?")*
-*Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos? (na seção "Como os quatro sinais da alucinação analítica aparecem no dia a dia?")*
+*Pergunta para você: O que é alucinação analítica — e por que ela é mais perigosa que o absurdo? (na seção "Como reconhecer uma alucinação analítica antes que ela vire decisão?")*
+*Pergunta para você: Quais são as quatro checagens do protocolo de verificação de dez minutos? (na seção "Qual é o protocolo de dez minutos que separa um número confiável de um chute bem-vestido?")*
 *Pergunta para você: Por que "máquina não assina, você assina" muda a sua rotina de trabalho? (na seção "Se a máquina erra com confiança, o que continua sendo só seu?")*
----
-
 ---
 
 ## O que vamos ver no próximo capítulo?
 
-Se confiança é o ativo, o que a destrói em escala é o volume. O Capítulo 8 mostra o BI slop — o lixo analítico com aparência de valor — e a economia da atenção da diretoria: publicar mais não aumenta a sua fatia, dilui ela. Você vai sair de lá com o teste de uma linha que decide o que merece ser lido.
+Se confiança é o ativo, o que a destrói em escala é o volume. O Capítulo 8 mostra o BI slop — o lixo analítico com aparência de valor — e a economia da atenção da diretoria: publicar mais não aumenta a sua fatia, a dilui. Você vai sair de lá com o teste de uma linha que decide o que merece ser lido.
 ## Referências
 [1] Precisely + Drexel University LeBow College of Business. *Data Integrity Trends and Insights — 2025 Outlook*. 09/2024. precisely.com.
 [2] Knaflic, Cole Nussbaumer. "Data storytelling in the age of AI: what humans still do best". storytelling with data, 23/04/2026.

@@ -26,7 +26,7 @@ Leia como bússola, não como sentença. A célula da matriz diz "53% dos anúnc
 
 ## Júnior: o chão ainda é planilha — mas o Python já bate na porta
 
-O anúncio de júnior, em 159 casos analisados, pede na frente: **Excel (50%), Power BI (45%), SQL (42%)**. A metade das vagas de entrada ainda começa pela planilha. Depois vem Python, em **28%** — quase três em cada dez anúncios de JÚNIOR — e aí o mapa contraria a lenda: o júnior de 2026 não entra mais "só no Excel". Formação superior aparece em 57%; pós-graduação, em 4%; inglês, em 17%; machine learning, em 2% — praticamente não existe.
+O anúncio de júnior, em 159 casos analisados, pede na frente: **Excel (50%), Power BI (45%), SQL (42%)**. A metade das vagas de entrada ainda começa pela planilha. Depois vem Python, em **28%** — quase três em cada dez anúncios de júnior — e aí o mapa contraria a lenda: o júnior de 2026 não entra mais "só no Excel". Formação superior aparece em 57%; pós-graduação, em 4%; inglês, em 17%; machine learning, em 2% — praticamente não existe.
 
 ### O que o júnior precisa ter hoje?
 
@@ -98,11 +98,11 @@ Faltou justamente o que decide a contratação: o julgamento. Nenhum anúncio es
 
 **O CONVITE QUE NÃO ESTAVA NO PORTAL**
 
- Entrei na Stanley Black & Decker em 2017 como analista de BI. Sete anos ali dentro, três funções — analista sênior, coordenador de inteligência de mercado e, por último, coordenador de BI, Analytics e Data Delivery. Nenhuma das três passou por um portal de vagas. A primeira foi uma contratação direta. A segunda e a terceira foram convites: alguém que já tinha visto meu trabalho abrir a porta antes de existir qualquer anúncio.
+Entrei na Stanley Black & Decker em 2017 como analista de BI. Sete anos ali dentro, três funções — analista sênior, coordenador de inteligência de mercado e, por último, coordenador de BI, Analytics e Data Delivery. Nenhuma das três passou por um portal de vagas. A primeira foi uma contratação direta. A segunda e a terceira foram convites: alguém que já tinha visto meu trabalho abrir a porta antes de existir qualquer anúncio.
 
- A virada mais difícil não foi a técnica. Foi aprender a parar de ser o melhor SQL do time. Quando virei coordenador, continuei sendo um dos mais rápidos na query — e foi justamente esse o erro. Enquanto eu resolvia sozinho, ninguém da equipe aprendia a resolver. Levei um tempo para entender que o cargo tinha mudado de verbo: eu deixei de entregar análise e passei a entregar gente que entrega análise. O SQL não desapareceu — ele mudou de endereço. Passou a servir para eu auditar o que a equipe entregava, não para eu entregar no lugar dela.
+A virada mais difícil não foi a técnica. Foi aprender a parar de ser o melhor SQL do time. Quando virei coordenador, continuei sendo um dos mais rápidos na query — e foi justamente esse o erro. Enquanto eu resolvia sozinho, ninguém da equipe aprendia a resolver. Levei um tempo para entender que o cargo tinha mudado de verbo: eu deixei de entregar análise e passei a entregar gente que entrega análise. O SQL não desapareceu — ele mudou de endereço. Passou a servir para eu auditar o que a equipe entregava, não para eu entregar no lugar dela.
 
- Se eu olhasse hoje a matriz deste capítulo, não me surpreenderia com o número: do sênior para o coordenador, o SQL cai de 62% para 30%. Eu vivo exatamente essa queda. O que o anúncio não escreve — e nenhum escreve — é que o coordenador que continua sendo o melhor SQL do time não subiu de nível. Virou o gargalo do time.
+Se eu olhasse hoje a matriz deste capítulo, não me surpreenderia com o número: do sênior para o coordenador, o SQL cai de 62% para 30%. Eu vivi exatamente essa queda. O que o anúncio não escreve — e nenhum escreve — é que o coordenador que continua sendo o melhor SQL do time não subiu de nível. Virou o gargalo do time.
 **Conexão com o capítulo:** cada degrau que se sobe de verdade começa por um convite que não estava anunciado em lugar nenhum — e a preparação para ele é o que este mapa permite medir.
 
 ---
@@ -125,7 +125,7 @@ Faltou justamente o que decide a contratação: o julgamento. Nenhum anúncio es
 O mapa sem prática vira mais um PDF na pasta. O Capítulo Final fecha o arco: quatro passos para tirar este conhecimento do papel, a biblioteca mínima na ordem certa e a frase de uma linha que você assina hoje. É o que sobra quando o livro fecha — e é a única página que ninguém pode escrever no seu lugar.
 
 ## Referências
-[1] Dossiê "Mapa das Exigências — Carreira em Análise de Dados (Brasil)", coleta em 08/12/2026: 1.244 anúncios (LinkedIn 370, Gupy 821, boards Greenhouse 53), 854 classificados nos sete níveis, 601 empresas. Metodologia e base completa em `mapa-carreira-dados/MAPA-CARREIRA-DADOS.md`.
+[1] Dossiê "Mapa das Exigências — Carreira em Análise de Dados (Brasil)", coleta em 08/12/2026: 1.244 anúncios (LinkedIn 370, Gupy 821, boards Greenhouse 53), 854 classificados nos sete níveis, 601 empresas. Metodologia e base completa no dossiê da pesquisa (dez/2026).
 [2] LinkedIn Jobs, busca pública (guest), recorte Brasil, últimos 30 dias, 08/12/2026. https://br.linkedin.com/jobs/search
 [3] Portal de vagas Gupy, busca pública, 08/12/2026. https://portal.gupy.io/job-search
 [4] Boards públicos Greenhouse (QuintoAndar, Gympass, Ebanx, Wildlife Studios), 08/12/2026. https://api.greenhouse.io/v1/boards

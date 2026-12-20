@@ -1,5 +1,6 @@
 import { BOOK } from "@/data/bookData";
 import type { BookBlock, Chapter } from "@/data/types";
+import { stripTermMarks } from "@/lib/richText";
 
 export interface SearchHit {
   chapterId: string;
@@ -55,18 +56,18 @@ export const SEARCH_INDEX: IndexEntry[] = (() => {
       chapterLabel: ch.label,
       blockId: ch.id,
       kind: "chapter",
-      title: ch.title,
-      text: `${ch.title} ${ch.tagline ?? ""}`,
+      title: stripTermMarks(ch.title),
+      text: stripTermMarks(`${ch.title} ${ch.tagline ?? ""}`),
     });
     for (const bl of ch.blocks) {
-      const text = blockTexts(bl).join(" \u2014 ");
+      const text = stripTermMarks(blockTexts(bl).join(" \u2014 "));
       if (!text.trim()) continue;
       entries.push({
         chapterId: ch.id,
         chapterLabel: ch.label,
         blockId: bl.id,
         kind: bl.type === "box" ? "box" : bl.type === "list" ? "list" : bl.type,
-        title: blockTitle(ch, bl),
+        title: stripTermMarks(blockTitle(ch, bl)),
         text,
       });
     }

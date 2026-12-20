@@ -8,7 +8,7 @@ Existe uma mesa imaginária onde seis pessoas discutem o futuro do trabalho. Uma
 
 Este capítulo reúne o que essas vozes dizem, na fonte e com data, e o que cada uma significa para quem vive de dados. Você não precisa concordar com nenhuma delas. Precisa saber o que estão pedindo, porque é disso que depende o que o mercado vai exigir de você nos próximos anos.
 
-A leitura termina com uma pergunta desconfortável: se os fundadores estiverem certos, qual é o seu papel num mundo onde pensar ficou barato? A resposta do livro cabe uma linha — auditar, governar, traduzir — e o resto destas páginas explica como.
+A leitura termina com uma pergunta desconfortável: se os fundadores estiverem certos, qual é o seu papel num mundo onde pensar ficou barato? A resposta do livro cabe em uma linha — auditar, governar, traduzir — e o resto destas páginas explica como.
 
 ---
 

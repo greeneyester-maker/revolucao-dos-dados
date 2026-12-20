@@ -149,7 +149,7 @@ export function Header({
         <a
           href={PORTFOLIO_URL}
           target="_blank"
-          rel="noreferrer"
+          rel="noopener noreferrer"
           className={cn(buttonVariants({ variant: "outline", size: "sm" }), "hidden lg:inline-flex")}
         >
           Sobre o autor
@@ -158,7 +158,7 @@ export function Header({
         <a
           href={LINKEDIN_URL}
           target="_blank"
-          rel="noreferrer"
+          rel="noopener noreferrer"
           aria-label="LinkedIn de José Cabral"
           title="LinkedIn"
           className={cn(
