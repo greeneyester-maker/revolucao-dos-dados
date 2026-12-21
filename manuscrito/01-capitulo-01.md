@@ -6,14 +6,11 @@
 
 ---
 
-Antes de qualquer ferramenta, um retrato. Empresas brasileiras enxugam o time de relatórios pela manhã e publicam uma vaga de analista sênior à tarde. A mesma frase aparece nos dois comunicados: inteligência artificial. Se você trabalha com dados, essa contradição chega à sua mesa por três caminhos — o RH da sua empresa, o grupo do seu time e a sua própria cabeça, às três da manhã.
+Antes de discutir qualquer ferramenta, vale olhar para o que está acontecendo na rua. Tem empresa brasileira enxugando o time de relatórios pela manhã e publicando uma vaga de analista sênior à tarde. Nos dois comunicados aparece a mesma justificativa: inteligência artificial. Para quem trabalha com dados, essa contradição bate na porta por três lados ao mesmo tempo: no comunicado do RH, no grupo de WhatsApp do time e na sua própria cabeça, de madrugada.
 
-Este capítulo não vai falar de prompt nem de agente. Ele vai colocar os números na mesa: o que o Fórum Econômico Mundial projeta, o que a Challenger registrou sobre os cortes, o que a Stanford enxergou nos empregos de quem está começando. Nenhum desses números fala de você em particular — mas o desenho que eles formam juntos é o mapa onde a sua carreira vai acontecer.
+Aqui ainda não vamos falar de prompt nem de agente. Primeiro precisamos colocar os números reais na mesa: o que o Fórum Econômico Mundial projeta, o que a Challenger registrou sobre os cortes e o que Stanford encontrou nos empregos de quem está começando. Nenhum desses estudos fala de você pelo nome, claro, mas juntos eles desenham o mapa onde a sua carreira vai se mover nos próximos anos.
 
-Ao final destas páginas você terá três coisas: a prova de que o paradoxo é real e não é impressão sua, a explicação de por que falta gente e sobra gente ao mesmo tempo, e a primeira pista do que fazer com isso — que o resto do livro desenvolve, um capítulo de cada vez.
-
----
-
+A ideia até o fim deste capítulo é simples: mostrar com fatos que esse paradoxo existe mesmo, explicar por que sobra gente e falta gente na mesma semana e apontar a primeira pista prática do que fazer com isso.
 
 ---
 
@@ -21,11 +18,11 @@ Ao final destas páginas você terá três coisas: a prova de que o paradoxo é 
 
 ### Se falta gente, por que a vaga não é preenchida?
 
-Esta é uma cena composta — montada a partir do que vejo no mercado brasileiro, com nomes e números trocados. Em agosto de 2026, uma operação de varejo em São Paulo enxugou doze pessoas do time de relatórios. O comunicado interno trazia a justificativa da moda: "reestruturação orientada por inteligência artificial". Duas semanas depois, o mesmo departamento de RH publicou uma vaga de analista de dados sênior. O anúncio pedia SQL, modelagem dimensional, leitura de margem e — a gota de ironia — "experiência em auditoria de indicadores e construção de agentes de IA".
+Imagine uma cena que resume bem o que tenho visto no mercado brasileiro (os nomes e números são compostos, mas a situação se repete toda semana). Em agosto de 2026, uma operação de varejo em São Paulo enxugou doze pessoas do time de relatórios. O comunicado interno veio com a justificativa da moda: "reestruturação orientada por inteligência artificial". Duas semanas depois, o mesmo RH abriu uma vaga para analista de dados sênior. O anúncio pedia SQL, modelagem dimensional, leitura de margem e, para completar a ironia, "experiência em auditoria de indicadores e construção de agentes de IA".
 
-A vaga ficou aberta noventa dias. Ninguém foi contratado. E não foi por falta de candidatos: a vaga pedia, numa só linha, duas coisas que raramente vêm juntas. Quem sabe escrever a query e montar o modelo dimensional não necessariamente sabe auditar o número antes de ele virar decisão. E quem sabe auditar, em geral, não monta o modelo. A diretoria aprendeu a pedir os dois na mesma frase; o mercado de trabalho ainda não aprendeu a entregar os dois na mesma pessoa.
+A vaga ficou aberta por noventa dias sem fechar. E o motivo passou longe da falta de candidatos. O anúncio juntava, numa única linha, duas habilidades que quase nunca moram na mesma pessoa: quem sabe escrever a query e estruturar o modelo dimensional nem sempre sabe auditar o número antes de ele virar decisão; e quem sabe auditar, na maioria das vezes, não bota a mão no modelo. A diretoria aprendeu rápido a pedir as duas coisas juntas, mas o mercado de trabalho ainda está correndo atrás para formar esse profissional.
 
-E é justamente por isso que começamos por aqui. Antes de falar de ferramenta, de agente, de prompt, de carreira, precisamos enxergar com clareza o que está acontecendo no mercado brasileiro em 2026. Não a versão dramaticamente resumida das redes sociais. A versão com números.
+Por isso começamos por aqui. Antes de falar de agente, de prompt ou de plano de carreira, precisamos enxergar o mercado brasileiro de 2026 sem o drama exagerado das redes sociais. Vamos olhar os números.
 
 ---
 
@@ -33,15 +30,15 @@ E é justamente por isso que começamos por aqui. Antes de falar de ferramenta, 
 
 ### O que os dados mostram que a manchete não conta?
 
-Comecemos pelo mundo, porque o Brasil não é uma ilha: o Fórum Econômico Mundial, no relatório *Future of Jobs 2025* — uma pesquisa com mais de mil empregadores globais, representando 14 milhões de trabalhadores —, projetou que até 2030 serão criados **170 milhões de empregos** e deslocados **92 milhões**, num saldo positivo de 78 milhões. Ao mesmo tempo, **39% das competências** existentes serão transformadas ou ficarão obsoletas. Ou seja: a roda não para — ela muda de eixo.
+Vale começar pelo cenário global, porque o Brasil sente os mesmos ventos. O Fórum Econômico Mundial, no relatório *Future of Jobs 2025* (uma pesquisa com mais de mil empregadores globais, representando 14 milhões de trabalhadores), projetou que até 2030 serão criados **170 milhões de empregos** e deslocados **92 milhões**, deixando um saldo positivo de 78 milhões. No mesmo período, **39% das competências** atuais vão mudar ou perder validade. A roda continua girando, mas o eixo mudou de lugar.
 
-Nos Estados Unidos, uma das trackers mais antigas do mercado de trabalho, a Challenger, Gray & Christmas, publicou em 5 de novembro de 2026, no relatório de outubro, um dado que a manchete não conta: os cortes anunciados no ano caíram 44% em relação ao ano anterior — mas o **setor de tecnologia lidera todos os cortes**, com 171.501 vagas eliminadas e um aumento de 21% sobre o mesmo período do ano passado. E a inteligência artificial? Foi citada formalmente em 121.401 comunicados de corte — cerca de um em cada cinco. Vale, porém, a verdade inteira: em 2026, as condições de mercado e da economia (130.531 cortes) passaram à frente da IA como principal motivo declarado.
+Nos Estados Unidos, uma das monitorias mais antigas do mercado de trabalho, a Challenger, Gray & Christmas, publicou em 5 de novembro de 2026 (no relatório de outubro) um recorte que quase nenhuma manchete destacou: no acumulado do ano, os cortes anunciados caíram 44% em relação ao ano anterior, mas o **setor de tecnologia lidera todos os cortes**, com 171.501 vagas eliminadas, um salto de 21% sobre o mesmo período do ano passado. A inteligência artificial foi citada formalmente em 121.401 comunicados de corte, cerca de um em cada cinco. Ainda assim, vale olhar o quadro inteiro: em 2026, as condições de mercado e da economia (130.531 cortes) passaram à frente da IA como principal motivo declarado.
 
-Agora a evidência mais desconfortável. Pesquisadores do Laboratório de Economia Digital de Stanford — Erik Brynjolfsson, Bharat Chandar e Ruyu Chen — mostraram, no estudo *Canaries in the Coal Mine?* (2025, atualizado em 2026), que nas ocupações mais expostas à IA o emprego caiu 13% em termos relativos, já descontado o efeito de cada empresa. E o dado específico: o emprego de **desenvolvedores de 22 a 25 anos caiu quase 20%** desde o pico de final de 2022 — o lançamento do ChatGPT. Em ocupações pouco expostas, como auxiliares de saúde, os mais jovens estão crescendo.
+Agora vem o dado mais desconfortável. Pesquisadores do Laboratório de Economia Digital de Stanford — Erik Brynjolfsson, Bharat Chandar e Ruyu Chen — mostraram no estudo *Canaries in the Coal Mine?* (2025, atualizado em 2026) que, nas ocupações mais expostas à IA, o emprego caiu 13% em termos relativos, mesmo descontando o efeito específico de cada empresa. O recorte mais duro está na porta de entrada: o emprego de **desenvolvedores de 22 a 25 anos caiu quase 20%** desde o pico do fim de 2022, quando o ChatGPT foi lançado. Enquanto isso, em ocupações pouco expostas, como auxiliares de saúde, o emprego dos mais jovens segue crescendo.
 
-Tradução honesta desses três números: o golpe, nos dados dos Estados Unidos, não é difuso: ele bate mais forte em quem está começando — e, na nossa leitura do mercado brasileiro, também em quem faz tarefa repetitiva.
+Lendo esses três dados juntos sem floreio, fica claro que o impacto nos Estados Unidos atinge com mais força quem está começando. E, olhando o que acontece no Brasil, o mesmo aperto bate primeiro em quem passa a semana executando tarefa repetitiva.
 
-Há um detalhe de método que importa mais que os números. O relatório da Challenger conta cortes **anunciados**, não pessoas demitidas: a mesma empresa pode anunciar duas vezes o mesmo corte, e cortes pequenos nunca entram na conta. O saldo do Fórum Econômico Mundial é líquido — 78 milhões positivos — e esconde a troca: quem perde o emprego de relatório não é a mesma pessoa que assume o emprego de governança de dados. Média consola; distribuição decide.
+Um cuidado de método ajuda a não cair em leitura apressada. A Challenger mede cortes **anunciados**, e não demissões individuais efetivadas: uma empresa pode anunciar o mesmo plano em etapas, enquanto cortes pequenos ficam fora da estatística. Da mesma forma, o saldo líquido de 78 milhões do Fórum Econômico Mundial esconde a troca de cadeiras, porque quem sai de uma área de relatórios raramente é a mesma pessoa que entra na vaga de governança de dados. A média acalma o noticiário, mas quem decide a sua vida é a distribuição.
 
 ---
 
@@ -49,15 +46,15 @@ Há um detalhe de método que importa mais que os números. O relatório da Chal
 
 ### Se o Brasil tem déficit de profissionais, por que tanta gente está saindo?
 
-Agora a parte que dói — e que é a sua melhor notícia, você vai entender por quê. Uma pesquisa da Ford em parceria com o Datafolha, divulgada em 2026, mostrou que **98% das médias e grandes empresas brasileiras têm dificuldade para encontrar profissionais de tecnologia qualificados**. Não é "falta emprego": é falta de gente com o perfil certo. Algumas vagas chegam a levar noventa dias para ser preenchidas — como a do nosso caso de abertura.
+Aqui entra a parte que dói no curto prazo e, ao mesmo tempo, abre espaço para quem se mexer. Uma pesquisa da Ford em parceria com o Datafolha, divulgada em 2026, mostrou que **98% das médias e grandes empresas brasileiras têm dificuldade para encontrar profissionais de tecnologia qualificados**. O gargalo atual tem menos a ver com falta de vaga e muito mais com falta de gente no perfil que as empresas passaram a cobrar. Por isso tantas vagas levam até noventa dias para fechar, exatamente como no caso que abriu o capítulo.
 
-Levantamentos de 2025 e 2026 mostram o mesmo fenômeno por outros ângulos: 79% dos CTOs brasileiros relatam dificuldade de contratar ou reter, e 54% citam a falta de profissionais capacitados como a principal barreira para adotar IA; o país acumulou um déficit de aproximadamente **530 mil profissionais de tecnologia** entre 2021 e 2025 (Brasscom e Google for Startups). E um retrato do fosso de adoção: 27,2% dos profissionais brasileiros usam IA diariamente — enquanto 10,5% nunca usaram (Catho).
+Outros levantamentos de 2025 e 2026 apontam na mesma direção: 79% dos CTOs brasileiros relatam dificuldade para contratar ou reter, e 54% citam a falta de profissionais capacitados como a maior barreira para adotar IA. Entre 2021 e 2025, o país acumulou um déficit estimado em **530 mil profissionais de tecnologia** (Brasscom e Google for Startups). Ao mesmo tempo, uma pesquisa da Catho expõe o fosso no uso prático: 27,2% dos profissionais brasileiros já usam IA todos os dias, enquanto 10,5% ainda nunca usaram.
 
-E enquanto falta gente, o mercado paga mais: globalmente, quem tem habilidades de IA ganha um prêmio salarial sobre o resto do mercado — o número exato e a fonte estão no capítulo 10. No Brasil, as vagas com menção a inteligência artificial cresceram **110,7% em um ano** (de cerca de 7,1 mil para quase 15 mil), segundo a Gupy.
+Enquanto falta gente preparada, o mercado remunera melhor quem entrega esse perfil. Globalmente, profissionais com habilidades de IA recebem um prêmio salarial relevante sobre a média (o número exato e a fonte detalhada aparecem no Capítulo 10). No Brasil, segundo a Gupy, as vagas que mencionam inteligência artificial cresceram **110,7% em um ano**, saltando de cerca de 7,1 mil para quase 15 mil.
 
-Some tudo e você tem o paradoxo na mesa: **gente sobrando de um lado, vazio do outro.** Não é contradição — é troca de perfil. O trabalho repetitivo está sendo absorvido pela máquina; o trabalho que exige julgamento está escasso — e por isso, caro.
+Juntando as peças, o paradoxo fica bem visível: sobra gente de um lado e falta gente do outro. Isso acontece porque o perfil exigido mudou rápido. A rotina repetitiva está migrando para a máquina, enquanto o trabalho que pede julgamento continua escasso e bem pago.
 
-O fosso da Catho merece uma leitura própria. Quando 27,2% usam IA todo dia e 10,5% nunca usaram, o país não está dividido entre "quem sabe" e "quem não sabe" — está dividido entre quem já incorporou a máquina à rotina e quem ainda vai decidir se incorpora. A distância entre os dois grupos não é de técnica: é de hábito. E hábito, diferente de curva de aprendizado, não se compra com um curso de duas horas.
+O número da Catho merece atenção especial. Quando 27,2% já colocaram a IA na rotina diária e 10,5% sequer abriram a ferramenta, o mercado brasileiro se divide menos por domínio técnico e mais por hábito de trabalho. Técnica a gente aprende num fim de semana; hábito só se constrói usando de verdade, dia após dia.
 
 ---
 
@@ -65,13 +62,13 @@ O fosso da Catho merece uma leitura própria. Quando 27,2% usam IA todo dia e 10
 
 ### Se a IA faz o meu trabalho, o que exatamente sobra para mim?
 
-Tem uma confusão que precisa ser desfeita com cuidado: achar que "a IA faz meu trabalho". Ela não faz. Ela faz **tarefas** do seu trabalho. O Índice Econômico da Anthropic, que analisa como as pessoas usam a IA no trabalho, mostrou algo revelador: 57% dos usos são *aumentativos* — a pessoa iterando com a máquina, decidindo, corrigindo — contra 43% *automatizados*, onde a máquina resolve sozinha. E apenas 4% das ocupações têm mais de três quartos de suas tarefas feitas por IA.
+Vale desfazer uma confusão muito comum: a ideia de que "a IA faz o meu trabalho". Na prática, ela absorve **tarefas** dentro do seu trabalho. O Índice Econômico da Anthropic, que mede como as pessoas realmente usam a IA no dia a dia profissional, encontrou um dado revelador: 57% dos usos são *aumentativos* (a pessoa iterando com a máquina, ajustando, conferindo e decidindo) contra 43% *automatizados*, em que a máquina resolve sozinha. Além disso, apenas 4% das ocupações têm mais de três quartos das suas tarefas executadas por IA.
 
-Ou seja: a IA entrou pela porta dos fundos, tarefa por tarefa, não pelo portão principal, cargo por cargo. Quem mapeia as próprias tarefas e sabe quais delegar está ganhando tempo e importância. Quem espera o cargo inteiro mudar de uma vez, chega atrasado.
+A IA entrou pela porta dos fundos, tarefa por tarefa, e não derrubando cargos inteiros de uma vez. Quem mapeia a própria semana e decide o que delegar ganha fôlego e relevância. Quem fica esperando o cargo mudar no organograma acaba reagindo tarde demais.
 
-Há um último número para carregar no bolso. Um estudo do MIT (iniciativa NANDA), de agosto de 2025, concluiu que cerca de 95% dos pilotos corporativos de IA generativa **não entregam retorno mensurável** — e a causa principal não é o modelo, é integração, fluxo e dados. Em outras palavras: onde a máquina falha, sobra trabalho humano. Esse trabalho tem nome, e você vai conhecê-lo capítulo por capítulo.
+Guarde também um último número importante. Um estudo do MIT (iniciativa NANDA), publicado em agosto de 2025, apontou que cerca de 95% dos pilotos corporativos de IA generativa **não entregam retorno mensurável**. E o principal motivo quase nunca está no modelo em si, mas em integração, fluxo de trabalho e qualidade dos dados.
 
-O dado do MIT é o mais otimista do capítulo, e muita gente lê ao contrário. Se 95% dos pilotos não entregam retorno, a conclusão apressada é "então a IA é bolha". A conclusão correta é outra: a IA é fácil de ligar e difícil de fazer render — e a parte difícil é exatamente a que depende de gente que entende de dados, de processo e de métrica. Pilotos falham por integração, fluxo e dado. Os três são o seu ofício.
+Muita gente lê esse dado do MIT correndo e conclui que a IA é só bolha. A leitura mais útil é outra: ligar uma ferramenta de IA hoje é fácil; fazer ela gerar resultado no caixa da empresa é difícil. E justamente a parte difícil depende de gente que conhece dados, processo e métrica de negócio. Integração, fluxo e dado formam a base do nosso ofício.
 
 ---
 
@@ -79,48 +76,48 @@ O dado do MIT é o mais otimista do capítulo, e muita gente lê ao contrário. 
 
 ### Se os dados são tão claros, por que tanta gente se sente perdida?
 
-Os números acima são públicos, verificáveis e estão na mesa desde 2025. Ainda assim, a sensação generalizada é de nevoeiro — e há três razões para isso, nenhuma delas técnica.
+Os números que vimos até aqui são públicos e verificáveis desde 2025. Mesmo assim, quase todo mundo no mercado sente que está dirigindo na neblina. Três motivos explicam essa sensação.
 
-A primeira é que os dados medem o passado com defasagem. O relatório da Challenger é publicado semanas depois dos anúncios; o estudo de Stanford compara 2022 a 2026; a pesquisa da Ford é de abril. Quem está vivendo a transição agora está sempre olhando o retrovisor de quem já passou por ela.
+Primeiro, os dados sempre chegam com atraso. A Challenger publica o relatório semanas depois dos anúncios; Stanford compara o período de 2022 a 2026; a pesquisa da Ford saiu em abril. Quem está no meio da mudança acaba olhando o retrovisor de quem passou por ela antes.
 
-A segunda é que a média esconde a sua cadeira. O saldo positivo de 78 milhões do Fórum Econômico Mundial não chega no formato de "a sua vaga continua existindo". Ele chega como "existirão outras vagas, em outras empresas, com outras exigências". Ninguém é pago com média.
+Segundo, a média esconde a realidade da sua cadeira. O saldo positivo de 78 milhões de vagas do Fórum Econômico Mundial não garante que a sua função atual vai continuar igual. Ele apenas indica que surgirão outras vagas, em outras empresas, cobrando outro conjunto de habilidades. E ninguém paga as contas com média estatística.
 
-A terceira é a mais incômoda — e é onde este capítulo quer chegar: a vaga que sobrou exige as duas coisas. A mesma oportunidade que paga mais pede, no mesmo anúncio, a técnica que a máquina agora ajuda a escrever e o julgamento que a máquina não tem. É por isso que o paradoxo deste capítulo não é um enigma de mercado — é um espelho. A pergunta que ele faz não é "onde estão as vagas?", mas "qual das duas metades da vaga você já tem, e qual está construindo?"
+Terceiro, a vaga que ficou de pé agora cobra as duas pontas ao mesmo tempo. O mesmo anúncio que paga melhor pede a base técnica que a máquina ajuda a acelerar e o julgamento de negócio que a máquina ainda não tem. Olhando por esse ângulo, o paradoxo do mercado vira um espelho prático: qual dessas duas metades você já domina hoje, e qual precisa construir?
 
-E a conta fecha simples: a metade que a máquina escreve você terá de graça, cada vez mais rápido. A metade que a máquina não escreve — auditar, definir, decidir, explicar — é a que está com déficit de 530 mil pessoas no Brasil. É nessa metade que o resto deste livro vai trabalhar.
+A metade que a máquina escreve vai ficar cada vez mais barata e acessível. Já a metade que ela não resolve sozinha — auditar, definir, decidir e explicar — é justamente onde está o déficit de 530 mil profissionais no Brasil. É nessa metade que vamos concentrar o resto deste livro.
 
 ---
 
-Se você quiser usar esses números a seu favor, três regras de leitura resolvem a maior parte do nevoeiro. A primeira: prefira o dado à manchete — o relatório da Challenger e o estudo de Stanford dizem coisas muito diferentes do que os títulos dizem, e a diferença quase sempre está no parágrafo de metodologia. A segunda: olhe a distribuição, não a média — pergunte "o que aconteceu com quem tem o meu perfil?", nunca "o que aconteceu no mercado?". A terceira, e mais importante: meça a sua cadeira, não o país — duas planilhas com a sua realidade valem mais que dez relatórios com a realidade dos outros.
+Para não se perder no barulho diário de notícias, três filtros simples já limpam quase toda a neblina. Prefira sempre o dado original à manchete, porque a diferença entre o pânico e a realidade quase sempre mora no parágrafo de metodologia. Olhe para o recorte do seu perfil em vez da média geral do mercado. E, acima de tudo, meça a sua própria cadeira: duas planilhas honestas sobre a sua rotina valem mais do que dez relatórios genéricos sobre outros setores.
 
-O resto deste livro é a aplicação dessas três regras à sua carreira. Se depois dele você conseguir olhar uma manchete sobre demissões em IA e responder, em uma frase, o que ela significa para a sua mesa — e o que fazer na segunda-feira —, ele cumpriu o papel.
+O resto do livro aplica exatamente esses filtros à sua carreira. Se, ao terminar a leitura, você conseguir olhar uma manchete sobre cortes por IA e traduzir com calma o que aquilo muda na sua mesa na segunda-feira, o objetivo terá sido cumprido.
 
 ## A anatomia da vaga que ninguém preenche
 
 ### O que a diretoria está pedindo quando exige "as duas coisas"?
 
-Volte ao anúncio do nosso caso de abertura e leia cada linha como um pedido de socorro. "SQL" é pedido de músculo: alguém que escreva a consulta sem pedir ajuda a cada join. "Modelagem dimensional" é pedido de estrutura: alguém que organize os dados antes de eles virarem gráfico. "Leitura de margem" é pedido de negócio: alguém que saiba o que o número significa no caixa da empresa. "Auditoria de indicadores" é pedido de julgamento: alguém que confira antes de o número virar decisão. E "agentes de IA" é pedido de orquestração: alguém que mande na máquina sem ser mandado por ela.
+Volte àquele anúncio da abertura e leia cada requisito como um pedido real de ajuda da área. Quando a vaga pede "SQL", quer alguém com autonomia para consultar os dados sem travar a cada join. Quando pede "modelagem dimensional", quer estrutura limpa antes de qualquer gráfico aparecer. "Leitura de margem" significa entender como o número conversa com o caixa da empresa. "Auditoria de indicadores" significa conferir antes de o número virar decisão. E "agentes de IA" significa saber conduzir a máquina com critério, em vez de apenas aceitar o que ela cospe na tela.
 
-As cinco linhas não são exageros de RH. São o retrato exato do profissional que sobrou quando a produção ficou de graça — e é por isso que a vaga fica aberta. Cada uma dessas habilidades existe no mercado; o que não existe é gente que tenha as quatro primeiras e esteja aprendendo a quinta. O mercado foi treinado durante anos para formar gente que só entrega tela. A diretoria agora pede gente que entregue o número certificado por trás da tela.
+Essas cinco linhas passam longe de exagero do RH. Elas descrevem o profissional que ganhou peso quando montar tela ficou barato. Cada habilidade existe separada no mercado; o que falta é gente que reúna as quatro primeiras e já esteja construindo a quinta. Durante anos, as empresas treinaram analistas para entregar telas. Agora, a diretoria quer quem responda pelo número certificado por trás delas.
 
-Este livro é o mapa dessas cinco linhas. A barra vertical — SQL, modelagem, definição, qualidade — é o que a máquina pressupõe e não substitui. A barra horizontal — margem, comercial, diretoria, narrativa — é o que a máquina não entende. E a terceira perna, nova, é a orquestração: saber mandar, verificar e travar a saída. Quem montar as três pernas vai reconhecer a própria vaga quando a ler.
+Este livro segue essa exata arquitetura. A barra vertical (SQL, modelagem, definição e qualidade) sustenta o que a máquina pressupõe. A barra horizontal (margem, comercial, diretoria e narrativa) cobre o que a máquina não compreende. E a terceira perna é a orquestração: saber mandar, conferir e travar o que sai do modelo. Quem equilibra esses três pilares passa a reconhecer o próprio perfil quando abre uma vaga sênior.
 
 ## Da Minha Trajetória
 
 **O QUE A "RAÇA" CONSTRUIU**
 
-Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia tutorial em português, não existia ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Tudo na raça. Hoje, a máquina escreve a query em segundos — e a tentação de entregar o resultado sem olhar o que ela fez é real, para mim e para qualquer um. O atalho é cômodo, mas não exercita o músculo que a raça exercitava: saber onde o número pode estar errado. Esse músculo não se terceiriza.
+Em 2013, quando montei meu primeiro BI de verdade, não existia IA, quase não havia tutorial em português e ninguém explicava em dez minutos o que eu levava semanas para destravar. Foi tudo na raça. Hoje a máquina escreve a query em segundos, e a tentação de copiar o resultado e seguir adiante é real para qualquer um. O problema desse atalho é que ele deixa parado o músculo mais importante que a raça treinava: perceber onde o número pode estar furado. Esse senso crítico continua sendo só seu.
 
-**Conexão com o capítulo:** velocidade sem fundação não é adaptação — é sorte com prazo de validade. A barra vertical vem antes da barra horizontal. Sempre.
+**Conexão com o capítulo:** velocidade sem base técnica é só sorte com prazo curto. A barra vertical sempre vem antes da barra horizontal.
 
 ---
 
 ## IA em Ação — como a máquina acelera esta etapa
 
-- **Varredura de mercado:** peça ao modelo o resumo dos relatórios do mês (Challenger, WEF, Gartner) em cinco linhas — o que mudou, o que repete, o que é ruído. Confira cada número na fonte antes de citar.
-- **Monitor de vagas:** monte um agente para rastrear os anúncios da sua região e sinalizar quando uma competência nova aparece em três ou mais vagas. É assim que você vê o perfil mudando antes de ser demitido.
-- **Síntese de relatório longo:** peça "os cinco números que importam" de um relatório de cem páginas. Use os cinco — e confira um deles na fonte antes de levar para a reunião.
-- **Limite crítico:** a IA lê o que foi escrito, não o que foi vivido. Ela não sabe que a sua fábrica parou, que o seu diretor mudou, que a sua região tem comportamento diferente. Contexto continua sendo conversa humana.
+- **Varredura de mercado:** peça ao modelo um resumo curto dos relatórios do mês (Challenger, WEF, Gartner) separando o que mudou do que é repetição, e confira cada dado na fonte antes de levar para frente.
+- **Monitor de vagas:** acompanhe anúncios da sua região para notar quando uma competência nova começa a se repetir em três ou mais vagas do seu nível.
+- **Síntese de relatório longo:** peça os cinco números centrais de um estudo de cem páginas e valide pelo menos um deles diretamente no documento original antes da reunião.
+- **Limite crítico:** a IA lê o que foi publicado, mas não conhece o chão da sua empresa — a fábrica que parou, a troca de diretoria ou o comportamento específico da sua região. Esse contexto ainda depende de conversa humana.
 
 ## Como responderia?
 
@@ -132,12 +129,9 @@ Em 2013, quando montei meu primeiro BI de verdade, não existia IA, não existia
 
 ---
 
-
----
-
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 2 reúne as vozes que constroem essa tecnologia — os fundadores e líderes dos maiores laboratórios de IA do mundo. Você vai ver o que cada um projeta para o trabalho, por que eles discordam entre si e qual é o pedido concreto que todos fazem a quem vive de dados: responder pelos números. Ao final, uma pergunta desconfortável — se os fundadores estiverem certos, qual é o seu papel num mundo onde pensar ficou barato? — e a resposta que o livro inteiro sustenta.
+No Capítulo 2, vamos ouvir diretamente quem está construindo essa tecnologia: os fundadores e líderes dos maiores laboratórios de IA do mundo. Você vai ver o que cada um projeta para o mercado de trabalho, por que eles discordam entre si e qual cobrança prática todos fazem a quem trabalha com dados. Fechamos com uma pergunta direta: se eles estiverem certos, qual será o seu papel quando pensar ficar barato?
 
 ## Referências
 

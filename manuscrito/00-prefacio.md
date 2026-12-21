@@ -2,98 +2,100 @@
 
 **E se eu for o próximo?**
 
-São 20h45 de uma quinta-feira de setembro de 2026. Você é um analista de BI de 41 anos chamado Ernesto e ainda está no escritório. Não porque tem trabalho atrasado, nem porque está empolgado com o seu próximo projeto. Mas porque, duas horas antes, leu no celular uma notícia sobre demissões em massa na empresa onde trabalha — uma gigante de tecnologia. Você olha para o dashboard aberto na tela. Levou três semanas para construí-lo; apresentou para a diretoria e eles adoraram. Ainda assim, pela primeira vez em dezesseis anos de carreira, uma pergunta atravessa a sua cabeça com uma clareza incômoda: *e se você for o próximo?* O que mais o perturbou foi a justificativa oficial usada pela empresa. Pois é: se você pensou que a culpa caiu sobre a Inteligência Artificial, acertou. **O Ernesto é um personagem, mas o frio na barriga dele é real.**
+São 20h45 de uma quinta-feira de setembro de 2026. Você se chama Ernesto, tem 41 anos, trabalha como analista de BI e continua no escritório. Não ficou até tarde por causa de prazo estourado nem por empolgação com algum projeto novo. Ficou porque, duas horas antes, leu no celular que a empresa onde trabalha, uma gigante de tecnologia, acabou de anunciar um corte em massa.
 
-Você não está sozinho nessa. Na verdade, há milhares de profissionais vivendo exatamente esse dilema e perdendo seus empregos pelo mesmo motivo: a Inteligência Artificial (IA).
+Você olha para o dashboard aberto na tela. Foram três semanas de construção até chegar ali; quando apresentou para a diretoria, todo mundo elogiou. Mesmo assim, pela primeira vez em dezesseis anos de carreira, uma pergunta atravessa a sua cabeça com uma nitidez difícil de ignorar: *e se o próximo da lista for eu?* O que mais incomodou não foi o corte em si, mas a justificativa oficial usada no comunicado. Se você pensou que a conta caiu na Inteligência Artificial, acertou. **O Ernesto é um personagem, mas o frio na barriga dele é bem real.**
 
-E não precisamos escolher um lado nessa história — o cenário vai mudar de qualquer maneira, e a forma como você enxerga essa transformação depende diretamente da cadeira em que está sentado. Se você está em um escritório confortável ou trabalhando em home office com estabilidade, talvez tudo isso soe menos ameaçador. Mas se já foi atingido por um lay-off ou por um corte sem explicação clara, sabe exatamente o peso dessa sensação.
+Se essa cena bateu perto, saiba que você não está sozinho. Hoje existem milhares de profissionais vivendo esse mesmo dilema e perdendo o emprego sob a mesma justificativa: a Inteligência Artificial (IA).
 
-A vida não para, e você precisa encarar o fato de que está atravessando uma virada histórica. Você já presenciou outras revoluções tecnológicas, mas esta chegou rápido demais e pegou quase todo mundo de surpresa. Ao longo desta leitura, vamos separar o que é ruído do que é fato — e o que é pura ficção.
+A verdade é que esse cenário vai seguir mudando, quer a gente goste ou não. A maneira como você encara essa virada depende muito da cadeira onde está sentado hoje. Quem trabalha num escritório estável ou em home office com o emprego garantido tende a olhar tudo isso com certa distância. Já quem passou por um lay-off ou recebeu um corte sem explicação clara conhece muito bem o peso dessa insegurança.
 
-Uma pergunta, porém, fica no ar: **por que esse medo apareceu justo agora?**
+A vida continua andando, e não dá mais para fingir que estamos diante de uma atualização comum. Você provavelmente já atravessou outras ondas tecnológicas, mas esta chegou em uma velocidade diferente e pegou quase todo mundo de calça curta. Ao longo deste livro, minha intenção é separar o que é barulho de rede social do que realmente está acontecendo no mercado, deixando a ficção de lado.
 
-Deixe-me contar o que aconteceu comigo há cerca de um ano, porque eu também senti na pele essa instabilidade, esse medo e a incerteza sobre o dia de amanhã.
+Antes de entrar nos números, porém, vale encarar uma pergunta incômoda: **por que esse medo apareceu justo agora?**
+
+Deixe-me contar o que aconteceu comigo há cerca de um ano, porque eu também senti na pele essa instabilidade e a dúvida sobre o que viria no dia seguinte.
 
 ---
 
 ## Por que o medo apareceu justo agora?
 
-Em duas décadas de carreira — mais de uma delas vivendo o dia a dia de BI e Analytics —, vi tecnologias nascerem e morrerem. No início, o Excel avançado era o rei, e quem dominava VBA era tratado como o grande especialista em dados. Depois vieram os suplementos: Power Query, Power Pivot, Power Maps e, mais adiante, o popular Power BI, queridinho das empresas. Hoje, vivemos o hype dos dashboards em HTML gerados por IA em poucos cliques. E o detalhe é que ela não veio sozinha: trouxe consigo seus agentes — os Agentes de IA.
+Em duas décadas de carreira, mais de uma delas vivendo a rotina de BI e Analytics, vi muita tecnologia nascer, virar febre e depois perder espaço. No começo, o Excel avançado mandava no mercado, e quem dominava VBA era tratado como o grande especialista da sala. Depois chegaram os suplementos: Power Query, Power Pivot, Power Maps e, logo em seguida, o Power BI, que virou padrão nas empresas. Hoje, o assunto da vez são os dashboards em HTML gerados por IA em poucos cliques. E ela não chegou sozinha: trouxe junto os Agentes de IA.
 
-Nenhuma das ondas anteriores me assustou tanto quanto esta. E, parando para pensar, faz todo sentido. Antes, tínhamos tempo para absorver cada mudança. Agora, não: tudo se transforma em velocidade acelerada e, se você estiver lendo este livro em 2027 ou 2028, muita coisa já terá mudado novamente.
+Nenhuma das ondas anteriores me assustou tanto quanto esta. Pensando bem, há um motivo bem claro para isso. Antes, a gente tinha tempo para respirar, estudar e absorver cada mudança. Agora o terreno se move rápido demais; se você estiver lendo estas páginas em 2027 ou 2028, boa parte das ferramentas que hoje parecem novidade já terá mudado de novo.
 
-Esse receio bateu ainda mais forte no final de 2025, logo após a minha saída da Stanley Black & Decker, quando pude observar de fora o quanto o mercado havia se transformado. Senti o impacto ao ler notícias de empresas enxugando times inteiros dedicados a relatórios. Senti ao ver, pela primeira vez, uma máquina gerar em quarenta segundos uma análise que me custaria duas horas — e, preciso admitir, uma análise razoável.
+Esse receio bateu ainda mais forte no fim de 2025, logo depois da minha saída da Stanley Black & Decker, quando pude olhar de fora o quanto o mercado tinha se transformado. Senti o golpe ao ver notícias de empresas enxugando times inteiros focados em relatórios. Senti ainda mais quando vi, pela primeira vez, uma máquina gerar em quarenta segundos uma análise que me custaria duas horas de trabalho — e, sendo honesto, uma análise bem razoável.
 
-Naquele momento, porém, o medo foi útil. Ele me obrigou a fazer a pergunta certa: não "como escapar da IA?", mas "o que sobra de mim quando a máquina faz o que eu fazia?".
+Olhando para trás, aquele susto acabou sendo útil. Ele me obrigou a trocar de pergunta: em vez de pensar em como escapar da IA, comecei a investigar o que sobra do meu trabalho quando a máquina passa a fazer o que eu fazia.
 
-Este prefácio é a resposta que encontrei. E ela não é um convite ao otimismo barato.
+Este prefácio nasce dessa busca, sem promessa fácil nem otimismo de palestra.
 
 ---
 
 ## A resposta honesta: sim, partes do que você faz vão embora. Você, não inteiro — e o que sobra passa a valer mais.
 
-Vou direto ao ponto, porque você merece clareza antes de teoria.
+Prefiro ir direto ao ponto logo no início, antes de qualquer teoria.
 
-**O que está indo embora** é o trabalho de produzir: montar relatório estático, limpar planilha na mão, consolidar números de dez sistemas diferentes, responder "me traz esse dado até amanhã". É o trabalho repetitivo, previsível, que não exige julgamento. E sim — isso é uma parte enorme do que a maioria de nós passou anos fazendo.
+**Uma parte grande do que fazíamos está mesmo indo embora:** montar relatório estático, limpar planilha na mão, consolidar números espalhados em dez sistemas diferentes, passar a semana respondendo "me traz esse dado até amanhã". Tudo aquilo que é repetitivo, previsível e não pede julgamento está sendo absorvido pela máquina. E sim, isso representa uma fatia enorme do que a maioria de nós passou anos entregando.
 
-**O que não está indo embora** é o trabalho de decidir: auditar um número antes de ele virar decisão, governar uma métrica para que signifique a mesma coisa em três países, traduzir um resultado em ação financeira, dizer "não" para um gráfico bonito que mente. Nenhum modelo faz isso sozinho. A prova mais simples está na própria economia: enquanto demissões pipocam, o mesmo mercado não encontra gente para as vagas que sobram — porque o perfil mudou, não porque o trabalho acabou.
+**O que permanece de pé — e ganha valor — é o trabalho de decisão e governo:** auditar um número antes que ele vire ação, garantir que uma métrica signifique a mesma coisa em três países, traduzir um resultado em impacto financeiro e ter firmeza para barrar um gráfico bonito que induz ao erro. Nenhum modelo assume essa responsabilidade sozinho. A prova está acontecendo diante dos nossos olhos: enquanto demissões aparecem toda semana no noticiário, o mesmo mercado reclama que não encontra gente para preencher as vagas abertas. O trabalho não acabou; o perfil que a empresa precisa é que mudou de lugar.
 
-**O que fazer para se adaptar, então? Quatro atitudes, que atravessam os capítulos 4 a 11:**
+**Na prática, como se adaptar a isso? Quatro movimentos atravessam os capítulos 4 a 11:**
 
-1. **Aprofunde o que a máquina não pode fazer por você** — modelagem dimensional, SQL analítico, definição rigorosa de KPI, qualidade de dados. A barra vertical do seu perfil em T.
-2. **Amplie o que a máquina não entende** — comercial, financeiro, cadeia de suprimentos (supply chain), margem, ruptura. A barra horizontal do seu perfil em T.
-3. **Aprenda a orquestrar a máquina** — agentes de IA, copilotos, automação de protótipos. Não para terceirizar seu julgamento, mas para multiplicar suas mãos.
-4. **Reconte o que você faz** — narrativa executiva, síntese, recomendação clara. O mercado paga mais caro por quem decide o que merece atenção do que por quem produz volume.
+1. **Aprofunde a base que a máquina pressupõe** — modelagem dimensional, SQL analítico, definição rigorosa de KPI e qualidade de dados. É a barra vertical do seu perfil em T.
+2. **Amplie o repertório que a máquina não vive** — comercial, financeiro, cadeia de suprimentos (supply chain), margem e ruptura. É a barra horizontal do seu perfil em T.
+3. **Aprenda a orquestrar a máquina** — agentes de IA, copilotos e automação de protótipos. A ideia nunca é terceirizar o seu julgamento, mas multiplicar a sua capacidade de entrega.
+4. **Mude a forma como você apresenta o seu trabalho** — narrativa executiva, síntese e recomendação clara. O mercado paga mais por quem ajuda a decidir o que merece atenção do que por quem despeja volume de telas.
 
 ---
 
 ## Quem sou eu para escrever isto
 
-Comecei aos dezesseis anos como office boy interno na Bristol-Myers, levando documentos entre departamentos. Na Kimberly-Clark, já como assistente, construí meus primeiros controles no Excel — entre eles, uma planilha simples que organizava as amostras de produto que os vendedores levavam para os clientes. Saímos do "papel de pão" para algo que qualquer pessoa podia consultar.
+Comecei aos dezesseis anos como office boy interno na Bristol-Myers, levando documentos de um departamento para o outro. Depois, já como assistente na Kimberly-Clark, montei meus primeiros controles no Excel. Um deles era uma planilha simples para organizar as amostras de produto que os vendedores levavam aos clientes. Pode parecer pequeno, mas tirou a operação do "papel de pão" e criou uma base que qualquer pessoa conseguia consultar.
 
-Em 2013, já na Newell Brands, descobri o Power Query, o Power Pivot, o Power Maps e o Access. Juntei tudo e montei o que considero meu primeiro BI de verdade, com milhões de registros. Não existia IA, não existia tutorial em português, não existia ninguém para explicar em dez minutos o que eu levava semanas para descobrir. Era na raça. Esse trabalho chamou a atenção do VP Latam, e dali nasceu o Business Review — um relatório 360 graus que abastecia a empresa inteira. A estrutura era minha. A parte do insight, da pergunta e da resposta, também.
+Em 2013, na Newell Brands, descobri o Power Query, o Power Pivot, o Power Maps e o Access. Juntei essas peças e construí o que considero meu primeiro BI de verdade, lidando com milhões de registros. Naquela época não havia IA, quase não existia tutorial em português e ninguém explicava em dez minutos o que eu levava semanas para destravar. Foi tudo na raça. Aquele trabalho chegou ao VP Latam e deu origem ao Business Review, um relatório 360 graus que passou a abastecer a empresa inteira. A estrutura saiu da minha mão; as perguntas, os recortes e as respostas, também.
 
-Meu primeiro livro, [Desvendando o Mundo da Análise de Dados](https://greeneyester-maker.github.io/desvendando-analise-de-dados/), conta os cases da minha última jornada corporativa, na Stanley Black & Decker, onde atuei na implementação de projetos com arquitetura completa: Snowflake, SQL, Power BI, governança e modelo dimensional. Em 2025, saí de lá; em 2026, fiz uma pausa estratégica, passei três meses em Portugal estudando e conhecendo a terra do meu avô e, depois disso, voltei ao Brasil. Nas horas vagas, trabalho como escritor independente e vou admitir... eu escrevo com um parceiro que não existia em 2013 — a inteligência artificial —, e a lição que tiro disso é a mesma de sempre: a ferramenta muda, a disciplina de quem usa é que decide o resultado.
+No meu primeiro livro, [Desvendando o Mundo da Análise de Dados](https://greeneyester-maker.github.io/desvendando-analise-de-dados/), conto os cases da minha jornada corporativa mais recente, na Stanley Black & Decker, onde atuei na implementação de projetos com arquitetura completa envolvendo Snowflake, SQL, Power BI, governança e modelo dimensional. Saí de lá em 2025. Em 2026, fiz uma pausa planejada, passei três meses em Portugal estudando e conhecendo a terra do meu avô e, depois disso, voltei ao Brasil. Nas horas vagas escrevo de forma independente — e vou admitir: hoje escrevo com um parceiro que não existia em 2013, a inteligência artificial. A lição que tiro disso continua sendo a mesma de sempre: a ferramenta muda, mas quem define a qualidade do resultado ainda é a disciplina de quem a conduz.
 
 ---
 
 ## O mapa desta viagem
 
-Onze capítulos, um bônus e uma pergunta central: o que fazer, na prática, quando a máquina passa a executar o que você fazia? Em vez de teoria solta, este livro funciona como uma trilha em quatro etapas — cada passo responde à dúvida deixada pelo anterior.
+Onze capítulos, um capítulo bônus e uma pergunta que amarra tudo: o que fazer, na prática, quando a máquina passa a executar parte do que você fazia? Em vez de reunir artigos soltos, organizei o livro como uma trilha em quatro etapas, onde cada bloco responde à dúvida deixada pelo anterior.
 
-Primeiro, o diagnóstico do terreno: os números reais do mercado brasileiro (Capítulo 1) e o que os criadores da IA realmente pedem longe do hype (Capítulo 2).
+Primeiro, olhamos o terreno com calma: os números reais do mercado brasileiro (Capítulo 1) e o que os próprios criadores da IA estão dizendo quando saem do palco do hype (Capítulo 2).
 
-Depois, a anatomia do ofício: o que a automação absorveu da sua semana (Capítulo 3), o alicerce técnico que ela pressupõe (Capítulo 4) e a tradução de negócio que ela não consegue fazer (Capítulo 5).
+Depois, abrimos a anatomia do nosso ofício: o que a automação já absorveu da sua semana (Capítulo 3), o alicerce técnico que continua inegociável (Capítulo 4) e a tradução de negócio que a máquina não consegue substituir (Capítulo 5).
 
-Em seguida, o chão de fábrica: como criar uma fonte única da verdade (Capítulo 6), auditar números antes da reunião (Capítulo 7), vencer a guerra pela atenção da diretoria (Capítulo 8) e proteger dados sensíveis dentro da lei (Capítulo 9).
+Na terceira etapa, vamos para o chão de fábrica: como construir uma fonte única da verdade (Capítulo 6), auditar números antes da reunião (Capítulo 7), disputar a atenção escassa da diretoria (Capítulo 8) e proteger dados sensíveis dentro da lei (Capítulo 9).
 
-Por último, você no controle: o novo perfil profissional que o mercado valoriza (Capítulo 10), o plano de noventa dias para começar na segunda-feira (Capítulo 11), o retrato medido do mercado brasileiro em 1.244 anúncios de vaga (Capítulo Bônus) e o compromisso final que tira o conhecimento do papel (Capítulo Final).
+Por fim, o foco volta para você: o novo perfil profissional que o mercado valoriza (Capítulo 10), um plano de noventa dias para colocar em pé já na segunda-feira (Capítulo 11), um retrato medido do mercado brasileiro a partir de 1.244 anúncios de vaga (Capítulo Bônus) e o encerramento prático para tirar a leitura do papel (Capítulo Final).
 
-Nada aqui é artigo solto: cada capítulo abre dizendo de onde você vem e fecha dizendo para onde vai.
+Cada capítulo começa lembrando de onde viemos e termina apontando o próximo passo.
 
 ---
 
 ## Uma nota sobre datas
 
-Este livro foi escrito em 2026 e todos os números, estudos e declarações têm fonte e data nas Referências de cada capítulo. Onde um dado é fortemente dependente de tempo — taxa de corte, percentual de código gerado por IA, índice de adoção —, o texto informa o ano da medição. Se você estiver lendo em 2028 ou 2030, trate esses números como o retrato de um momento, não como verdade permanente: o argumento do livro depende muito mais da estrutura (o que a máquina faz e o que ela não faz) do que da fotografia. O Glossário e o Capítulo 11 são as partes mais duráveis.
+Escrevi este livro em 2026, e cada número, estudo ou declaração citada traz fonte e data nas Referências ao final do capítulo. Sempre que um dado envelhece rápido — como taxa de cortes, percentual de código gerado por IA ou índice de adoção —, o texto marca o ano da medição. Se você estiver lendo em 2028 ou 2030, encare esses números como a fotografia de um momento, não como lei permanente. O coração do livro está na estrutura do trabalho (o que a máquina faz bem e onde ela trava), que muda muito mais devagar que as manchetes. O Glossário e o Capítulo 11 são as partes que melhor resistem ao tempo.
 
 ---
 
 ## Como este livro funciona
 
-Cada capítulo abre com uma cena — real quando o relato é meu, hipotética quando montada a partir do que vejo no mercado — e com um quadro Objetivo, que resume em uma frase o que você vai dominar ao final daquela leitura. O corpo é dividido em seções, cada uma iniciada por uma pergunta-chave. Ao fim de cada capítulo, o quadro Como responderia? reúne três perguntas de recapitulação — e cada uma aponta a seção onde a resposta está.
+Cada capítulo abre com uma cena — real quando vem da minha experiência, hipotética quando sintetiza situações comuns do mercado — e com um quadro Objetivo, que resume em uma frase o que você vai levar daquela leitura. O texto é dividido em seções guiadas por perguntas-chave e fecha com o quadro Como responderia?, trazendo três perguntas de revisão com o caminho exato da seção onde o assunto foi tratado.
 
-Você também vai encontrar os quadros que já conhece do primeiro livro: **Da Minha Trajetória** (situações reais da minha carreira, sempre fechadas com a conexão ao capítulo), **IA em Ação** (como a máquina acelera aquela etapa — e onde ela para) e **Referências** (as fontes que embasam cada afirmação — relatórios, estudos e declarações reais, todos verificáveis). Os termos técnicos aparecem sublinhados em azul: passe o mouse (ou toque) para ver a explicação sem sair da página, e consulte o **Glossário** completo no final. Nomes de empresas também têm etiqueta informativa.
+Você também vai reencontrar os quadros do meu primeiro livro: **Da Minha Trajetória** (episódios reais da minha carreira conectados ao tema do capítulo), **IA em Ação** (onde a máquina ajuda de verdade e onde você precisa segurar o freio) e **Referências** (as fontes reais que sustentam os dados citados). Os termos técnicos aparecem sublinhados em azul para você consultar a explicação sem sair da página, e o **Glossário** completo fica disponível no final. Nomes de empresas menos conhecidas fora da área também trazem uma etiqueta curta de contexto.
 
-A leitura não precisa ser longa para ser profunda. Prefira um capítulo por semana, faça o exercício, discuta com alguém da sua equipe. Livro que não gera conversa é apenas papel com tinta.
+Você não precisa devorar tudo num fim de semana. Leia um capítulo por semana, teste o exercício no seu trabalho real e leve o assunto para conversar com o seu time. Leitura que não muda uma conversa na segunda-feira vira só mais uma aba aberta no navegador.
 
 ---
 
 ## Um último recado antes de você começar
 
-O medo não é sinal de fraqueza. É informação. Ele está dizendo, em letras garrafais, que o jogo mudou — e que a forma antiga de jogar já não garante pontos. Quem ignora essa informação se agarra ao que está acabando. Quem escuta, se adapta enquanto ainda dá tempo.
+Sentir medo diante de uma virada dessas não significa fraqueza. Significa que você está prestando atenção. Esse incômodo avisa que a regra do jogo mudou e que insistir no jeito antigo de trabalhar já não traz a mesma segurança de antes. Quem ignora esse sinal acaba se agarrando justamente à parte do trabalho que está encolhendo; quem escuta, ganha tempo para se reposicionar.
 
-Este livro é o mapa dessa adaptação. Não é sobre utopias tecnológicas nem sobre o colapso do mercado de trabalho. É sobre o profissional de BI brasileiro, em 2026, que passou uma quinta-feira com o celular cheio de más notícias e o dashboard ainda aberto na tela — e decidiu descobrir, com método, o que fazer primeiro.
+Este livro foi escrito para servir de mapa nessa travessia. Não promete um futuro mágico nem anuncia o fim da profissão. Ele conversa diretamente com o profissional de BI brasileiro que terminou uma quinta-feira com o celular cheio de más notícias, o dashboard ainda aberto na tela, e resolveu descobrir, com método, qual é o primeiro passo.
 
 O mapa não é o território. E a ferramenta não é o analista.
 

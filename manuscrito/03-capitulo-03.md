@@ -4,85 +4,103 @@
 
 ---
 
-Durante anos existiu, em quase toda empresa, um profissional invisível na sala de reuniões. Não era quem decidia: era quem buscava. Trazia o dado, atualizava o relatório, juntava as planilhas. Era competente, rápido, e não tinha culpa nenhuma de ter virado o botão que a máquina agora aperta melhor.
+Durante anos, quase toda empresa teve uma figura silenciosa na sala de reuniões: o profissional que não participava da decisão, mas corria para buscar o dado, atualizar o relatório e cruzar as planilhas antes do prazo. Era gente competente, ágil e dedicada, que sem perceber acabou virando o botão que hoje a máquina aperta em segundos.
 
-Este capítulo separa o que a máquina já absorveu do que ela apenas pressupõe — e a distinção não é técnica, é de sobrevivência profissional. O que foi absorvido não volta. O que foi pressuposto continua exigindo gente, e essa gente é você.
+Separar o que a máquina já engoliu do que ela ainda depende que você saiba virou questão prática de carreira. O trabalho puramente operacional que foi automatizado dificilmente volta; já a camada que confere, organiza e responde pelo número continua precisando de gente preparada.
 
-Você sai daqui com um mapa de tarefas, um fluxo de quatro portas para orquestrar sem terceirizar o julgamento, e a resposta à pergunta que ninguém faz em voz alta: se as vagas de auditoria são menores que as de produção, qual degrau da escada ocupar agora.
-
----
+Nas próximas páginas, vamos abrir esse mapa de tarefas, montar um fluxo de quatro portas para orquestrar agentes sem perder o controle e encarar a conta incômoda dos assentos: se as vagas de auditoria são em menor número do que as de produção, qual degrau vale ocupar agora?
 
 ---
+
 ## O profissional que virou botão
 ### Se a máquina aperta o botão melhor, o que aconteceu com o trabalho que havia por trás dele?
-Durante anos, existiu — e em muitas empresas ainda existe — um personagem silencioso na sala de reuniões. Não é o analista que decide. É o analista que **busca**: "me traz o dado de vendas do mês", "atualiza o relatório até amanhã", "junta essas três planilhas". Ele é competente, rápido, conhece os atalhos do Excel de cor. E, sem culpa nenhuma, virou o tirador de pedido do título — e, na mesa de reunião, um botão com crachá. A máquina aperta esse botão melhor. Mais rápido, sem reclamar, de madrugada, em qualquer país, a qualquer hora. E agora a parte que ninguém conta: quando o botão sai de cena, descobre-se algo constrangedor — o trabalho não desapareceu. Ele **mudou de endereço**. Alguém precisa conferir se o número está certo, se a métrica significa a mesma coisa, se a recomendação faz sentido. Esse alguém, em 2026, é você. Ou deveria ser.
+Em muitas empresas, esse personagem ainda está sentado na mesma cadeira. Em vez de participar da decisão, ele passa o dia atendendo pedidos avulsos: *"me traz o dado de vendas do mês"*, *"atualiza o relatório até amanhã"*, *"junta essas três planilhas"*. Conhece todos os atalhos do Excel, entrega rápido e, sem culpa alguma, virou um tirador de pedido — um botão com crachá.
 
-O trabalho de produzir foi para a máquina; o de responder pelo que foi produzido ficou na sua mesa — normalmente sem ser convidado, e sem aumento de salário à altura. É aí que este capítulo entra.
+O problema é que a máquina aperta esse botão muito melhor: trabalha mais rápido, não reclama, roda de madrugada e atende vários países ao mesmo tempo. Quando esse botão sai de cena, aparece uma realidade incômoda: o trabalho não sumiu, apenas **mudou de endereço**. Alguém precisa conferir se o número bate, se a métrica segue a mesma regra e se a recomendação faz sentido para a operação. Em 2026, essa conta caiu na sua mesa — muitas vezes sem aviso prévio e sem reajuste no holerite.
+
 ---
+
 ## O que a máquina absorveu (e vai absorver)
 ### Quais tarefas já foram entregues à automação — e o que elas têm em comum?
-Sejamos honestos, sem drama. Montar relatório estático é tarefa entregue: painel fixo, dados atualizados, distribuição por e-mail — a máquina faz melhor e não esquece. Limpar e consolidar na mão também: juntar cinco planilhas em uma, tirar duplicata, ajustar formato. O Power Query já fazia isso; o agente faz por comando de voz. Responder pedido repetitivo — puxar o número que todo mundo sabe onde está, mas ninguém quer ir buscar — é a terceira. E descrever o que aconteceu ("vendas caíram 12% no trimestre") é a quarta: isso é leitura de dado, não análise. Repare no padrão: tudo o que é previsível, repetitivo e sem julgamento. É justamente a zona de conforto de muitos currículos — inclusive, durante muitos anos, a minha.
+Olhando para a rotina de BI sem drama, quatro frentes já passaram para a mão da máquina. A primeira é montar relatório estático: painel fixo, atualização periódica e disparo por e-mail que o sistema faz sem esquecer. A segunda é limpar e consolidar planilhas na mão — juntar cinco arquivos, remover duplicatas e ajustar formato, algo que o Power Query já simplificava e que os agentes hoje resolvem por comando direto. A terceira é responder pedido repetitivo de quem sabe onde o número está, mas prefere pedir a alguém. E a quarta é apenas descrever o óbvio (*"vendas caíram 12% no trimestre"*), que é leitura rasa do dado, não análise de verdade.
 
-E o padrão tem uma consequência prática. Se essas quatro tarefas são a maior parte da sua semana, você não está em risco por ser ruim no que faz: está em risco por ser **bom no que a máquina faz de graça.** A pergunta honesta não é "a IA vai me substituir?" — é "quanto da minha semana eu entregaria para um agente hoje, e o que faria com o tempo que sobraria?"
+Note o ponto em comum entre as quatro: tudo ali é previsível, repetitivo e dispensa julgamento. Essa foi a zona de conforto de milhares de currículos — inclusive do meu por bastante tempo.
+
+Se essas tarefas ainda consomem a maior parte da sua semana, o risco não vem de você trabalhar mal, mas de ser **muito bom justamente no que a máquina agora entrega de graça**. A pergunta mais útil para fazer hoje é bem direta: quanto da minha semana eu conseguiria delegar a um agente agora, e o que eu entregaria no tempo livre que sobrar?
+
 ---
+
 ## O que a máquina ainda não faz
 ### Se a produção foi absorvida, quais tarefas foram valorizadas?
-E aqui a maré vira. Auditar — decidir se um número merece confiança antes de virar decisão — não foi absorvido: foi valorizado. Exige saber onde o dado pode estar errado, e suspeitar dele. Governar, que é garantir que "receita" signifique a mesma coisa em três plantas, dois canais e quatro países, também não: isso é arquitetura de significado, não de consulta. Decidir o que importa, num mundo onde qualquer um gera cinquenta gráficos por dia, é o produto mais escasso do mercado — a síntese, o que olhar primeiro e o que ignorar. E responder pelo resultado, quando o número decide uma campanha, um bônus ou uma demissão, continua sendo assunto de gente: máquina não assina.
+Do outro lado da balança estão quatro frentes que ficaram mais valiosas. A primeira é **auditar**, ou seja, decidir se um número merece confiança antes de entrar numa decisão, sabendo onde os dados costumam quebrar. A segunda é **governar**, garantindo que "receita" signifique exatamente a mesma coisa em três fábricas, dois canais e quatro países. A terceira é **decidir o que merece atenção**: num cenário onde qualquer pessoa gera cinquenta gráficos em uma tarde, a síntese virou artigo raro. E a quarta é **responder pelo resultado**: quando um número define uma campanha, um bônus ou um corte, quem assina embaixo continua sendo gente.
 
-Tem um dado que resume essa nova divisão do trabalho melhor do que qualquer argumento. Como vimos no Capítulo 2, o Google revelou que 75% de todo o seu código novo é gerado por IA — **e aprovado por engenheiros.** A máquina produz; o humano aprova. O papel mudou de mão, não desapareceu. E tem um segundo dado, vindo do outro lado da mesa: o estudo do MIT que citamos no Capítulo 1 — 95% dos pilotos corporativos sem retorno mensurável — tem uma causa principal que não é o modelo. É integração, fluxo e qualidade de dados. Some os dois números e você tem o mapa da sua oportunidade: a produção está sendo automatizada; a confiança, não.
+Dois dados que vimos nos capítulos anteriores resumem bem essa nova divisão. No Google, 75% do código novo já nasce da IA, mas **precisa ser aprovado por engenheiros**. Do outro lado, o estudo do MIT mostrou que 95% dos pilotos corporativos de IA generativa ainda falham em entregar retorno mensurável, quase sempre por problemas de integração, fluxo e qualidade de dados. A produção está ficando automatizada em alta velocidade; a confiança, não.
 
 ---
+
 ## Como orquestrar sem terceirizar o julgamento
 ### Como mandar na máquina sem entregar a ela o seu julgamento?
-Orquestrar não é "delegar e torcer".
+Orquestrar agentes passa longe de delegar uma tarefa e torcer para voltar certo. Na prática, funciona melhor com quatro portas de controle:
 
-- **Delegar com clareza:** a máquina recebe a tarefa, não a decisão. "Cruze estas duas tabelas, compare com o critério X e me devolva as divergências" — não "analisa isso para mim".
-- **Entrada verificada:** tudo que a máquina usa como base passa pelo seu crivo — calendário promocional, definição da métrica, regra de exclusão. Base errada escala o erro.
-- **Trava de segurança:** a máquina não publica, não envia, não decide sozinha; ela propõe, você aprova. É o que a ThoughtSpot chama de "retornar o mesmo número toda vez".
-- **Checagem de saída:** o protocolo de verificação de dez minutos (Capítulo 7) roda antes de qualquer número entrar em reunião. Sem exceção para o que veio da máquina.
+- **Delegar com clareza:** entregue a tarefa específica, não a decisão aberta. Peça *"cruze estas duas tabelas, compare com o critério X e liste as divergências"*, em vez de *"analise isso para mim"*.
+- **Entrada verificada:** revise o que alimenta a máquina (calendário promocional, definição da métrica e regras de exclusão). Base suja só faz o erro crescer mais rápido.
+- **Trava de segurança:** a máquina propõe, mas nunca publica nem envia direto para a diretoria sem a sua aprovação. É essa disciplina que sustenta a promessa da ThoughtSpot de "retornar o mesmo número toda vez".
+- **Checagem de saída:** aplique o protocolo de verificação de dez minutos (Capítulo 7) antes de qualquer número entrar em reunião, sem abrir exceção para o que veio do agente.
 
-O que separa quem orquestra de quem é orquestrado é a quarta porta. Qualquer um delega; quase ninguém confere a saída. E é justamente a saída que a diretoria vê.
+A quarta porta é onde a maioria escorrega. Quase todo mundo já sabe delegar para a IA; poucos têm a paciência de auditar o que volta antes de mostrar para o diretor.
+
 ---
+
 ## A aritmética dos assentos — a parte que ninguém conta
 ### Se as vagas de auditoria crescem, por que elas não substituem as de produção?
-Aqui a honestidade precisa ser completa. Se a produção encolhe, as vagas de auditoria e governança crescem — **mas são menos vagas do que as de produção.** A máquina produz em escala; aprovar exige gente, e gente custa. O jogo, portanto, não é "continuar produzindo": é subir na escada — de produtor a revisor, de revisor a governante, de governante a tradutor. E a base da escada pede atenção. O júnior que aprendia produzindo — montando relatório, errando, conferindo — perdeu o degrau mais baixo. A automação começa exatamente por ali. Quem está começando precisa saber disso cedo: o atalho agora é entrar pela **auditoria** (conferir o que a máquina fez) e pela **tradução** (explicar o que a máquina devolveu), não pela produção.
+Aqui vale transparência total. Conforme a produção manual encolhe, cresce a demanda por auditoria e governança, **mas em um número menor de cadeiras**. Uma máquina produz em escala; revisar e aprovar exige menos gente, porém gente muito mais preparada. Por isso o movimento de carreira precisa mirar para cima: sair de produtor para revisor, de revisor para guardião de governança e daí para tradutor de negócio.
 
-Um caso real de 2026 mostra o mecanismo com clareza cruel. A Klarna, empresa de pagamentos sueca, contou em público que estava encolhendo — de 7.400 pessoas no pico para cerca de 3.000 — e que a IA respondia 70% das conversas de atendimento. A receita havia dobrado com metade das pessoas. Só que a jornalista Karen Hao, que cobriu o caso, separa as duas coisas: no caso Klarna, o corte passou além do que o modelo entregava. Sua observação sobre o mercado em geral é outra — e é ela que serve ao seu currículo: em muitos cortes, o motivo não é a capacidade do modelo, mas ele ser **bom o suficiente** — e alguém, numa sala, decidir que isso bastava. Cortar por capacidade e cortar por decisão são coisas diferentes, e a diferença está no seu currículo.
+A base da pirâmide sente primeiro. Durante décadas, o analista júnior aprendia o ofício produzindo relatórios simples, errando e corrigindo. Como a automação começa justamente nesse degrau, quem está entrando agora precisa mudar a rota desde o primeiro dia: ganhar espaço auditando o que a máquina gera e traduzindo bem o que ela devolve, em vez de competir em velocidade de planilha.
 
-Os números do caso ajudam a dimensionar: a empresa dobrou a receita com metade das pessoas, sem demissão em massa — a saída foi por atrito natural, de 10% a 15% ao ano. Ou seja: a transformação aconteceu, mas aconteceu por **escolha de ritmo**, não por avalanche. É a diferença entre a empresa que corta porque pode e a que corta porque o modelo já faz — e a segunda costuma manter, de pé, a camada que confere.
+Um caso real de 2026 ilustra esse mecanismo sem disfarce. A sueca Klarna anunciou publicamente que reduziu sua equipe de 7.400 pessoas no pico para cerca de 3.000, com a IA respondendo 70% das conversas de atendimento e a receita dobrando com metade do quadro. Ao analisar o caso, a jornalista Karen Hao fez uma distinção importante: o corte foi além do que o modelo realmente entregava sozinho. O alerta dela para o mercado inteiro serve para o seu currículo: muitas empresas não cortam porque a máquina ficou perfeita, mas porque alguém na diretoria decidiu que ela já entrega algo **bom o suficiente**.
+
+Vale notar também como a Klarna conduziu esse encolhimento: sem demissão em massa abrupta, deixando o quadro reduzir pelo atrito natural de 10% a 15% ao ano. Isso mostra uma escolha deliberada de ritmo. E, mesmo nas empresas que enxugam por escolha própria, quem costuma permanecer de pé é a camada que audita e responde pelo que sai.
+
 ---
+
 ## A prova de que o conhecimento não se terceiriza
 ### O que acontece com a empresa que corta a camada que confere?
-Um argumento costuma aparecer numa conversa de corredor: "se a IA faz, então não precisa mais de ninguém para isso". A realidade derruba essa tese de forma quase cômica. A Gartner, em 2026, projetou que até 2029, **30% dos funcionários demitidos por substituição por IA precisarão ser recontratados** — muitos a custo maior. E a mesma Gartner, em previsão de 2024, estimou que, até 2026, 20% das organizações usariam IA para achatar a estrutura organizacional — eliminando mais da metade das posições atuais de gerência média. A conta não fecha, e você sabe por quê. Quando a camada que traduz, confere e conecta é cortada, a empresa descobre — no primeiro resultado errado, na primeira reunião em que ninguém sabe explicar o número — que aquela camada não era overhead. Era o sistema de freios.
+Sempre aparece alguém no corredor dizendo que, se a IA faz o trabalho, não precisa sobrar ninguém na camada intermediária. A realidade costuma cobrar caro por essa conta apressada. Em 2026, a Gartner projetou que, até 2029, **30% dos funcionários demitidos sob justificativa de substituição por IA precisarão ser recontratados**, muitos por um custo maior. Antes disso, em 2024, a própria consultoria já havia estimado que, até 2026, 20% das organizações usariam IA para achatar a estrutura e cortar mais da metade das posições de gerência média.
 
-O caso de abertura deste livro — aquela cena composta do Capítulo 1 — cabe aqui como luva: doze pessoas demitidas, uma vaga aberta por noventa dias. O mercado não está eliminando a função de julgar. Está **leiloando** ela. E leilão, diferente de demissão, tem a gentileza de avisar o preço antes.
+Quando a empresa elimina quem traduz, confere e conecta as áreas, leva poucos meses para descobrir — geralmente na primeira reunião em que ninguém consegue explicar de onde veio um número furado — que aquela equipe estava longe de ser custo supérfluo. Ela era o sistema de freios da operação.
+
+Aquela vaga aberta por noventa dias do Capítulo 1 fecha essa conta: doze pessoas desligadas e ninguém encontrado para preencher o posto novo. O mercado continua precisando de quem julga os dados; na verdade, está **leiloando** esse perfil.
 
 ## O auto-teste do auditor
 
 ### Como saber, hoje, se você já é auditor — ou ainda é botão?
 
-Cinco perguntas, respondidas com honestidade, dizem em que degrau você está.
+Cinco perguntas diretas ajudam a enxergar em que degrau você está hoje:
 
-- **Um:** quando a máquina te devolve um número, qual é a primeira coisa que você confere?
-- **Dois:** você consegue explicar, em duas frases, de onde veio o número que vai para a diretoria?
-- **Três:** quem é o dono da métrica que você mais usa — e você já conversou com ele?
-- **Quatro:** na última reunião em que dois números discordaram, quanto tempo levou para descobrir por quê?
-- **Cinco:** se amanhã a sua equipe inteira perdesse acesso à ferramenta de IA, o que pararia de funcionar?
+- **Um:** quando a máquina devolve um número, qual é a primeira coisa que você confere?
+- **Dois:** você consegue explicar, em duas frases, de onde veio o indicador que vai para a diretoria?
+- **Três:** quem é o dono da métrica que você mais usa, e quando foi a última vez que vocês conversaram?
+- **Quatro:** na última reunião em que dois números bateram de frente, quanto tempo o time levou para descobrir a causa?
+- **Cinco:** se a sua equipe perdesse acesso à ferramenta de IA amanhã cedo, o que pararia de funcionar?
 
-Se a resposta à primeira for "nada, confio", você é botão. Se for "a definição e a fonte", você é auditor. A boa notícia é que auditoria não é dom: é hábito, e hábito se instala em uma semana. A má notícia é que o mercado já está medindo isso — a vaga de noventa dias do Capítulo 1 pedia, nas entrelinhas, exatamente as respostas dessas cinco perguntas.
+Se a resposta da primeira pergunta for *"nada, eu confio"*, você ainda está operando no modo botão. Se for *"confiro a definição e a fonte"*, você já pensa como auditor. O lado bom é que auditar se aprende como hábito de trabalho, semana após semana. E é exatamente esse hábito que as melhores vagas já testam nas entrelinhas.
 
 ## Da Minha Trajetória
 **O DIA EM QUE EU VI A MÁQUINA ERRAR — E APRENDER COM ISSO**
-Já aconteceu comigo, e não faz muito tempo. Pedi a um assistente de IA que gerasse uma consulta SQL para cruzar duas tabelas do meu próprio projeto. Ele entregou em segundos, com uma elegância que me irritou. Rodei. Rodou errado.
-Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pela coluna errada de produto, e os números vieram plausíveis — o que é o tipo de erro mais perigoso que existe. Se eu não tivesse passado anos "na raça", montando consulta na unha em 2013, teria entregado aquele resultado sem checar. E ele teria ido parar numa reunião.
-**Conexão com o capítulo:** a máquina erra bem. Erra de forma confiante, rápida e apresentável. O antídoto não é desconfiar dela sempre — é saber, com precisão, **onde ela errou.**
+Isso aconteceu comigo recentemente. Pedi a um assistente de IA uma consulta SQL para cruzar duas tabelas de um projeto meu. Em segundos, ele devolveu um código limpo, elegante e pronto para rodar. Rodei — e o resultado veio errado.
+
+Não tinha erro de sintaxe; o erro era de **significado**. O modelo ligou as tabelas pela coluna errada de produto e entregou números completamente plausíveis, que são justamente os mais perigosos de deixar passar. Se eu não tivesse passado anos escrevendo consulta na unha lá atrás em 2013, teria aceitado aquele resultado e levado para frente sem perceber o estrago.
+
+**Conexão com o capítulo:** a máquina erra com postura confiante e apresentação impecável. O antídoto está em saber localizar exatamente onde ela errou.
+
 ---
+
 ## IA em Ação — como a máquina acelera esta etapa
 
-- **Agentes de BI:** plataformas como ThoughtSpot e Microsoft Fabric já oferecem agentes que consultam modelos semânticos e respondem em linguagem natural — o entregador do capítulo 6.
-- **Agentes que constroem:** o Power BI de 2025/2026 permite que agentes de IA construam e refinem modelos semânticos e relatórios por prompt. A modelagem continua sendo sua — a digitação é que mudou de mão.
-- **Protocolos de contexto:** o MCP (Model Context Protocol) padroniza a conexão de agentes a fontes de dados e modelos; no ecossistema Microsoft, é o Fabric IQ MCP que permite consultar métricas governadas fora da plataforma de BI — dentro do perímetro aprovado pela sua empresa.
-- **Limite crítico:** toda essa automação pressupõe uma coisa que a máquina não cria: definições corretas e certificadas. Sem isso, você automatizou o erro em escala.
+- **Agentes de BI:** plataformas como ThoughtSpot e Microsoft Fabric já oferecem agentes que consultam modelos semânticos em linguagem natural (voltaremos a eles no Capítulo 6).
+- **Agentes construtores:** o Power BI de 2025/2026 já permite criar e ajustar modelos semânticos e relatórios por prompt; a arquitetura continua sendo sua, mas o trabalho braçal mudou de mão.
+- **Protocolos de contexto:** o MCP (Model Context Protocol) padroniza como agentes acessam dados corporativos; no ecossistema Microsoft, o Fabric IQ MCP permite consultar métricas governadas fora da plataforma de BI dentro do perímetro aprovado pela empresa.
+- **Limite crítico:** toda essa automação parte do princípio de que as definições já estão certas e certificadas. Sem isso, você só acelera a entrega do erro.
 
 ## Como responderia?
 *Pergunta para você: Qual é a diferença entre a tarefa que a máquina absorveu e a tarefa que ela apenas pressupõe? (na seção "Quais tarefas já foram entregues à automação — e o que elas têm em comum?")*
@@ -91,12 +109,10 @@ Não era erro de sintaxe. Era erro de **significado**: ele juntou as tabelas pel
 
 ---
 
-
----
-
 ## O que vamos ver no próximo capítulo?
 
-Se a produção foi para a máquina, o que sobrou na sua mesa exige alicerce. O Capítulo 4 trata dos quatro fundamentos que nenhum prompt escreve por você — modelagem dimensional, SQL analítico, definição rigorosa de KPI e qualidade de dados — e mostra por que a máquina os pressupõe em vez de substituí-los. Você vai saber reconhecer uma fundação podre em cinco minutos.
+Se a produção mecânica foi para a máquina, o que ficou na sua mesa exige base firme. No Capítulo 4, entramos nos quatro fundamentos técnicos que nenhum prompt substitui — modelagem dimensional, SQL analítico, definição rigorosa de KPI e qualidade de dados — e mostramos como identificar uma fundação frágil em cinco minutos.
+
 ## Referências
 [1] Google / Sundar Pichai. "Google CEO says 75% of the company's code is AI-generated". Business Insider, 04/2026.
 [2] MIT (iniciativa NANDA). *The GenAI Divide: State of AI in Business 2025*. 08/2025. Cobertura: Fortune, 18/08/2025.

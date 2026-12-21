@@ -4,93 +4,93 @@
 
 ---
 
-Tem uma pergunta que todo profissional de dados faz em silêncio, geralmente numa quinta-feira à noite, com uma vaga aberta na tela e a sensação de estar respondendo um enunciado que não fez prova nenhuma: *o que exatamente eles esperam de mim?* Júnior quer SQL. Sênior quer Python. Coordenador quer… o quê, exatamente? E por que a vaga de gerente pede liderança se a sua rotina é 90% relatório?
+Existe uma pergunta que quase todo profissional de dados faz em silêncio, geralmente numa quinta-feira à noite, olhando uma vaga aberta na tela: *o que exatamente esperam de mim nesse degrau?* Júnior pede SQL. Sênior pede Python. Coordenador pede… o quê, afinal? E por que uma vaga de gerência exige liderança pesada se a rotina parece girar em torno de relatórios?
 
-Este capítulo responde com a coisa que o mercado não entrega de graça: um mapa. Não um mapa de opinião — um mapa medido. Eu e minha equipe de scripts levantamos **1.244 anúncios de vaga** publicados nos últimos trinta dias em portais brasileiros (LinkedIn, Gupy e boards de contratação), classificamos cada um dos sete níveis da carreira e contamos o que cada nível pede. O resultado está no dossiê que acompanha este capítulo, com data de coleta — 8 de dezembro de 2026 — e todas as ressalvas no lugar.
+Este capítulo responde com algo que o mercado raramente entrega pronto: um mapa medido. Levantamos **1.244 anúncios de vaga** publicados nos últimos trinta dias em portais brasileiros (LinkedIn, Gupy e boards de contratação), classificamos os sete níveis da carreira e contamos o que cada degrau realmente pede. Todo o levantamento está documentado no dossiê que acompanha este capítulo, com data de coleta em 8 de dezembro de 2026 e todas as ressalvas metodológicas abertas.
 
-A escada existe, os degraus são visíveis, e eles não são o que a maioria imagina. **O júnior ainda vive na planilha. O pleno é o passaporte do SQL. O sênior não se diferencia do pleno por nenhuma ferramenta — e a virada de verdade acontece na coordenação, quando o SQL cai e a liderança sobe.** O resto deste capítulo é a régua completa.
+A escada existe, os degraus aparecem nos números e quase nunca batem com os boatos de rede social. **O júnior ainda pisa forte na planilha. O pleno transforma SQL em passaporte. O sênior não se distancia do pleno por nenhuma ferramenta nova, e a virada brusca acontece na coordenação, quando SQL cai e liderança dispara.** A seguir, a régua completa.
 
 ---
 
 ## A amostra: 1.244 anúncios, sete níveis, trinta dias
 
-Antes de ler a matriz, três combinações de honestidade. A primeira: estes são anúncios de portal — LinkedIn (370 vagas), Gupy (821) e boards públicos de contratação (53) — e não o mercado oculto. Vaga que se preenche por indicação não entra na conta. A segunda: percentuais aqui são **menções**: quantos por cento dos anúncios daquele nível citam a competência. Não são verdades do mercado, são retratos de trinta dias. A terceira: a coleta bruta foi maior — 493 anúncios saíram já na triagem por não serem da família (de "gerente de relacionamento" a "coordenador de planejamento"); dos 1.244 que ficaram, 373 não declaram nível no título e 17 são de estágio — esses ficam de fora da matriz, mas estão na base, com link, para você conferir.
+Antes de ler os números, três combinados de transparência. Primeiro: estamos olhando anúncios públicos de portal — LinkedIn (370 vagas), Gupy (821) e boards públicos de contratação (53) —, não o mercado oculto preenchido por indicação. Segundo: cada percentual representa **menções**, ou seja, a fatia de anúncios daquele nível que cita determinada competência em um recorte de trinta dias. Terceiro: a coleta bruta foi maior, mas 493 anúncios saíram na triagem por pertencerem a outras famílias (de "gerente de relacionamento" a "coordenador de planejamento"). Dos 1.244 restantes, 373 não informavam nível no título e 17 eram estágios; eles ficaram fora da matriz principal, mas seguem registrados na base com link para conferência.
 
-O que sobrou foram **854 anúncios nos sete níveis**, de **601 empresas diferentes**. Treze delas aparecem como "Empresa Confidencial" — o recrutamento sigiloso também é parte do jogo. E um dado que deveria estar emoldurando a discussão toda: **o remoto é minoria — a massa dos anúncios é presencial ou híbrida.** O mercado de dados brasileiro, por enquanto, é de escritório.
+O recorte final somou **854 anúncios distribuídos nos sete níveis**, vindos de **601 empresas diferentes** (treze delas publicadas como "Empresa Confidencial"). E um dado merece destaque logo na largada: **o modelo remoto é minoria.** A grande massa das vagas de dados no Brasil segue presencial ou híbrida.
 
 ### Como ler este mapa sem se enganar?
 
-Leia como bússola, não como sentença. A célula da matriz diz "53% dos anúncios de júnior mencionam isso" — não "você precisa disso para ser contratado". Quando o nível tem poucas vagas (diretor, supervisor), a conta crua aparece no lugar do percentual, porque 25% de 4 vagas é uma vaga, e uma vaga não é tendência. Com essa luva posta, a régua começa embaixo.
+Use a matriz como bússola, nunca como sentença definitiva. Ler que "50% das vagas de júnior citam Excel" não significa que todas exigem o mesmo pacote, mas mostra onde o peso está concentrado. Nos níveis com poucos anúncios, como diretor e supervisor, trazemos a contagem absoluta em vez de percentual, porque 25% de quatro vagas é uma única vaga — e uma vaga não faz tendência. Com esse filtro ajustado, vamos subir do primeiro degrau ao topo.
 
 ---
 
 ## Júnior: o chão ainda é planilha — mas o Python já bate na porta
 
-O anúncio de júnior, em 159 casos analisados, pede na frente: **Excel (50%), Power BI (45%), SQL (42%)**. A metade das vagas de entrada ainda começa pela planilha. Depois vem Python, em **28%** — quase três em cada dez anúncios de júnior — e aí o mapa contraria a lenda: o júnior de 2026 não entra mais "só no Excel". Formação superior aparece em 57%; pós-graduação, em 4%; inglês, em 17%; machine learning, em 2% — praticamente não existe.
+Nos 159 anúncios de nível júnior analisados, o pódio técnico traz **Excel (50%), Power BI (45%) e SQL (42%)**. Metade das portas de entrada ainda começa na planilha. Logo atrás aparece Python com **28%** — quase três em cada dez vagas —, derrubando a ideia de que o júnior de 2026 entra sabendo apenas planilhas. Formação superior aparece em 57% dos anúncios; inglês em 17%; pós-graduação em 4%; e machine learning em 2%, praticamente ausente.
 
 ### O que o júnior precisa ter hoje?
 
-Organização antes de sofisticação. A planilha que não quebra, o relatório que confere, o SQL que junta duas tabelas sem explodir. Python entrou no piso — mas como expectativa de crescimento, não como pré-requisito de entrada. Quem chega sabendo Excel a sério (Tabela Dinâmica sem medo, PROCV só quando não há alternativa) e SQL básico está dentro do jogo. O resto se constrói.
+Organização antes de pirotecnia. A planilha estruturada que não quebra, o relatório que fecha com a origem e o SQL limpo que cruza duas tabelas sem duplicar linha. Python já entrou no radar, mas funciona mais como sinal de potencial do que como barreira obrigatória. Quem chega dominando Excel de verdade (Tabela Dinâmica sem tropeço, cruzamentos limpos) e SQL básico já está competitivo; o resto se constrói em campo.
 
 ---
 
 ## Pleno: o SQL vira passaporte
 
-Do júnior para o pleno, duas coisas disparam no mapa. O SQL vai de **42% para 64%** — vira passaporte, não diferencial. A pós-graduação vai de **4% para 20%** — o diploma de especialização entra como régua. Python sobe para 41%, Power BI se mantém em 50%, e a certificação aparece em 17% — praticamente o dobro do piso. O Excel cai para 36%: quanto mais você sobe, menos a vaga quer te ver morando na planilha.
+Na passagem do júnior para o pleno, dois números dão um salto claro. O SQL sobe de **42% para 64%**, deixando de ser diferencial para virar passaporte. A pós-graduação salta de **4% para 20%**, entrando como filtro recorrente. Python avança para 41%, Power BI segue firme em 50% e certificações sobem para 17% (quase o dobro do nível anterior). Enquanto isso, o Excel recua para 36%: conforme você sobe, menos o mercado espera ver sua rotina presa em planilhas manuais.
 
 ### O que muda do júnior para o pleno?
 
-Muda o eixo. No júnior, a pergunta é "você sabe fazer?". No pleno, é "você sabe fazer sozinho, ponta a ponta?". O anúncio de pleno — e são 200, o segundo maior volume da amostra — assume que ninguém vai revisar sua query linha por linha. Autonomia é a régua escondida; o SQL de 64% é só o selo visível dela.
+Muda o eixo da cobrança. Para o júnior, a pergunta é se você consegue executar. Para o pleno — 200 vagas, o segundo maior volume da amostra —, a pergunta é se você entrega de ponta a ponta sem supervisão constante. O anúncio pressupõe que ninguém vai revisar sua consulta linha por linha. Autonomia é a régua invisível desse degrau, e o salto do SQL para 64% é apenas o sinal mais visível dela.
 
 ---
 
 ## Sênior: o mesmo pente, outra profundidade
 
-Aqui o mapa entrega o achado mais interessante — e o mais incômodo. **Nenhuma competência variou quinze pontos ou mais do pleno para o sênior.** Nenhuma. SQL fica em 62%, Power BI em 47%, Excel cai a 29%. As diferenças existem, mas são de grau, não de natureza: Python 54% contra 41%, machine learning 21% contra 10%, Databricks 18% contra 12%. O sênior mexe nas mesmas ferramentas do pleno — só que mais fundo.
+Aqui surge o achado mais revelador e desconfortável da pesquisa: **nenhuma competência variou quinze pontos ou mais do pleno para o sênior.** Nenhuma. SQL marca 62%, Power BI fica em 47% e Excel recua para 29%. As diferenças aparecem em grau, nunca em ruptura: Python vai de 41% para 54%, machine learning de 10% para 21% e Databricks de 12% para 18%. O sênior usa praticamente a mesma caixa de ferramentas do pleno, só que em outra profundidade.
 
 ### Qual é a diferença entre o pleno e o sênior?
 
-Não é ferramenta. É profundidade, escopo e julgamento — as três coisas que um anúncio não escreve. O sênior é quem decide *o que* medir, não só como medir; quem olha o número e pergunta "isso é comparável?"; quem recusa a query fácil porque ela mente. Nada disso cabe na linha de requisitos. Por isso a matriz não mostra degrau: o degrau está no que não aparece.
+A diferença real não está no nome da ferramenta. Está em profundidade, escopo e julgamento — exatamente os três fatores que quase nenhum anúncio sabe escrever em tópicos. O sênior decide *o que* faz sentido medir, questiona se dois períodos são realmente comparáveis e recusa o atalho fácil quando percebe que o número vai enganar a diretoria. Por isso o salto não aparece na lista de softwares: ele mora na responsabilidade.
 
 ---
 
 ## Coordenador: a virada de chave
 
-Se existe um momento em que a carreira deixa de ser técnica, o mapa mostra exatamente onde. Do sênior para o coordenador, **o SQL cai de 62% para 30% e o Python de 54% para 18%.** Ao mesmo tempo, o Excel volta a subir (29% para 49% — o coordenador negocia em planilha, não em query), a comunicação passa de 47% para 70% e a liderança de 33% para 75%. A governança de dados aparece em 17%; a certificação desaparece — 3%. Inglês também cai, de 27% para 17%: a coordenação fala português com a área.
+Se você queria ver onde a carreira muda de natureza, o mapa aponta o ponto exato. Do sênior para o coordenador, **o SQL despenca de 62% para 30% e o Python cai de 54% para 18%.** Na contramão, o Excel volta a subir (de 29% para 49%, porque coordenação negocia orçamento, meta e visão executiva em planilha), a comunicação salta de 47% para 70% e a liderança dispara de 33% para 75%. Governança de dados aparece em 17%, certificações quase somem (3%) e o inglês recua de 27% para 17%, refletindo a rotina colada nas áreas de negócio locais.
 
 ### O que muda quando a vaga pede coordenação?
 
-Muda o verbo. Você deixa de entregar análise e passa a entregar gente que entrega análise. O coordenador que continua sendo o melhor SQL do time não subiu de nível — virou o gargalo do próprio time, com reuniões a mais. A habilidade mais rara da coordenação não está em nenhum curso: é saber que o relatório que você faria melhor que todos é justamente o relatório que você deve parar de fazer.
+Muda o verbo principal do seu dia. Você para de entregar análises sozinho e passa a desenvolver pessoas que entregam análises. O coordenador que insiste em continuar sendo o melhor escritor de SQL da equipe não subiu de degrau; virou o gargalo do próprio time, só que com a agenda lotada de reuniões. A habilidade mais difícil dessa fase não aparece em nenhum curso: aceitar que o relatório que você faria mais rápido que todo mundo é justamente o relatório que precisa soltar para o time crescer.
 
 ---
 
 ## Gerente: a ferramenta vira gente — e o SQL volta
 
-A gerência é o degrau mais full-stack da escada. O mapa mostra **SQL de volta a 60%** — o gerente precisa entender o terreno para decidir sobre ele — ao lado de governança de dados em 44%, relacionamento com as áreas em 58%, machine learning em 35% (o maior de todos os níveis) e inglês em 35%. A liderança fica em 65% e o Excel cai ao mínimo da carreira, 28%. É o único nível onde tudo aparece ao mesmo tempo: ferramenta, gente e negócio.
+A gerência aparece no mapa como o nível mais completo da escada. O **SQL volta a 60%** — porque quem gerencia precisa entender o chão técnico para cobrar e decidir sem depender de tradução —, acompanhado de relacionamento com áreas de negócio em 58%, governança de dados em 44%, machine learning em 35% (pico de toda a amostra) e inglês em 35%. Liderança marca 65% e o Excel bate o piso da carreira, 28%. É o degrau que cobra domínio simultâneo de técnica, gestão de pessoas e visão estratégica.
 
 ### O que a gerência exige?
 
-Exige tradução. O gerente de dados é o profissional que fala a língua do CFO de manhã, a língua do engenheiro à tarde e a língua do time de dados na hora do incidente. Por isso a matriz da gerência é a mais larga: é o nível onde nenhuma competência pode faltar, porque cada falta cobra um preço diferente.
+Exige capacidade de tradução em três direções ao mesmo tempo. O gerente conversa com o CFO de manhã, alinha arquitetura com engenharia à tarde e segura a operação com o time de dados quando estoura um incidente. Por isso a matriz desse nível é a mais exigente: cada lacuna cobra uma conta diferente.
 
 ---
 
 ## Diretor e supervisor: os degraus que o portal não mostra
 
-Aqui o mapa encontra um buraco — e o buraco é, ele mesmo, a informação. Em 1.244 anúncios, apareceram **5 diretores e 7 supervisores** (dos 5 diretores, os cargos de diretor efetivos saíram todos do LinkedIn; na Gupy, zero). Amostra pequena demais para percentual: os degraus do topo estão marcados, no dossiê, como "tendência não confiável" — e essa é a frase mais honesta do documento.
+No topo da amostra, o mapa revela um vazio que fala mais alto do que qualquer percentual. Em 1.244 anúncios, apareceram apenas **5 vagas de diretor e 7 de supervisor** (e os cinco cargos efetivos de diretoria vieram todos do LinkedIn; na Gupy, nenhum). Com amostra tão pequena, o dossiê classifica esses níveis como "tendência não confiável", mantendo a honestidade do recorte.
 
 ### Por que diretor e supervisor quase não aparecem no mapa?
 
-Porque o topo da carreira de dados não se anuncia. Ele se convida. Headhunter, conselho, network, reputação andando na frente da pessoa. A vaga de diretor que existe de verdade raramente chega ao portal — e quando chega, já tem candidato. A implicação prática é brutal e libertadora: **você não escala até o topo respondendo anúncio.** Escala fazendo o mercado saber o que você resolve antes de ele precisar de você.
+Porque o topo da carreira de dados raramente é preenchido por fila de portal. Ele gira por convite, headhunter, indicação de conselho e reputação construída anos antes. Quando uma vaga de diretoria chega a ser publicada, muitas vezes já existe um nome forte na mesa. A lição prática é libertadora: **você não chega ao topo disparando currículos em massa.** Você chega fazendo o mercado conhecer os problemas que você resolve antes de a cadeira abrir.
 
 ---
 
 ## O que o anúncio não publica
 
-A última seção do mapa é sobre o que não cabe na matriz. **Salário: 3 menções em 1.244 vagas** — uma delas uma faixa de verdade (R$ 2.500 a R$ 5.000, para pleno), as outras duas valores auxiliares soltos. Negociar remuneração, no Brasil dos dados, é negociar às cegas — e quem nega isso está do lado que vê o quadro. **Anos de experiência:** raros nos anúncios; a régua escondida é a autonomia de que falei acima. **Remoto:** minoria — a massa dos anúncios é presencial ou híbrida. **A engenharia moderna é minoria:** dbt aparece em 6% das vagas de sênior, Airflow em 9%, Kubernetes em menos de 10% — o mercado médio ainda é SQL, BI e planilha, e quem vende o contrário está vendendo curso.
+Vale olhar também para o que ficou de fora da matriz. **Salário apareceu em apenas 3 das 1.244 vagas** — uma única faixa real (R$ 2.500 a R$ 5.000 para pleno) e dois valores soltos. Negociar remuneração no mercado brasileiro de dados ainda acontece quase no escuro. **Anos de experiência** aparecem menos do que se imagina, porque o filtro real é autonomia. **Trabalho remoto** é exceção. E a **engenharia moderna** ainda é nicho na média do mercado: dbt surgiu em 6% das vagas de sênior, Airflow em 9% e Kubernetes em menos de 10%. O chão real da maior parte das empresas brasileiras continua apoiado em SQL, BI e planilha; quem pinta um cenário oposto normalmente está tentando vender algum curso da moda.
 
 ### O que faltou no mapa?
 
-Faltou justamente o que decide a contratação: o julgamento. Nenhum anúncio escreve "preciso de alguém que olhe esse número e desconfie dele". Todos os sete níveis, na prática, contratam a mesma pessoa em estágios diferentes de confiança — e a confiança não tem certificado.
+Faltou o critério que realmente fecha a contratação: julgamento. Nenhum anúncio escreve nos requisitos "procuramos alguém que olhe um número pronto e tenha coragem de desconfiar dele". No fundo, os sete níveis avaliam a mesma postura em graus crescentes de confiança — e confiança nunca veio em certificado.
 
 ---
 
@@ -98,31 +98,33 @@ Faltou justamente o que decide a contratação: o julgamento. Nenhum anúncio es
 
 **O CONVITE QUE NÃO ESTAVA NO PORTAL**
 
-Entrei na Stanley Black & Decker em 2017 como analista de BI. Sete anos ali dentro, três funções — analista sênior, coordenador de inteligência de mercado e, por último, coordenador de BI, Analytics e Data Delivery. Nenhuma das três passou por um portal de vagas. A primeira foi uma contratação direta. A segunda e a terceira foram convites: alguém que já tinha visto meu trabalho abrir a porta antes de existir qualquer anúncio.
+Entrei na Stanley Black & Decker em 2017 como analista de BI e passei por três funções ali dentro: analista sênior, coordenador de inteligência de mercado e coordenador de BI, Analytics e Data Delivery. Nenhuma das três veio por inscrição fria em portal. A entrada foi contratação direta, e as duas promoções nasceram de convite, feitas por quem já acompanhava o meu trabalho no dia a dia.
 
-A virada mais difícil não foi a técnica. Foi aprender a parar de ser o melhor SQL do time. Quando virei coordenador, continuei sendo um dos mais rápidos na query — e foi justamente esse o erro. Enquanto eu resolvia sozinho, ninguém da equipe aprendia a resolver. Levei um tempo para entender que o cargo tinha mudado de verbo: eu deixei de entregar análise e passei a entregar gente que entrega análise. O SQL não desapareceu — ele mudou de endereço. Passou a servir para eu auditar o que a equipe entregava, não para eu entregar no lugar dela.
+O ajuste mais difícil nessa caminhada não foi técnico; foi desapegar do posto de "melhor SQL do time". Quando assumi a coordenação, continuei resolvendo queries sozinho na velocidade antiga, e demorei a perceber que estava travando o crescimento da equipe. Só virei a chave quando entendi que o SQL não tinha sumido da minha rotina — tinha mudado de função. Passou a servir para auditar o que o time entregava, em vez de fazer no lugar deles.
 
-Se eu olhasse hoje a matriz deste capítulo, não me surpreenderia com o número: do sênior para o coordenador, o SQL cai de 62% para 30%. Eu vivi exatamente essa queda. O que o anúncio não escreve — e nenhum escreve — é que o coordenador que continua sendo o melhor SQL do time não subiu de nível. Virou o gargalo do time.
-**Conexão com o capítulo:** cada degrau que se sobe de verdade começa por um convite que não estava anunciado em lugar nenhum — e a preparação para ele é o que este mapa permite medir.
+Olhando hoje para a queda do SQL de 62% no sênior para 30% no coordenador, reconheço exatamente o que vivi na prática. O que nenhum anúncio escreve é que o coordenador que continua querendo fazer tudo sozinho não cresceu; virou o principal gargalo da área.
+
+**Conexão com o capítulo:** os saltos mais importantes da carreira costumam vir de portas abertas por reputação, e este mapa ajuda você a se preparar com lucidez para estar pronto quando o convite chegar.
 
 ---
 
 ## IA em Ação — como a máquina acelera esta etapa
 
-- **Monitor semanal do mapa:** a coleta e a matriz deste capítulo são script — o mesmo esqueleto pode rodar toda semana e avisar quando uma competência nova aparece no seu nível alvo. É o seu termômetro pessoal, não o dos headlines.
-- **Raio-X do pente:** dê ao modelo o seu currículo e a matriz do nível que você quer em dois anos; peça a lista dos dentes que faltam, em ordem de frequência de exigência. Ele compara; você decide o que estudar.
-- **Tradutor de anúncio:** cole a descrição de uma vaga e peça "o que esta vaga exigiria de verdade, além do que está escrito?" — a lista que volta é a régua escondida de que falei.
-- **Limite crítico:** anúncio não é mercado, e portal não é verdade. A amostra é de trinta dias, com data, e viciada para quem usa ATS. Percentual é menção. A régua é sua — a máquina só afia.
+- **Monitor semanal do mapa:** a coleta deste capítulo rodou via script; você pode manter uma rotina semanal parecida para acompanhar quando novas competências começam a ganhar peso no seu nível alvo, fugindo do barulho das manchetes.
+- **Raio-X do pente:** entregue ao modelo o seu currículo junto com a matriz do degrau que você mira em dois anos e peça uma lista priorizada dos dentes que faltam. A IA cruza os dados; você escolhe onde investir energia.
+- **Leitor de entrelinhas:** cole a descrição de uma vaga e pergunte o que aquela posição provavelmente exige na prática além do texto oficial. Isso ajuda a enxergar a régua escondida antes da entrevista.
+- **Limite crítico:** anúncio de portal não é o mercado inteiro. Todo recorte tem data, viés de plataforma e limites de amostra. Use os números como apoio de leitura, nunca como verdade absoluta.
 
 ## Como responderia?
 *Pergunta para você: O que o mapa mostrou sobre o analista júnior — e por que o Python já aparece em 28% dos anúncios de entrada? (na seção "Júnior: o chão ainda é planilha — mas o Python já bate na porta")*
 *Pergunta para você: Por que nenhuma competência variou quinze pontos do pleno para o sênior — e o que isso diz sobre a diferença real entre os dois? (na seção "Sênior: o mesmo pente, outra profundidade")*
 *Pergunta para você: O que cai e o que sobe na virada da coordenação — e por que diretores quase não aparecem no mapa? (na seção "Coordenador: a virada de chave")*
+
 ---
 
 ## O que vamos ver no próximo capítulo?
 
-O mapa sem prática vira mais um PDF na pasta. O Capítulo Final fecha o arco: quatro passos para tirar este conhecimento do papel, a biblioteca mínima na ordem certa e a frase de uma linha que você assina hoje. É o que sobra quando o livro fecha — e é a única página que ninguém pode escrever no seu lugar.
+Mapa guardado na gaveta não muda carreira. O Capítulo Final fecha o livro trazendo tudo para o chão: quatro passos objetivos para transformar leitura em rotina, uma biblioteca mínima na ordem certa e o compromisso de uma linha que só você pode assinar hoje.
 
 ## Referências
 [1] Dossiê "Mapa das Exigências — Carreira em Análise de Dados (Brasil)", coleta em 08/12/2026: 1.244 anúncios (LinkedIn 370, Gupy 821, boards Greenhouse 53), 854 classificados nos sete níveis, 601 empresas. Metodologia e base completa no dossiê da pesquisa (dez/2026).
